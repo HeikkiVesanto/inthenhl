@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T12:06:29Z",
+  "updatedAt": "2026-12-11T14:32:31Z",
   "season": 20262027,
   "players": [
     {
@@ -140,7 +140,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "1985-09-17",
@@ -184,10 +184,10 @@
         "nhlSeasons": 22,
         "firstNhlSeason": 20052006,
         "totals": {
-          "gamesPlayed": 1601,
+          "gamesPlayed": 1602,
           "goals": 931,
-          "assists": 765,
-          "points": 1696,
+          "assists": 766,
+          "points": 1697,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -14328,7 +14328,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "1992-11-12",
@@ -14372,10 +14372,10 @@
         "nhlSeasons": 16,
         "firstNhlSeason": 20112012,
         "totals": {
-          "gamesPlayed": 1041,
+          "gamesPlayed": 1042,
           "goals": 59,
-          "assists": 210,
-          "points": 269,
+          "assists": 211,
+          "points": 270,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -55837,7 +55837,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "1999-04-30",
@@ -55881,7 +55881,7 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 337,
+          "gamesPlayed": 338,
           "goals": 22,
           "assists": 73,
           "points": 95,
@@ -61522,7 +61522,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "1999-10-06",
@@ -61566,10 +61566,10 @@
         "nhlSeasons": 7,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 408,
+          "gamesPlayed": 409,
           "goals": 27,
-          "assists": 81,
-          "points": 108,
+          "assists": 83,
+          "points": 110,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -62068,7 +62068,7 @@
       "id": 8480802,
       "name": "Ryan McLeod",
       "position": "C",
-      "number": 71,
+      "number": null,
       "nationality": "CAN",
       "nationalityBasis": "nhl-nationality",
       "birthCity": "Mississauga",
@@ -62078,13 +62078,13 @@
         -79.6583,
         43.5789
       ],
-      "team": "BUF",
+      "team": "NYR",
       "league": "NHL",
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T09:59:14Z",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/BUF/current",
+      "lastSeen": "2026-12-11T14:32:31Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1999-09-21",
         "shootsCatches": "L",
@@ -62093,7 +62093,7 @@
           "round": 2,
           "overallPick": 40
         },
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8480802.png",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8480802.png",
         "heightCm": 191,
         "weightKg": 90
       },
@@ -65314,7 +65314,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "2000-03-07",
@@ -65358,7 +65358,7 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 383,
+          "gamesPlayed": 384,
           "goals": 25,
           "assists": 120,
           "points": 145,
@@ -73522,7 +73522,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T11:27:22Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "2001-02-13",
@@ -73566,10 +73566,10 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 473,
+          "gamesPlayed": 474,
           "goals": 90,
-          "assists": 129,
-          "points": 219,
+          "assists": 130,
+          "points": 220,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -77805,7 +77805,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "2001-01-06",
@@ -77849,10 +77849,10 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 349,
+          "gamesPlayed": 350,
           "goals": 71,
-          "assists": 115,
-          "points": 186,
+          "assists": 116,
+          "points": 187,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -81290,7 +81290,7 @@
       "id": 8482073,
       "name": "Braden Schneider",
       "position": "D",
-      "number": 4,
+      "number": null,
       "nationality": "CAN",
       "nationalityBasis": "nhl-nationality",
       "birthCity": "Prince Albert",
@@ -81300,13 +81300,13 @@
         -105.76772,
         53.20008
       ],
-      "team": "NYR",
+      "team": "BUF",
       "league": "NHL",
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T09:59:14Z",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
+      "lastSeen": "2026-12-11T14:32:31Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/BUF/current",
       "profile": {
         "birthDate": "2001-09-20",
         "shootsCatches": "R",
@@ -81315,7 +81315,7 @@
           "round": 1,
           "overallPick": 19
         },
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8482073.png",
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/BUF/8482073.png",
         "heightCm": 191,
         "weightKg": 97
       },
@@ -111041,7 +111041,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T11:27:22Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "2005-02-18",
@@ -111085,7 +111085,7 @@
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 13,
+          "gamesPlayed": 14,
           "goals": 0,
           "assists": 2,
           "points": 2,
@@ -120712,7 +120712,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T14:32:31Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "2006-07-18",
@@ -120756,7 +120756,7 @@
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 32,
+          "gamesPlayed": 33,
           "goals": 5,
           "assists": 14,
           "points": 19,
