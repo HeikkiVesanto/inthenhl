@@ -41,7 +41,7 @@ The updater retains a previously known player when they disappear from a complet
 
 The initial snapshot cannot recover every player who was absent before tracking began. The sourced bootstrap mechanism can add missing IR/LTIR players, but an exhaustive current injury/reserve inventory still needs an approved reliable source. No AHL feed is ingested. Source roster inaccuracies may need manual corrections; do not infer assignments from season statistics or lack of appearances.
 
-`data/roster_state.json` is the full internal NHL snapshot, including CAN/USA, used to identify changes and preserve history. Only international records and generated geography are published under `public/data/`. `lastSeen` and `updatedAt` are stable material-change timestamps so unchanged weekly checks do not trigger deployment. They are not freshness heartbeats. A UI message about snapshot age does not establish a failed updater run; check GitHub Actions for the latest poll result.
+`data/roster_state.json` is the full internal NHL snapshot, including CAN/USA, used to identify changes and preserve history. Only international records and generated geography are published under `public/data/`. `lastSeen` and `updatedAt` are stable material-change timestamps so unchanged daily checks do not trigger deployment. They are not freshness heartbeats. A UI message about snapshot age does not establish a failed updater run; check GitHub Actions for the latest poll result.
 
 ## Places, arenas and connections
 

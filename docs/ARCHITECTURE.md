@@ -28,7 +28,7 @@ There is no database, long-running backend or connection to RiskReport.ie. The o
 | `tooling/release-hash.mjs` | Deterministic asset/Worker/config release identity |
 | `edge/` | Main and alias Workers, routing tests |
 | `wrangler*.jsonc` | Preview defaults and explicit production Custom Domains |
-| `.github/workflows/` | Offline CI and weekly refresh/conditional publish |
+| `.github/workflows/` | Offline CI and daily refresh/conditional publish |
 
 ## Data contracts
 

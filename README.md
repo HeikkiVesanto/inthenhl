@@ -1,6 +1,6 @@
 # InTheNHL
 
-A map-first atlas of international NHL players. React, TypeScript, Vite and MapLibre render a static NHL snapshot over OpenFreeMap. Python retrieves complete NHL rosters and sporting nationality; GitHub Actions refreshes the snapshot weekly. Cloudflare Workers Static Assets serves the website, independently of RiskReport.ie.
+A map-first atlas of international NHL players. React, TypeScript, Vite and MapLibre render a static NHL snapshot over OpenFreeMap. Python retrieves complete NHL rosters and sporting nationality; GitHub Actions refreshes the snapshot daily. Cloudflare Workers Static Assets serves the website, independently of RiskReport.ie.
 
 ## Run locally
 
@@ -51,21 +51,21 @@ IR/LTIR players stay associated with their NHL team when present or explicitly s
 - NHL only. AHL is phase 2; `league` and `nhlAffiliate` already exist in the model.
 - Country-specific HTML titles, descriptions, canonicals and initial roster text generated during builds.
 - A separate alias Worker redirects `finnish`, `suomalaiset` and `suomi` to `finns`, retaining path and query.
-- Weekly refresh on Mondays at 10:17 UTC; changed releases publish automatically.
+- Daily refresh every day at 10:17 UTC; changed releases publish automatically.
 
 See [deployment](docs/DEPLOYMENT.md), [data and licensing](docs/DATA.md), [architecture](docs/ARCHITECTURE.md) and [verification](docs/VERIFICATION.md).
 
 ## Publication status
 
-Source is synchronized to the private [HeikkiVesanto/inthenhl repository](https://github.com/HeikkiVesanto/inthenhl). GitHub CI and the weekly preparation workflow have passed. Cloudflare credentials are encrypted in the GitHub `production` environment, and the read-only access workflow has passed against the intended account and active `inthenhl.com` zone.
+Source is synchronized to the public [HeikkiVesanto/inthenhl repository](https://github.com/HeikkiVesanto/inthenhl). GitHub CI and the daily preparation workflow have passed. Cloudflare credentials are encrypted in the GitHub `production` environment, and the read-only access workflow has passed against the intended account and active `inthenhl.com` zone.
 
-Published on 9 December 2026 at [inthenhl.com](https://inthenhl.com/) and [finns.inthenhl.com](https://finns.inthenhl.com/). The three Finnish aliases redirect to the Finnish site over HTTPS. Production publishing is enabled (`ENABLE_CLOUDFLARE_DEPLOY=true`); weekly refreshes publish only when the release differs from the currently deployed versions. Data coverage and licensing limitations remain documented in `docs/DATA.md`.
+Published on 9 December 2026 at [inthenhl.com](https://inthenhl.com/) and [finns.inthenhl.com](https://finns.inthenhl.com/). The three Finnish aliases redirect to the Finnish site over HTTPS. Production publishing is enabled (`ENABLE_CLOUDFLARE_DEPLOY=true`); daily refreshes publish only when the release differs from the currently deployed versions. Data coverage and licensing limitations remain documented in `docs/DATA.md`.
 
 Branding uses self-hosted Cal Sans (`@fontsource/cal-sans`); its SIL Open Font License is served at `/licenses/cal-sans.txt`. The static `/about/` page is built from represented nationalities and links to their production domains. All other interface typography uses self-hosted Inter Variable (`@fontsource-variable/inter`), including headings, roster rows, controls and About. Its license is served at `/licenses/inter.txt`.
 
 ## Public development demo
 
-`https://inthenhl.com/demo` opens the Arctic projection preview; its Projection selector switches between Standard and EPSG:3413 polar stereographic north. The chosen projection is shareable with `projection=arctic` or `projection=mercator`. The demo shares the validated weekly roster, filters and selections. The main and national sites also offer the Projection selector on desktop and mobile. They default to Standard and accept shared `projection=arctic` links on all screen sizes. The borderless selector sits at the bottom left of the map above the legend, with a larger touch target on mobile.
+`https://inthenhl.com/demo` opens the Arctic projection preview; its Projection selector switches between Standard and EPSG:3413 polar stereographic north. The chosen projection is shareable with `projection=arctic` or `projection=mercator`. The demo shares the validated daily roster, filters and selections. The main and national sites also offer the Projection selector on desktop and mobile. They default to Standard and accept shared `projection=arctic` links on all screen sizes. The borderless selector sits at the bottom left of the map above the legend, with a larger touch target on mobile.
 
 Arctic uses local Natural Earth country polygons and labels (public domain; provenance at `/licenses/natural-earth.txt`). Its proj4 helper is compiled directly into a separate MapLibre worker (`src/arctic-worker.ts`). It does not call `importScriptInWorkers`, use `eval`, or require relaxing CSP. The demo is public and marked noindex, nofollow to keep a development page out of search indexes. The original security headers still apply. Verify with `wrangler dev --local` as well as a live browser check; a plain Vite preview does not exercise Cloudflare asset security headers.
 

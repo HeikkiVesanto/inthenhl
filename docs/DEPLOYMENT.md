@@ -6,7 +6,7 @@ The separate project at `C:\0vesahe\20261209_inthenhl` started empty. RiskReport
 
 ## Access configured, 9 December 2026
 
-The source is now stored in the private [HeikkiVesanto/inthenhl repository](https://github.com/HeikkiVesanto/inthenhl). The `production` GitHub environment contains encrypted `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` secrets. No plaintext credential was written to source, chat or a local credential file. GitHub read/write access, hosted CI and hosted data preparation were verified.
+The source is now stored in the public [HeikkiVesanto/inthenhl repository](https://github.com/HeikkiVesanto/inthenhl). The `production` GitHub environment contains encrypted `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` secrets. No plaintext credential was written to source, chat or a local credential file. GitHub read/write access, hosted CI and hosted data preparation were verified.
 
 The account owner reviewed and created the `InTheNHL GitHub Actions` user API token. It grants Workers Scripts Edit for the selected Cloudflare account, plus Workers Routes Edit and Zone Read for `inthenhl.com` only. **Workers script access is account-wide, including existing Workers; it is not restricted to the two InTheNHL Worker names.** RiskReport.ie resources were not modified. The token expires on **9 December 2027**; rotate it in Cloudflare and update the GitHub environment secret before that date.
 
@@ -16,7 +16,7 @@ Access setup left `ENABLE_CLOUDFLARE_DEPLOY=false` and did not publish. The owne
 
 ## Published, 9 December 2026
 
-The [first production release succeeded](https://github.com/HeikkiVesanto/inthenhl/actions/runs/48411943888). Both `inthenhl` and `inthenhl-aliases` were deployed through the existing GitHub workflow, and only the five configured InTheNHL Custom Domains were attached. `ENABLE_CLOUDFLARE_DEPLOY=true` enables the weekly conditional deployment path.
+The [first production release succeeded](https://github.com/HeikkiVesanto/inthenhl/actions/runs/48411943888). Both `inthenhl` and `inthenhl-aliases` were deployed through the existing GitHub workflow, and only the five configured InTheNHL Custom Domains were attached. `ENABLE_CLOUDFLARE_DEPLOY=true` enables the daily conditional deployment path.
 
 A [second release workflow run](https://github.com/HeikkiVesanto/inthenhl/actions/runs/48412744095) read both active version tags and correctly skipped `Deploy changed release` for the unchanged release. The [post-deployment credential check](https://github.com/HeikkiVesanto/inthenhl/actions/runs/48412746508) also passed against the newly created Workers.
 
@@ -66,7 +66,7 @@ The main Worker handles the root, About, demo and journey HTML routes, plus `/ro
 
 ## Conditional releases and failure handling
 
-The weekly workflow runs on Mondays at 10:17 UTC, away from the busiest hour boundary, and also on pushes to `main` or manual request. GitHub schedules can be delayed; public repository schedules can be disabled after prolonged inactivity. This is a weekly target, not a real-time SLA.
+The daily workflow runs every day at 10:17 UTC, away from the busiest hour boundary, and also on pushes to `main` or manual request. GitHub schedules can be delayed; public repository schedules can be disabled after prolonged inactivity. This is a daily target, not a real-time SLA.
 
 Preparation checks code and data, fetches all feeds, enriches cached locations, builds HTML/assets, validates both production Worker bundles, then commits only changed validated data and uploads a release artifact. Concurrent release runs queue instead of canceling one another. A non-fast-forward data push fails rather than overwriting work; rerun against the latest branch.
 
@@ -78,7 +78,7 @@ Every enabled publishing run also attempts to check the five public HTTPS hosts,
 
 Cloudflare can present a bot challenge to requests from GitHub runners. A 403 carrying `cf-mitigated: challenge` is explicitly reported as `challenged` with a GitHub warning, not as a successful public-site check or a failed deployment. Other HTTP failures and invalid site responses fail verification. This distinction preserves Cloudflare protection and does not attempt to solve or bypass challenges; check a normal browser or an independent network when a probe is challenged.
 
-The complete roster state and geocoding cache are tracked in Git. GeoNames' download is cached monthly in Actions. Data timestamps do not cause weekly rebuild differences by themselves. GitHub Actions uses its normal bot token only for the data commit; the token does not trigger a recursive push workflow run.
+The complete roster state and geocoding cache are tracked in Git. GeoNames' download is cached monthly in Actions. Data timestamps do not cause daily rebuild differences by themselves. GitHub Actions uses its normal bot token only for the data commit; the token does not trigger a recursive push workflow run.
 
 ## Expand to another country
 
