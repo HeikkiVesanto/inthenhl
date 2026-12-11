@@ -23,9 +23,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [
+        -122.287145,
+        49.030665
+      ],
+      "city": "Abbotsford",
+      "source": "https://en.wikipedia.org/wiki/Rogers_Forum"
     },
     {
       "names": [
@@ -34,9 +37,9 @@
       "leagues": [
         "Champions HL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [8.517972, 49.464139],
+"city": "Mannheim",
+"source": "https://en.wikipedia.org/wiki/SAP_Arena"
     },
     {
       "names": [
@@ -45,9 +48,9 @@
       "leagues": [
         "DEL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [8.517972, 49.464139],
+"city": "Mannheim",
+"source": "https://en.wikipedia.org/wiki/SAP_Arena"
     },
     {
       "names": [
@@ -70,9 +73,12 @@
       "leagues": [
         "SHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -81,9 +87,12 @@
       "leagues": [
         "Sweden"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -92,9 +101,12 @@
       "leagues": [
         "Sweden-2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -103,9 +115,12 @@
       "leagues": [
         "Sweden-Q"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -198,9 +213,12 @@
       "leagues": [
         "SuperElit"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -285,9 +303,12 @@
       "leagues": [
         "WSI U13"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Kazan",
+      "coordinates": [
+        49.12214,
+        55.78874
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season"
     },
     {
       "names": [
@@ -296,9 +317,9 @@
       "leagues": [
         "U16 Div.2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.108045, 59.255230],
+"city": "Åkers Styckebruk",
+"source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
     },
     {
       "names": [
@@ -307,9 +328,9 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.108045, 59.255230],
+"city": "Åkers Styckebruk",
+"source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
     },
     {
       "names": [
@@ -318,9 +339,9 @@
       "leagues": [
         "ECHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [-96.657629, 33.127344],
+"city": "Allen",
+"source": "https://www.thesportsdb.com/venue/34337-credit-union-of-texas-event-center"
     },
     {
       "names": [
@@ -329,9 +350,9 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [37.919722, 59.088333],
+"city": "Cherepovets",
+"source": "https://www.eurohockey.com/arena/723-ice-palace-cherepovets.html"
     },
     {
       "names": [
@@ -340,9 +361,9 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.657260, 59.880230],
+"city": "Uppsala",
+"source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -351,9 +372,9 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.657260, 59.880230],
+"city": "Uppsala",
+"source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -362,9 +383,9 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.657260, 59.880230],
+"city": "Uppsala",
+"source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -388,9 +409,9 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [135.086253, 48.484292],
+"city": "Khabarovsk",
+"source": "https://en.wikipedia.org/wiki/Platinum_Arena"
     },
     {
       "names": [
@@ -399,9 +420,9 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [18.715000, 63.290000],
+"city": "Örnsköldsvik",
+"source": "https://www.swehockey.se/distrikt/angermanlandsishockeyforbund/"
     },
     {
       "names": [
@@ -426,9 +447,9 @@
       "leagues": [
         "Swe-U18"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [17.858140, 59.617180],
+"city": "Märsta",
+"source": "https://commons.wikimedia.org/wiki/File:Pinbackshallen_Marsta.jpg"
     },
     {
       "names": [
@@ -437,9 +458,9 @@
       "leagues": [
         "Norway"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.446700, 59.825600],
+"city": "Asker",
+"source": "https://en.wikipedia.org/wiki/Varner_Arena"
     },
     {
       "names": [
@@ -448,9 +469,9 @@
       "leagues": [
         "Norway-Jr."
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.446700, 59.825600],
+"city": "Asker",
+"source": "https://en.wikipedia.org/wiki/Varner_Arena"
     },
     {
       "names": [
@@ -491,9 +512,9 @@
       "leagues": [
         "KHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [71.394630, 51.109250],
+"city": "Astana",
+"source": "https://mapcarta.com/W663143306"
     },
     {
       "names": [
@@ -502,9 +523,9 @@
       "leagues": [
         "ECHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [-84.094167, 33.991389],
+"city": "Duluth",
+"source": "https://en.wikipedia.org/wiki/Gas_South_Arena"
     },
     {
       "names": [
@@ -513,9 +534,9 @@
       "leagues": [
         "Schüler-BL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.886550, 48.374250],
+"city": "Augsburg",
+"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -524,9 +545,9 @@
       "leagues": [
         "Jugend-BL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.886550, 48.374250],
+"city": "Augsburg",
+"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -535,9 +556,9 @@
       "leagues": [
         "DNL2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.886550, 48.374250],
+"city": "Augsburg",
+"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -546,9 +567,9 @@
       "leagues": [
         "Junioren-BL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [10.886550, 48.374250],
+"city": "Augsburg",
+"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -557,9 +578,9 @@
       "leagues": [
         "NAHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [-92.969785, 43.668310],
+"city": "Austin",
+"source": "https://www.eurohockey.com/arena/1915-riverside-arena-austin-mn.html"
     },
     {
       "names": [
@@ -588,9 +609,9 @@
       "leagues": [
         "Czechia2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [18.445373, 49.769818],
+"city": "Havířov",
+"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -599,9 +620,9 @@
       "leagues": [
         "CzRep-3"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [18.445373, 49.769818],
+"city": "Havířov",
+"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -610,9 +631,9 @@
       "leagues": [
         "CzRep-Jr."
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [18.445373, 49.769818],
+"city": "Havířov",
+"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -621,9 +642,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Bakersfield",
+      "coordinates": [
+        -119.01871,
+        35.37329
+      ],
+      "source": "https://theahl.com/team-map-directory"
     },
     {
       "names": [
@@ -647,9 +671,9 @@
       "leagues": [
         "Latvia U17"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "coordinates": [24.159370, 56.953420],
+"city": "Riga",
+"source": "https://mapcarta.com/W823756301"
     },
     {
       "names": [
