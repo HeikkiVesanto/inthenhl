@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T22:56:04Z",
+  "updatedAt": "2026-12-11T23:24:23Z",
   "season": 20262027,
   "players": [
     {
@@ -3200,7 +3200,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/FLA/current",
       "profile": {
         "birthDate": "1990-01-31",
@@ -3367,25 +3367,6 @@
             "orderUncertain": true
           },
           {
-            "id": "e564e7fdbdd4b463",
-            "name": "Brynas",
-            "league": "Sweden-Q",
-            "firstSeason": 20072008,
-            "lastSeason": 20072008,
-            "seasons": [
-              20072008
-            ],
-            "gamesPlayed": 9,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": null,
-            "shutouts": 2,
-            "savePct": null,
-            "goalsAgainstAverage": 1.78,
-            "orderUncertain": true
-          },
-          {
             "id": "9114329d0e675f12",
             "name": "Brynäs IF",
             "league": "SHL",
@@ -3402,6 +3383,25 @@
             "shutouts": null,
             "savePct": null,
             "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e564e7fdbdd4b463",
+            "name": "Brynas",
+            "league": "Sweden-Q",
+            "firstSeason": 20072008,
+            "lastSeason": 20072008,
+            "seasons": [
+              20072008
+            ],
+            "gamesPlayed": 9,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": 2,
+            "savePct": null,
+            "goalsAgainstAverage": 1.78,
             "orderUncertain": true
           },
           {
@@ -5868,7 +5868,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/EDM/current",
       "profile": {
         "birthDate": "1990-05-24",
@@ -6005,6 +6005,25 @@
             "orderUncertain": true
           },
           {
+            "id": "b1b095ce5c98cf68",
+            "name": "Mora IK",
+            "league": "SHL",
+            "firstSeason": 20072008,
+            "lastSeason": 20072008,
+            "seasons": [
+              20072008
+            ],
+            "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
             "id": "a0565a3252dda1b5",
             "name": "Mora",
             "league": "Sweden",
@@ -6036,25 +6055,6 @@
             "goals": 0,
             "assists": 0,
             "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "b1b095ce5c98cf68",
-            "name": "Mora IK",
-            "league": "SHL",
-            "firstSeason": 20072008,
-            "lastSeason": 20072008,
-            "seasons": [
-              20072008
-            ],
-            "gamesPlayed": null,
-            "goals": null,
-            "assists": null,
-            "points": null,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -8914,7 +8914,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T11:19:02Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1991-12-13",
@@ -9052,6 +9052,26 @@
             "orderUncertain": false
           },
           {
+            "id": "1b764de2c24916aa",
+            "name": "Novosibirsk Jr.",
+            "league": "Russia-Jr.",
+            "firstSeason": 20092010,
+            "lastSeason": 20102011,
+            "seasons": [
+              20092010,
+              20102011
+            ],
+            "gamesPlayed": 4,
+            "goals": 3,
+            "assists": 2,
+            "points": 5,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
             "id": "bfe64b137d7b4032",
             "name": "Novosibirsk",
             "league": "Rus-KHL",
@@ -9066,26 +9086,6 @@
             "goals": 29,
             "assists": 24,
             "points": 53,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "1b764de2c24916aa",
-            "name": "Novosibirsk Jr.",
-            "league": "Russia-Jr.",
-            "firstSeason": 20092010,
-            "lastSeason": 20102011,
-            "seasons": [
-              20092010,
-              20102011
-            ],
-            "gamesPlayed": 4,
-            "goals": 3,
-            "assists": 2,
-            "points": 5,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -24438,7 +24438,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/EDM/current",
       "profile": {
         "birthDate": "1992-12-08",
@@ -24825,25 +24825,6 @@
             "orderUncertain": true
           },
           {
-            "id": "41152d0cc4ef77de",
-            "name": "Frölunda HC",
-            "league": "SHL",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 55,
-            "goals": 13,
-            "assists": 23,
-            "points": 36,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "91cafb7227d10f6c",
             "name": "Frolunda",
             "league": "Sweden",
@@ -24856,6 +24837,25 @@
             "goals": null,
             "assists": null,
             "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "41152d0cc4ef77de",
+            "name": "Frölunda HC",
+            "league": "SHL",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 55,
+            "goals": 13,
+            "assists": 23,
+            "points": 36,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -34400,7 +34400,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CGY/current",
       "profile": {
         "birthDate": "1996-01-21",
@@ -34602,25 +34602,6 @@
             "orderUncertain": true
           },
           {
-            "id": "7f72d1c757c9ab60",
-            "name": "Djurgarden",
-            "league": "Sweden-2",
-            "firstSeason": 20132014,
-            "lastSeason": 20132014,
-            "seasons": [
-              20132014
-            ],
-            "gamesPlayed": 29,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "22b8eb80a5c198af",
             "name": "Djurgårdens IF",
             "league": "HockeyAllsvenskan",
@@ -34633,6 +34614,25 @@
             "goals": null,
             "assists": null,
             "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "7f72d1c757c9ab60",
+            "name": "Djurgarden",
+            "league": "Sweden-2",
+            "firstSeason": 20132014,
+            "lastSeason": 20132014,
+            "seasons": [
+              20132014
+            ],
+            "gamesPlayed": 29,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -35662,7 +35662,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "1995-02-06",
@@ -35911,25 +35911,6 @@
             "orderUncertain": true
           },
           {
-            "id": "4483f64f5e2a352d",
-            "name": "HIFK",
-            "league": "Finland",
-            "firstSeason": 20132014,
-            "lastSeason": 20132014,
-            "seasons": [
-              20132014
-            ],
-            "gamesPlayed": 41,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 20,
-            "shutouts": 2,
-            "savePct": null,
-            "goalsAgainstAverage": 1.99,
-            "orderUncertain": true
-          },
-          {
             "id": "7e9516b25d533844",
             "name": "HCK",
             "league": "Finland-2",
@@ -35946,6 +35927,25 @@
             "shutouts": null,
             "savePct": null,
             "goalsAgainstAverage": 2.14,
+            "orderUncertain": true
+          },
+          {
+            "id": "4483f64f5e2a352d",
+            "name": "HIFK",
+            "league": "Finland",
+            "firstSeason": 20132014,
+            "lastSeason": 20132014,
+            "seasons": [
+              20132014
+            ],
+            "gamesPlayed": 41,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 20,
+            "shutouts": 2,
+            "savePct": null,
+            "goalsAgainstAverage": 1.99,
             "orderUncertain": true
           },
           {
@@ -41460,7 +41460,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "1997-07-26",
@@ -41627,6 +41627,25 @@
             "orderUncertain": true
           },
           {
+            "id": "42bb5b2e510da7ca",
+            "name": "Assat",
+            "league": "Finland",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 2,
+            "points": 2,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
             "id": "6ce2812191c775db",
             "name": "Karpat",
             "league": "Finland",
@@ -41640,25 +41659,6 @@
             "goals": 4,
             "assists": 8,
             "points": 12,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "42bb5b2e510da7ca",
-            "name": "Assat",
-            "league": "Finland",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 3,
-            "goals": 0,
-            "assists": 2,
-            "points": 2,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -46273,7 +46273,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/FLA/current",
       "profile": {
         "birthDate": "1996-04-27",
@@ -46497,25 +46497,6 @@
             "orderUncertain": true
           },
           {
-            "id": "162ddf897307c1fa",
-            "name": "KalPa",
-            "league": "Finland",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 10,
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "36cc3941931d45c9",
             "name": "Hokki",
             "league": "Finland-2",
@@ -46527,6 +46508,25 @@
             "gamesPlayed": 5,
             "goals": 1,
             "assists": 0,
+            "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "162ddf897307c1fa",
+            "name": "KalPa",
+            "league": "Finland",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 10,
+            "goals": 0,
+            "assists": 1,
             "points": 1,
             "wins": null,
             "shutouts": null,
@@ -56020,7 +56020,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/COL/current",
       "profile": {
         "birthDate": "1999-01-15",
@@ -56200,25 +56200,6 @@
             "orderUncertain": true
           },
           {
-            "id": "0d9e8eb9b43053fb",
-            "name": "HC Kometa Brno U18",
-            "league": "Czech U18",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 4,
-            "goals": 1,
-            "assists": 2,
-            "points": 3,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "607d1a2f0c696e56",
             "name": "HC Kometa Brno U16",
             "league": "Czech U16",
@@ -56231,6 +56212,25 @@
             "goals": 8,
             "assists": 12,
             "points": 20,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "0d9e8eb9b43053fb",
+            "name": "HC Kometa Brno U18",
+            "league": "Czech U18",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 4,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -59064,7 +59064,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/FLA/current",
       "profile": {
         "birthDate": "1998-09-02",
@@ -59212,25 +59212,6 @@
             "orderUncertain": false
           },
           {
-            "id": "15128f0cecf9022e",
-            "name": "KalPa U18",
-            "league": "Jr. B SM-sarja",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 18,
-            "goals": 7,
-            "assists": 4,
-            "points": 11,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "6d35f5ccaddc0d7a",
             "name": "KalPa U17",
             "league": "Jr. B2 SM-sarja",
@@ -59243,6 +59224,25 @@
             "goals": 9,
             "assists": 19,
             "points": 28,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "15128f0cecf9022e",
+            "name": "KalPa U18",
+            "league": "Jr. B SM-sarja",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 18,
+            "goals": 7,
+            "assists": 4,
+            "points": 11,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -65211,7 +65211,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2000-06-22",
@@ -65381,27 +65381,6 @@
             "orderUncertain": true
           },
           {
-            "id": "49ac3f417988693b",
-            "name": "HC Kometa Brno U20",
-            "league": "Czechia U20",
-            "firstSeason": 20152016,
-            "lastSeason": 20172018,
-            "seasons": [
-              20152016,
-              20162017,
-              20172018
-            ],
-            "gamesPlayed": 60,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 40,
-            "shutouts": 1,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "e60d954660507779",
             "name": "HC Kometa Brno U18",
             "league": "Czechia U18",
@@ -65418,6 +65397,27 @@
             "points": null,
             "wins": null,
             "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "49ac3f417988693b",
+            "name": "HC Kometa Brno U20",
+            "league": "Czechia U20",
+            "firstSeason": 20152016,
+            "lastSeason": 20172018,
+            "seasons": [
+              20152016,
+              20162017,
+              20172018
+            ],
+            "gamesPlayed": 60,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 40,
+            "shutouts": 1,
             "savePct": null,
             "goalsAgainstAverage": null,
             "orderUncertain": true
@@ -65898,7 +65898,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T14:32:31Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WSH/current",
       "profile": {
         "birthDate": "2000-03-07",
@@ -66083,25 +66083,6 @@
             "orderUncertain": true
           },
           {
-            "id": "4a071e1d20da57b4",
-            "name": "MODO Hockey J18",
-            "league": "J18 Elit",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 6,
-            "goals": 1,
-            "assists": 3,
-            "points": 4,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "36a9e015780375b0",
             "name": "Almtuna IS J18",
             "league": "J18 Allsvenskan",
@@ -66152,6 +66133,25 @@
             "goals": 0,
             "assists": 1,
             "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "4a071e1d20da57b4",
+            "name": "MODO Hockey J18",
+            "league": "J18 Elit",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 6,
+            "goals": 1,
+            "assists": 3,
+            "points": 4,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -67268,7 +67268,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/VAN/current",
       "profile": {
         "birthDate": "1995-04-28",
@@ -67434,25 +67434,6 @@
             "orderUncertain": false
           },
           {
-            "id": "7016c4d8b234a144",
-            "name": "Jokerit U18",
-            "league": "Jr. B SM-sarja",
-            "firstSeason": 20102011,
-            "lastSeason": 20102011,
-            "seasons": [
-              20102011
-            ],
-            "gamesPlayed": 5,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": null,
-            "shutouts": null,
-            "savePct": 0.936,
-            "goalsAgainstAverage": 2.37,
-            "orderUncertain": true
-          },
-          {
             "id": "c645b782ee4de29a",
             "name": "Jokerit U16",
             "league": "Jr. C SM-sarja",
@@ -67472,23 +67453,22 @@
             "orderUncertain": true
           },
           {
-            "id": "deeaa98c519642d5",
-            "name": "Jokerit U20",
-            "league": "Jr. A SM-liiga",
-            "firstSeason": 20112012,
-            "lastSeason": 20122013,
+            "id": "7016c4d8b234a144",
+            "name": "Jokerit U18",
+            "league": "Jr. B SM-sarja",
+            "firstSeason": 20102011,
+            "lastSeason": 20102011,
             "seasons": [
-              20112012,
-              20122013
+              20102011
             ],
-            "gamesPlayed": 25,
+            "gamesPlayed": 5,
             "goals": null,
             "assists": null,
             "points": null,
             "wins": null,
             "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
+            "savePct": 0.936,
+            "goalsAgainstAverage": 2.37,
             "orderUncertain": true
           },
           {
@@ -67502,6 +67482,26 @@
               20122013
             ],
             "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "deeaa98c519642d5",
+            "name": "Jokerit U20",
+            "league": "Jr. A SM-liiga",
+            "firstSeason": 20112012,
+            "lastSeason": 20122013,
+            "seasons": [
+              20112012,
+              20122013
+            ],
+            "gamesPlayed": 25,
             "goals": null,
             "assists": null,
             "points": null,
@@ -75075,7 +75075,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "2001-06-25",
@@ -75357,15 +75357,15 @@
             "orderUncertain": true
           },
           {
-            "id": "378f56ceb22c8da4",
-            "name": "AIK J18",
-            "league": "J18 Elit",
+            "id": "49cb73ec154f5836",
+            "name": "Örebro HK J20",
+            "league": "J20 SuperElit",
             "firstSeason": 20172018,
             "lastSeason": 20172018,
             "seasons": [
               20172018
             ],
-            "gamesPlayed": 3,
+            "gamesPlayed": 15,
             "goals": 0,
             "assists": 2,
             "points": 2,
@@ -75376,15 +75376,15 @@
             "orderUncertain": true
           },
           {
-            "id": "49cb73ec154f5836",
-            "name": "Örebro HK J20",
-            "league": "J20 SuperElit",
+            "id": "378f56ceb22c8da4",
+            "name": "AIK J18",
+            "league": "J18 Elit",
             "firstSeason": 20172018,
             "lastSeason": 20172018,
             "seasons": [
               20172018
             ],
-            "gamesPlayed": 15,
+            "gamesPlayed": 3,
             "goals": 0,
             "assists": 2,
             "points": 2,
@@ -80224,7 +80224,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PIT/current",
       "profile": {
         "birthDate": "2001-07-05",
@@ -80538,15 +80538,15 @@
             "orderUncertain": true
           },
           {
-            "id": "35e865a0c5b2599d",
-            "name": "Frölunda HC",
-            "league": "Champions HL",
+            "id": "6e51be37c1f70e33",
+            "name": "Tingsryds AIF",
+            "league": "HockeyAllsvenskan",
             "firstSeason": 20192020,
             "lastSeason": 20192020,
             "seasons": [
               20192020
             ],
-            "gamesPlayed": 1,
+            "gamesPlayed": 5,
             "goals": 0,
             "assists": 0,
             "points": 0,
@@ -80557,15 +80557,15 @@
             "orderUncertain": true
           },
           {
-            "id": "6e51be37c1f70e33",
-            "name": "Tingsryds AIF",
-            "league": "HockeyAllsvenskan",
+            "id": "35e865a0c5b2599d",
+            "name": "Frölunda HC",
+            "league": "Champions HL",
             "firstSeason": 20192020,
             "lastSeason": 20192020,
             "seasons": [
               20192020
             ],
-            "gamesPlayed": 5,
+            "gamesPlayed": 1,
             "goals": 0,
             "assists": 0,
             "points": 0,
@@ -82097,7 +82097,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/DET/current",
       "profile": {
         "birthDate": "2002-03-28",
@@ -82281,26 +82281,6 @@
             "orderUncertain": true
           },
           {
-            "id": "62a61d1ac2f4ca27",
-            "name": "Frölunda HC J18",
-            "league": "J18 Elit",
-            "firstSeason": 20162017,
-            "lastSeason": 20172018,
-            "seasons": [
-              20162017,
-              20172018
-            ],
-            "gamesPlayed": 23,
-            "goals": 14,
-            "assists": 20,
-            "points": 34,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "7918329fff0a8697",
             "name": "Frölunda HC U16",
             "league": "U16 SM",
@@ -82314,6 +82294,26 @@
             "goals": 15,
             "assists": 16,
             "points": 31,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "62a61d1ac2f4ca27",
+            "name": "Frölunda HC J18",
+            "league": "J18 Elit",
+            "firstSeason": 20162017,
+            "lastSeason": 20172018,
+            "seasons": [
+              20162017,
+              20172018
+            ],
+            "gamesPlayed": 23,
+            "goals": 14,
+            "assists": 20,
+            "points": 34,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -86137,7 +86137,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/DET/current",
       "profile": {
         "birthDate": "2002-07-28",
@@ -86438,26 +86438,6 @@
             "orderUncertain": true
           },
           {
-            "id": "c4daf44713193e71",
-            "name": "MoDo Hockey J20",
-            "league": "J20 SuperElit",
-            "firstSeason": 20182019,
-            "lastSeason": 20192020,
-            "seasons": [
-              20182019,
-              20192020
-            ],
-            "gamesPlayed": 39,
-            "goals": 5,
-            "assists": 20,
-            "points": 25,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "e5753cc190b7c2bb",
             "name": "MoDo Hockey J18",
             "league": "J18 Allsvenskan",
@@ -86471,6 +86451,26 @@
             "goals": 2,
             "assists": 9,
             "points": 11,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "c4daf44713193e71",
+            "name": "MoDo Hockey J20",
+            "league": "J20 SuperElit",
+            "firstSeason": 20182019,
+            "lastSeason": 20192020,
+            "seasons": [
+              20182019,
+              20192020
+            ],
+            "gamesPlayed": 39,
+            "goals": 5,
+            "assists": 20,
+            "points": 25,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -89631,7 +89631,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "2000-08-07",
@@ -89935,25 +89935,6 @@
             "orderUncertain": true
           },
           {
-            "id": "4d4427e0751c8920",
-            "name": "Skellefteå AIK",
-            "league": "Champions HL",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 3,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "34b6f5da9caf015b",
             "name": "Södertälje SK",
             "league": "HockeyAllsvenskan",
@@ -89966,6 +89947,25 @@
             "goals": 3,
             "assists": 27,
             "points": 30,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "4d4427e0751c8920",
+            "name": "Skellefteå AIK",
+            "league": "Champions HL",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -90726,7 +90726,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "2000-06-06",
@@ -90902,25 +90902,6 @@
             "orderUncertain": true
           },
           {
-            "id": "5028f17902374e90",
-            "name": "Biel-Bienne U17",
-            "league": "U17-Elit",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 1,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "87c220c514d73e93",
             "name": "Tramelan U17",
             "league": "U17-Top",
@@ -90933,6 +90914,25 @@
             "goals": 5,
             "assists": 5,
             "points": 10,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "5028f17902374e90",
+            "name": "Biel-Bienne U17",
+            "league": "U17-Elit",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -91334,7 +91334,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/MIN/current",
       "profile": {
         "birthDate": "2002-11-14",
@@ -91545,25 +91545,6 @@
             "orderUncertain": true
           },
           {
-            "id": "5f761d0ecbdf5bfa",
-            "name": "Västerås IK J18",
-            "league": "J18 Nationell",
-            "firstSeason": 20162017,
-            "lastSeason": 20162017,
-            "seasons": [
-              20162017
-            ],
-            "gamesPlayed": 9,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 3,
-            "shutouts": 2,
-            "savePct": 0.925,
-            "goalsAgainstAverage": 2.33,
-            "orderUncertain": true
-          },
-          {
             "id": "029370f70a648ce1",
             "name": "Västerås IK Ungdom U16",
             "league": "U16 Div.1",
@@ -91599,6 +91580,25 @@
             "shutouts": null,
             "savePct": 0.863,
             "goalsAgainstAverage": 7.04,
+            "orderUncertain": true
+          },
+          {
+            "id": "5f761d0ecbdf5bfa",
+            "name": "Västerås IK J18",
+            "league": "J18 Nationell",
+            "firstSeason": 20162017,
+            "lastSeason": 20162017,
+            "seasons": [
+              20162017
+            ],
+            "gamesPlayed": 9,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 3,
+            "shutouts": 2,
+            "savePct": 0.925,
+            "goalsAgainstAverage": 2.33,
             "orderUncertain": true
           },
           {
@@ -91638,25 +91638,6 @@
             "shutouts": 1,
             "savePct": 0.921,
             "goalsAgainstAverage": 2.28,
-            "orderUncertain": true
-          },
-          {
-            "id": "4bae1b414378262e",
-            "name": "Luleå HF J20",
-            "league": "J20 Nationell",
-            "firstSeason": 20182019,
-            "lastSeason": 20182019,
-            "seasons": [
-              20182019
-            ],
-            "gamesPlayed": 21,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 12,
-            "shutouts": 1,
-            "savePct": 0.901,
-            "goalsAgainstAverage": 2.65,
             "orderUncertain": true
           },
           {
@@ -91733,6 +91714,25 @@
             "shutouts": 1,
             "savePct": 0.977,
             "goalsAgainstAverage": 0.5,
+            "orderUncertain": true
+          },
+          {
+            "id": "4bae1b414378262e",
+            "name": "Luleå HF J20",
+            "league": "J20 Nationell",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019,
+            "seasons": [
+              20182019
+            ],
+            "gamesPlayed": 21,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 12,
+            "shutouts": 1,
+            "savePct": 0.901,
+            "goalsAgainstAverage": 2.65,
             "orderUncertain": true
           },
           {
@@ -94043,7 +94043,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/EDM/current",
       "profile": {
         "birthDate": "2003-01-29",
@@ -94240,25 +94240,6 @@
             "orderUncertain": false
           },
           {
-            "id": "4b3e9bf405f856c3",
-            "name": "TPS",
-            "league": "Champions HL",
-            "firstSeason": 20222023,
-            "lastSeason": 20222023,
-            "seasons": [
-              20222023
-            ],
-            "gamesPlayed": 3,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "0499f69b421c6bdb",
             "name": "TPS U20",
             "league": "U20 SM-sarja",
@@ -94271,6 +94252,25 @@
             "goals": 18,
             "assists": 33,
             "points": 51,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "4b3e9bf405f856c3",
+            "name": "TPS",
+            "league": "Champions HL",
+            "firstSeason": 20222023,
+            "lastSeason": 20222023,
+            "seasons": [
+              20222023
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -100939,7 +100939,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BUF/current",
       "profile": {
         "birthDate": "2004-04-14",
@@ -101083,25 +101083,6 @@
             "orderUncertain": false
           },
           {
-            "id": "e8a7bfd118113a58",
-            "name": "Piráti Chomutov U20",
-            "league": "DHL Cup",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 20,
-            "goals": 1,
-            "assists": 7,
-            "points": 8,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "42cea95a79d80a4f",
             "name": "Pirati Chomutov B U17",
             "league": "Czechia U17 2",
@@ -101114,6 +101095,25 @@
             "goals": 5,
             "assists": 1,
             "points": 6,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e8a7bfd118113a58",
+            "name": "Piráti Chomutov U20",
+            "league": "DHL Cup",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 20,
+            "goals": 1,
+            "assists": 7,
+            "points": 8,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -103022,7 +103022,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/VAN/current",
       "profile": {
         "birthDate": "2004-01-28",
@@ -103200,25 +103200,6 @@
             "orderUncertain": false
           },
           {
-            "id": "a6635d41fa24a8cf",
-            "name": "Djurgårdens IF J18",
-            "league": "J18 Elit",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 21,
-            "goals": 9,
-            "assists": 6,
-            "points": 15,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "729048a5afbc25f4",
             "name": "Djurgårdens IF U16",
             "league": "U16 Div.1",
@@ -103238,25 +103219,6 @@
             "orderUncertain": true
           },
           {
-            "id": "b130303fd827b814",
-            "name": "Djurgårdens IF J18",
-            "league": "J18 Allsvenskan",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 11,
-            "goals": 4,
-            "assists": 4,
-            "points": 8,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "f1454f4bac225b9d",
             "name": "Djurgårdens IF U16",
             "league": "U16 SM",
@@ -103269,6 +103231,44 @@
             "goals": 11,
             "assists": 3,
             "points": 14,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "a6635d41fa24a8cf",
+            "name": "Djurgårdens IF J18",
+            "league": "J18 Elit",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 21,
+            "goals": 9,
+            "assists": 6,
+            "points": 15,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "b130303fd827b814",
+            "name": "Djurgårdens IF J18",
+            "league": "J18 Allsvenskan",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 11,
+            "goals": 4,
+            "assists": 4,
+            "points": 8,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -103315,25 +103315,6 @@
             "orderUncertain": true
           },
           {
-            "id": "aa39c0b37810c348",
-            "name": "Djurgårdens IF",
-            "league": "SHL",
-            "firstSeason": 20212022,
-            "lastSeason": 20212022,
-            "seasons": [
-              20212022
-            ],
-            "gamesPlayed": 25,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "943ec2689ddaab68",
             "name": "Djurgårdens IF J18",
             "league": "J18 Nationell",
@@ -103346,6 +103327,25 @@
             "goals": null,
             "assists": null,
             "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "aa39c0b37810c348",
+            "name": "Djurgårdens IF",
+            "league": "SHL",
+            "firstSeason": 20212022,
+            "lastSeason": 20212022,
+            "seasons": [
+              20212022
+            ],
+            "gamesPlayed": 25,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -103493,7 +103493,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BUF/current",
       "profile": {
         "birthDate": "2004-03-11",
@@ -103860,25 +103860,6 @@
             "orderUncertain": true
           },
           {
-            "id": "aa39c0b37810c348",
-            "name": "Djurgårdens IF",
-            "league": "SHL",
-            "firstSeason": 20212022,
-            "lastSeason": 20212022,
-            "seasons": [
-              20212022
-            ],
-            "gamesPlayed": 11,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "943ec2689ddaab68",
             "name": "Djurgårdens IF J18",
             "league": "J18 Nationell",
@@ -103910,6 +103891,25 @@
             "goals": 0,
             "assists": 2,
             "points": 2,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "aa39c0b37810c348",
+            "name": "Djurgårdens IF",
+            "league": "SHL",
+            "firstSeason": 20212022,
+            "lastSeason": 20212022,
+            "seasons": [
+              20212022
+            ],
+            "gamesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -104681,7 +104681,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/MTL/current",
       "profile": {
         "birthDate": "2004-03-30",
@@ -104943,25 +104943,6 @@
             "orderUncertain": true
           },
           {
-            "id": "2dc7817b29ae68f0",
-            "name": "TPS U20",
-            "league": "U20 SM-liiga",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 4,
-            "goals": 0,
-            "assists": 3,
-            "points": 3,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "1ad9713bfe4e2eb2",
             "name": "TPS U16",
             "league": "U16 SM-sarja",
@@ -104973,6 +104954,25 @@
             "gamesPlayed": 2,
             "goals": 1,
             "assists": 2,
+            "points": 3,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "2dc7817b29ae68f0",
+            "name": "TPS U20",
+            "league": "U20 SM-liiga",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 4,
+            "goals": 0,
+            "assists": 3,
             "points": 3,
             "wins": null,
             "shutouts": null,
@@ -106506,7 +106506,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "2004-09-07",
@@ -106690,25 +106690,6 @@
             "orderUncertain": true
           },
           {
-            "id": "8e89ec577451711f",
-            "name": "Team Slovakia U18",
-            "league": "Slovakia U20",
-            "firstSeason": 20202021,
-            "lastSeason": 20202021,
-            "seasons": [
-              20202021
-            ],
-            "gamesPlayed": 3,
-            "goals": 2,
-            "assists": 0,
-            "points": 2,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "87f634d8188bf863",
             "name": "HK Levice",
             "league": "Slovakia2",
@@ -106721,6 +106702,25 @@
             "goals": 1,
             "assists": 4,
             "points": 5,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "8e89ec577451711f",
+            "name": "Team Slovakia U18",
+            "league": "Slovakia U20",
+            "firstSeason": 20202021,
+            "lastSeason": 20202021,
+            "seasons": [
+              20202021
+            ],
+            "gamesPlayed": 3,
+            "goals": 2,
+            "assists": 0,
+            "points": 2,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -107567,7 +107567,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/MTL/current",
       "profile": {
         "birthDate": "2003-11-17",
@@ -107965,25 +107965,6 @@
             "orderUncertain": true
           },
           {
-            "id": "316f9254accc7dbf",
-            "name": "Rögle BK",
-            "league": "Champions HL",
-            "firstSeason": 20222023,
-            "lastSeason": 20222023,
-            "seasons": [
-              20222023
-            ],
-            "gamesPlayed": 9,
-            "goals": 1,
-            "assists": 1,
-            "points": 2,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "d7f90eb527e9dfb7",
             "name": "Rögle BK J20",
             "league": "J20 Nationell",
@@ -107996,6 +107977,25 @@
             "goals": null,
             "assists": null,
             "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "316f9254accc7dbf",
+            "name": "Rögle BK",
+            "league": "Champions HL",
+            "firstSeason": 20222023,
+            "lastSeason": 20222023,
+            "seasons": [
+              20222023
+            ],
+            "gamesPlayed": 9,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -109761,7 +109761,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/FLA/current",
       "profile": {
         "birthDate": "2004-01-23",
@@ -110010,25 +110010,6 @@
             "orderUncertain": true
           },
           {
-            "id": "d218e771a07d41e9",
-            "name": "Luleå HF U18",
-            "league": "J18 Region",
-            "firstSeason": 20202021,
-            "lastSeason": 20202021,
-            "seasons": [
-              20202021
-            ],
-            "gamesPlayed": 5,
-            "goals": 6,
-            "assists": 2,
-            "points": 8,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "61f50f26444d187d",
             "name": "HK Riga",
             "league": "MHL",
@@ -110041,6 +110022,25 @@
             "goals": 2,
             "assists": 2,
             "points": 4,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "d218e771a07d41e9",
+            "name": "Luleå HF U18",
+            "league": "J18 Region",
+            "firstSeason": 20202021,
+            "lastSeason": 20202021,
+            "seasons": [
+              20202021
+            ],
+            "gamesPlayed": 5,
+            "goals": 6,
+            "assists": 2,
+            "points": 8,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -113900,7 +113900,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2005-07-04",
@@ -114099,6 +114099,25 @@
             "orderUncertain": true
           },
           {
+            "id": "02660af9794bc375",
+            "name": "Malmö Redhawks J18",
+            "league": "J18 Elit",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
             "id": "62baf441ec781287",
             "name": "Malmö Redhawks U16",
             "league": "U16 Elit",
@@ -114130,25 +114149,6 @@
             "goals": 2,
             "assists": 3,
             "points": 5,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "02660af9794bc375",
-            "name": "Malmö Redhawks J18",
-            "league": "J18 Elit",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 1,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -122078,7 +122078,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CHI/current",
       "profile": {
         "birthDate": "2007-05-07",
@@ -122273,25 +122273,6 @@
             "orderUncertain": true
           },
           {
-            "id": "352b46c13e1ae819",
-            "name": "Djurgårdens IF U18",
-            "league": "J18 Nationell",
-            "firstSeason": 20222023,
-            "lastSeason": 20222023,
-            "seasons": [
-              20222023
-            ],
-            "gamesPlayed": 14,
-            "goals": 5,
-            "assists": 7,
-            "points": 12,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "8269435c2406b141",
             "name": "Djurgårdens IF J18",
             "league": "J18 Nationell",
@@ -122304,6 +122285,25 @@
             "goals": null,
             "assists": null,
             "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "352b46c13e1ae819",
+            "name": "Djurgårdens IF U18",
+            "league": "J18 Nationell",
+            "firstSeason": 20222023,
+            "lastSeason": 20222023,
+            "seasons": [
+              20222023
+            ],
+            "gamesPlayed": 14,
+            "goals": 5,
+            "assists": 7,
+            "points": 12,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -123854,7 +123854,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T23:24:23Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WPG/current",
       "profile": {
         "birthDate": "2008-03-12",
@@ -124081,25 +124081,6 @@
             "orderUncertain": true
           },
           {
-            "id": "c89c097b05b780cd",
-            "name": "Djurgårdens IF U20",
-            "league": "J20 Nationell",
-            "firstSeason": 20242025,
-            "lastSeason": 20242025,
-            "seasons": [
-              20242025
-            ],
-            "gamesPlayed": 42,
-            "goals": 27,
-            "assists": 47,
-            "points": 74,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
             "id": "a4f6515236120f41",
             "name": "Djurgårdens IF U18",
             "league": "J18 Nationell",
@@ -124112,6 +124093,25 @@
             "goals": 1,
             "assists": 5,
             "points": 6,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "c89c097b05b780cd",
+            "name": "Djurgårdens IF U20",
+            "league": "J20 Nationell",
+            "firstSeason": 20242025,
+            "lastSeason": 20242025,
+            "seasons": [
+              20242025
+            ],
+            "gamesPlayed": 42,
+            "goals": 27,
+            "assists": 47,
+            "points": 74,
             "wins": null,
             "shutouts": null,
             "savePct": null,
