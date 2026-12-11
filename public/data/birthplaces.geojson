@@ -3224,6 +3224,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8484497,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.58603,
+          48.37773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8484783,
         "team": "CHI"
       },

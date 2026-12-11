@@ -36,6 +36,12 @@
       "name": "Nikita Grebenkin",
       "fallbackNationality": "RUS",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
+    },
+    {
+      "playerId": 8484497,
+      "name": "Maros Jedlicka",
+      "fallbackNationality": "SVK",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/COL/current"
     }
   ],
   "retainedPlayers": [

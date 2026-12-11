@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:17:13Z",
+  "updatedAt": "2026-12-11T16:56:58Z",
   "season": 20262027,
   "players": [
     {
@@ -116590,6 +116590,38 @@
       }
     },
     {
+      "id": 8484497,
+      "name": "Maros Jedlicka",
+      "position": "C",
+      "number": 55,
+      "nationality": "SVK",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Trnava",
+      "birthCountry": "SVK",
+      "birthStateProvince": "",
+      "birthplace": [
+        17.58603,
+        48.37773
+      ],
+      "team": "COL",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-11T16:56:58Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/COL/current",
+      "profile": {
+        "birthDate": "2002-10-23",
+        "shootsCatches": "L",
+        "draft": null,
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
+        "heightCm": 188,
+        "weightKg": 88
+      },
+      "stats": null,
+      "career": null
+    },
+    {
       "id": 8484759,
       "name": "Carter Yakemchuk",
       "position": "D",
@@ -124942,12 +124974,13 @@
   ],
   "quality": {
     "unmappedBirthplaces": 75,
-    "unverifiedNationalities": 23,
+    "unverifiedNationalities": 24,
     "retainedPlayers": 8,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",
       "Roster membership does not establish injury status or availability.",
-      "Players absent from current rosters are retained with unknown status."
+      "Players absent from current rosters are retained with unknown status.",
+      "Career history unavailable for 1 player(s); prior history retained when available."
     ]
   }
 }

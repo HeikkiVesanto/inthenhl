@@ -3342,5 +3342,13 @@
     ],
     "source": "https://www.geonames.org/5095409",
     "method": "geonames-city"
+  },
+  "trnava||svk": {
+    "coordinates": [
+      17.58603,
+      48.37773
+    ],
+    "source": "https://www.geonames.org/3057124",
+    "method": "geonames-city"
   }
 }
