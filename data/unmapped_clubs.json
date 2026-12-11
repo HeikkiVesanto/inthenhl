@@ -49,9 +49,9 @@
           "name": "William Wallinder"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [12.845000, 56.225833],
+      "city": "Ängelholm",
+      "source": "Wikepedia"
     },
     {
       "name": "SKA-Neva St. Petersburg",
@@ -95,9 +95,9 @@
           "name": "Yaroslav Askarov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [30.291900, 59.950300],
+"city": "Saint Petersburg",
+"source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
     },
     {
       "name": "Abbotsford Canucks",
@@ -137,9 +137,9 @@
           "name": "Vasily Podkolzin"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-122.287145, 49.030665],
+"city": "Abbotsford",
+"source": "https://en.wikipedia.org/wiki/Rogers_Forum"
     },
     {
       "name": "SKA-1946 St. Petersburg",
@@ -179,9 +179,9 @@
           "name": "Yaroslav Askarov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [30.469758, 59.923843],
+"city": "Saint Petersburg",
+"source": "https://cityska.ledokat.ru/"
     },
     {
       "name": "Modo",
@@ -217,9 +217,9 @@
           "name": "William Nylander"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.725000, 63.283889],
+"city": "Örnsköldsvik",
+"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "name": "Milwaukee",
@@ -251,9 +251,9 @@
           "name": "Yakov Trenin"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-87.916940, 43.042220],
+"city": "Milwaukee",
+"source": "https://en.wikipedia.org/wiki/UW–Milwaukee_Panther_Arena"
     },
     {
       "name": "Modo Jr.",
@@ -285,9 +285,9 @@
           "name": "William Nylander"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.725000, 63.283889],
+"city": "Örnsköldsvik",
+"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "name": "MODO U18",
@@ -319,9 +319,9 @@
           "name": "William Nylander"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.725000, 63.283889],
+"city": "Örnsköldsvik",
+"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "name": "Norfolk",
@@ -353,9 +353,9 @@
           "name": "William Karlsson"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+     "coordinates": [-76.286722, 36.853275],
+"city": "Norfolk",
+"source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
     },
     {
       "name": "Team Belarus U17",
@@ -387,9 +387,9 @@
           "name": "Yegor Borikov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [27.737500, 54.058889],
+"city": "Raubichi",
+"source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
     },
     {
       "name": "AIK",
@@ -417,9 +417,9 @@
           "name": "Tom Willander"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.081944, 59.294861],
+"city": "Stockholm",
+"source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
       "name": "Calgary Wranglers",
@@ -447,9 +447,9 @@
           "name": "Yan Kuznetsov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-114.051944, 51.037500],
+"city": "Calgary",
+"source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
       "name": "HV71",
@@ -477,9 +477,9 @@
           "name": "Simon Holmstrom"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [14.232500, 57.786944],
+"city": "Jönköping",
+"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "name": "Luleå HF",
@@ -507,9 +507,9 @@
           "name": "Nils Lundkvist"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [22.148350, 65.597850],
+"city": "Luleå",
+"source": "https://mapcarta.com/28743970"
     },
     {
       "name": "Rögle BK",
@@ -537,9 +537,9 @@
           "name": "William Wallinder"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [12.845000, 56.225833],
+      "city": "Ängelholm",
+      "source": "Wikepedia"
     },
     {
       "name": "Stalnye Lisy Magnitogorsk",
@@ -567,9 +567,9 @@
           "name": "Roman Kantserov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [58.992500, 53.381670],
+"city": "Magnitogorsk",
+"source": "https://mapcarta.com/W54243091"
     },
     {
       "name": "AIK J18",
@@ -593,9 +593,9 @@
           "name": "Philip Broberg"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.007410, 59.374170],
+"city": "Solna",
+"source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "AIK U18",
@@ -619,9 +619,9 @@
           "name": "Rickard Rakell"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.007410, 59.374170],
+"city": "Solna",
+"source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "Binghamton Devils",
@@ -645,9 +645,9 @@
           "name": "Yegor Sharangovich"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-75.913250, 42.095660],
+"city": "Binghamton",
+"source": "https://mapcarta.com/W120750326"
     },
     {
       "name": "Bridgeport Islanders",
