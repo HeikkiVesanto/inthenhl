@@ -74,3 +74,5 @@ Player rows show GP, G, A and P for the dataset season's NHL regular season (mis
 ## Player career journey
 
 `/journey/?player=ID` opens the separate player career journey on the main or nationality sites. The player ID remains in the URL when `/journey` redirects to `/journey/`. This client-rendered page is marked noindex.
+
+Unmapped journey clubs use the most recent club with known coordinates as a display fallback. The page labels this borrowed location and counts it separately; clubs before the first located club remain unmapped. Manual club coordinates and unresolved-club records stay authoritative and are not changed by this fallback.

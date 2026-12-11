@@ -40,7 +40,8 @@ export default function JourneyApp() {
     const params = new URLSearchParams(); params.set("player", String(playerId)); if (index) params.set("step", String(index));
     history.replaceState(null, "", `/journey/?${params}`);
   };
-  const mapped = stops.filter(s => s.coordinates).length;
+  const mapped = stops.filter(s => s.coordinates && !s.fallbackFrom).length;
+  const fallbackCount = stops.filter(s => s.fallbackFrom).length;
   const counter = stop ? `Stop ${step + 1} of ${stops.length}` : "";
   return <div className="app journey-page" style={{"--country-color": flagColors[player?.nationality || ""] || "#347b36"} as React.CSSProperties}>
     <header className="header"><a className="wordmark" href={home} aria-label={`${brand} In The NHL home`}><span><span className="country-name">{brand} </span>In The NHL</span></a><a className="about-link" href={player ? `${home}?country=${player.nationality}&player=${player.id}` : home}>Back to the player map</a></header>
@@ -58,7 +59,7 @@ export default function JourneyApp() {
           </div>
         <nav className="journey-navigation" aria-label="Journey steps">
           <button disabled={step === 0} onClick={() => changeStep(step - 1)} aria-label="Previous journey stop">← Previous</button>
-          <div aria-live="polite"><small>{counter}</small><strong>{stop?.name}</strong>{stop && !stop.coordinates && <span className="journey-location-state">Location pending</span>}</div>
+          <div aria-live="polite"><small>{counter}</small><strong>{stop?.name}</strong>{stop?.fallbackFrom ? <span className="journey-location-state">Using previous club location</span> : stop && !stop.coordinates && <span className="journey-location-state">Location pending</span>}</div>
           <button disabled={step === stops.length - 1} onClick={() => changeStep(step + 1)} aria-label="Next journey stop">Next →</button>
         </nav>
           {stop && <section className="journey-stop" aria-label="Current journey stop">
@@ -71,12 +72,12 @@ export default function JourneyApp() {
               <p className="journey-note">Recorded regular-season totals. A dash means a complete regular-season figure is unavailable for this stop.</p>
             </>}
             {stop.orderUncertain && <p className="journey-warning">This club overlaps another recorded club in the same season. The exact move order isn’t supplied.</p>}
-            {stop.coordinates ? <p className="journey-note">{stop.city}{step ? " · Club city reference point, not a historical arena location." : ""} {stop.source && <a href={stop.source} target="_blank" rel="noreferrer">Location source ↗</a>}</p> : <p className="journey-warning">Location not mapped yet. This stop stays in the journey; no connecting line is drawn across the gap.</p>}
+            {stop.fallbackFrom ? <p className="journey-warning">Club location unavailable. Shown at {stop.fallbackFrom}’s location{stop.city ? ` in ${stop.city}` : ""}.</p> : stop.coordinates ? <p className="journey-note">{stop.city}{step ? " · Club city reference point, not a historical arena location." : ""} {stop.source && <a href={stop.source} target="_blank" rel="noreferrer">Location source ↗</a>}</p> : <p className="journey-warning">Location not mapped yet. This stop stays in the journey; no connecting line is drawn across the gap.</p>}
           </section>}
         </div>
-        <p className="journey-note">{mapped} of {stops.length} stops mapped. Lines link adjacent recorded stops; they do not represent actual travel routes. Club history can be incomplete, and overlapping junior/senior or same-season teams may not form a single transfer sequence.</p>
+        <p className="journey-note">{mapped} of {stops.length} stops have known locations.{fallbackCount > 0 && ` ${fallbackCount} ${fallbackCount === 1 ? "stop uses" : "stops use"} the previous club’s location as a fallback.`} Lines link adjacent recorded stops; they do not represent actual travel routes. Club history can be incomplete, and overlapping junior/senior or same-season teams may not form a single transfer sequence.</p>
         {stops.length === 1 && <p>Club-by-club journey history is currently unavailable for this player.</p>}
-        <details className="journey-timeline"><summary>All journey stops ({stops.length})</summary><ol>{stops.map((s, index) => <li key={s.id}><button onClick={() => changeStep(index)} aria-current={index === step ? "step" : undefined}><span>{index}</span><div><strong>{s.name}</strong><small>{s.league}{s.firstSeason && s.lastSeason ? ` · ${seasonRange(s.firstSeason, s.lastSeason)} · ${s.seasons.length} ${s.seasons.length === 1 ? "season" : "seasons"}` : ""}{!s.coordinates ? " · Location pending" : ""}</small></div></button></li>)}</ol></details>
+        <details className="journey-timeline"><summary>All journey stops ({stops.length})</summary><ol>{stops.map((s, index) => <li key={s.id}><button onClick={() => changeStep(index)} aria-current={index === step ? "step" : undefined}><span>{index}</span><div><strong>{s.name}</strong><small>{s.league}{s.firstSeason && s.lastSeason ? ` · ${seasonRange(s.firstSeason, s.lastSeason)} · ${s.seasons.length} ${s.seasons.length === 1 ? "season" : "seasons"}` : ""}{s.fallbackFrom ? " · Previous club location" : !s.coordinates ? " · Location pending" : ""}</small></div></button></li>)}</ol></details>
         <p className="journey-note">History: NHL · City points: <a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a> and linked club sources.</p>
       </>}
     </main>

@@ -33,6 +33,24 @@ it("clamps shared journey steps and rejects invalid values", () => {
   expect(journeyStep("oops", 3)).toBe(0);
   expect(journeyStep(null, 3)).toBe(0);
 });
+it("uses the last located club for consecutive unknown clubs without changing the registry", () => {
+  const records = [record("Unknown first", "Junior"), record("Karpat", "Liiga"), record("Unknown next", "Junior"), record("Unknown again", "Junior"), record("Final", "NHL")].map((r, i) => ({...r, lastSeason: 20202021 + i}));
+  const registry = structuredClone(locations);
+  const teams = [{ name: "Final", city: "Final city", coordinates: [-80, 40] }] as unknown as import("./model").Team[];
+  const stops = journeyStops({birthCity: "Home", birthplace: [1, 2], career: {journey: records}} as Player, teams, registry);
+  expect(stops[1].coordinates).toBeNull();
+  for (const stop of stops.slice(3, 5)) {
+    expect(stop.coordinates).toEqual([25.47, 65.01]);
+    expect(stop.city).toBe("Oulu");
+    expect(stop.precision).toBe("previous-club");
+    expect(stop.fallbackFrom).toBe("Karpat");
+    expect(stop.source).toBeNull();
+  }
+  expect(stops[5].coordinates).toEqual([-80, 40]);
+  expect(stops[5].precision).toBe("city");
+  expect(registry).toEqual(locations);
+  expect(records[2]).not.toHaveProperty("coordinates");
+});
 
 it("orders even older cached journeys by end season with AHL before NHL ties", () => {
   const colorado = {...record("Colorado", "NHL"), firstSeason: 20152016, lastSeason: 20242025};

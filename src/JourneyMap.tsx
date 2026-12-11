@@ -89,7 +89,7 @@ export default function JourneyMap({ stops, step, onStep }: Props) {
         const content = document.createElement("div");
         const title = document.createElement("strong");
         title.textContent = String(properties.name || "");
-        content.append(title, document.createTextNode(properties.city ? " · " + properties.city : ""));
+        content.append(title, document.createTextNode((properties.city ? " · " + properties.city : "") + (properties.fallbackFrom ? " · Using " + properties.fallbackFrom + " location" : "")));
         popup.setDOMContent(content).setLngLat(e.lngLat).addTo(m);
       });
       m.on("mouseleave", "journey-points", () => { m.getCanvas().style.cursor = ""; popup.remove(); });
@@ -115,7 +115,7 @@ export default function JourneyMap({ stops, step, onStep }: Props) {
       if (old === undefined || index === step || (old !== step && index <= step && (old > step || index > old))) visible.set(key, index);
     });
     stops.forEach((stop, index) => {
-      if (stop.coordinates && visible.get(stop.coordinates.join(",")) === index) features.push({ type: "Feature", geometry: { type: "Point", coordinates: stop.coordinates }, properties: { kind: "point", index, name: stop.name, city: stop.city, league: stop.league, future: index > step, active: index === step } });
+      if (stop.coordinates && visible.get(stop.coordinates.join(",")) === index) features.push({ type: "Feature", geometry: { type: "Point", coordinates: stop.coordinates }, properties: { kind: "point", index, name: stop.name, city: stop.city, league: stop.league, fallbackFrom: stop.fallbackFrom || "", future: index > step, active: index === step } });
       const previous = stops[index - 1];
       if (index > 0 && index <= step && previous?.coordinates && stop.coordinates && (previous.coordinates[0] !== stop.coordinates[0] || previous.coordinates[1] !== stop.coordinates[1])) {
         const route = connectionPath(previous.coordinates, stop.coordinates);
@@ -154,7 +154,7 @@ export default function JourneyMap({ stops, step, onStep }: Props) {
       button.type = "button";
       button.className = "journey-label";
       button.textContent = String(index);
-      button.title = `${index}: ${stop.name}${stop.city ? " · " + stop.city : ""}`;
+      button.title = `${index}: ${stop.name}${stop.city ? " · " + stop.city : ""}${stop.fallbackFrom ? " · Using " + stop.fallbackFrom + " location" : ""}`;
       button.setAttribute("aria-label", button.title);
       button.setAttribute("aria-pressed", String(index === step));
       button.dataset.active = String(index === step);

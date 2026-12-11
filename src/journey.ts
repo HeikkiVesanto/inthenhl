@@ -8,7 +8,8 @@ export interface ClubLocation {
 export interface JourneyStop extends Omit<JourneyRecord, "firstSeason" | "lastSeason"> {
   firstSeason?: number; lastSeason?: number;
   coordinates: [number, number] | null; city: string | null; source: string | null;
-  precision: "birthplace" | "city" | null;
+  precision: "birthplace" | "city" | "previous-club" | null;
+  fallbackFrom?: string;
 }
 export const clubLocations = registryData.locations as ClubLocation[];
 const locationSource = (entry: ClubLocation) => entry.source?.trim() ? entry.source : entry.coordinateSource;
@@ -28,12 +29,25 @@ export function locateClub(name: string, league: string, teams: Team[], location
 export function journeyStops(player: Player, teams: Team[], locations = clubLocations): JourneyStop[] {
   const rank = (league: string) => league === "AHL" ? 0 : league === "NHL" ? 2 : 1;
   const clubs = [...(player.career?.journey || [])].sort((a, b) => a.lastSeason - b.lastSeason || rank(a.league) - rank(b.league) || a.firstSeason - b.firstSeason);
-  return [{
+  const stops: JourneyStop[] = [{
     id: "birthplace", name: player.birthCity || "Birthplace unavailable", league: "Birthplace",
     coordinates: player.birthplace, city: player.birthCity || null, source: null, precision: player.birthplace ? "birthplace" : null,
     seasons: [], orderUncertain: false,
     gamesPlayed: null, goals: null, assists: null, points: null, wins: null, shutouts: null, savePct: null, goalsAgainstAverage: null,
   }, ...clubs.map(stop => ({...stop, ...locateClub(stop.name, stop.league, teams, locations)}))];
+  let lastClub: JourneyStop | undefined;
+  for (const stop of stops.slice(1)) {
+    if (stop.coordinates) lastClub = stop;
+    else if (lastClub) {
+      stop.coordinates = [...lastClub.coordinates!] as [number, number];
+      stop.city = lastClub.city;
+      stop.precision = "previous-club";
+      stop.fallbackFrom = lastClub.name;
+      // The previous club's source does not verify this club's location.
+      stop.source = null;
+    }
+  }
+  return stops;
 }
 
 export function journeyStep(value: string | null, count: number): number {
