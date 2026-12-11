@@ -684,7 +684,10 @@ def journey_from_rows(rows):
                 stop[field] = (values[0] if len(values) == 1 else None) if field in ("savePct", "goalsAgainstAverage") else (sum(values) if all(v is not None for v in values) else None)
             stop["orderUncertain"] = any(len(seasons[y]) > 1 for y in years)
             stints.append((years[0], run[0][1], stop))
-    return [stop for _, _, stop in sorted(stints, key=lambda x: (x[0], x[1]))]
+    # A short development stint should precede a longer overlapping NHL stint.
+    # This is presentation order, not a claim about exact transfer dates.
+    league_order = {"AHL": 0, "NHL": 2}
+    return [stop for _, _, stop in sorted(stints, key=lambda x: (x[2]["lastSeason"], league_order.get(x[2]["league"], 1), x[0], x[1]))]
 
 
 def career_from_landing(data, pid):

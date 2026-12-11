@@ -30,3 +30,14 @@ it("clamps shared journey steps and rejects invalid values", () => {
   expect(journeyStep("oops", 3)).toBe(0);
   expect(journeyStep(null, 3)).toBe(0);
 });
+
+it("orders even older cached journeys by end season with AHL before NHL ties", () => {
+  const colorado = {...record("Colorado", "NHL"), firstSeason: 20152016, lastSeason: 20242025};
+  const sanAntonio = {...record("San Antonio", "AHL"), firstSeason: 20152016, lastSeason: 20152016};
+  const laterNhl = {...record("NHL", "NHL"), firstSeason: 20162017, lastSeason: 20162017};
+  const rampage = {...record("San Antonio Rampage", "AHL"), firstSeason: 20162017, lastSeason: 20162017};
+  const recorded = [colorado, laterNhl, sanAntonio, rampage];
+  const player = {birthCity: "Home", birthplace: [1, 2], career: {journey: recorded}} as Player;
+  expect(journeyStops(player, [], []).map(s => s.name)).toEqual(["Home", "San Antonio", "San Antonio Rampage", "NHL", "Colorado"]);
+  expect(recorded[0]).toBe(colorado);
+});

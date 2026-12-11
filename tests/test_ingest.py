@@ -314,6 +314,21 @@ class ProfileTests(unittest.TestCase):
 
 
 class CareerTests(unittest.TestCase):
+    def test_journey_shorter_ending_stints_precede_long_overlapping_nhl_stint(self):
+        def row(team, league, season):
+            return {"teamName": {"default": team}, "leagueAbbrev": league, "season": season, "gameTypeId": 2, "gamesPlayed": 1}
+        rows = [row("Colorado", "NHL", season) for season in (20152016, 20162017, 20172018)]
+        rows += [row("San Antonio", "AHL", 20152016), row("San Antonio Rampage", "AHL", 20162017)]
+        stops = m.journey_from_rows(rows)
+        self.assertEqual([s["name"] for s in stops], ["San Antonio", "San Antonio Rampage", "Colorado"])
+        self.assertEqual(stops[-1]["seasons"], [20152016, 20162017, 20172018])
+        self.assertEqual(stops[-1]["gamesPlayed"], 3)
+        self.assertTrue(all(s["orderUncertain"] for s in stops))
+
+    def test_journey_ahl_precedes_nhl_when_ending_season_ties(self):
+        rows = [{"teamName": {"default": team}, "leagueAbbrev": league, "season": 20152016, "gameTypeId": 2} for team, league in [("NHL first in feed", "NHL"), ("AHL second in feed", "AHL")]]
+        self.assertEqual([s["league"] for s in m.journey_from_rows(rows)], ["AHL", "NHL"])
+
     def test_journey_returns_overlaps_duplicates_and_missing_stats(self):
         def row(team, season, kind=2, **stats):
             return {"teamName": {"default": team}, "leagueAbbrev": "NHL", "season": season, "gameTypeId": kind, **stats}
