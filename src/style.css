@@ -932,8 +932,9 @@ body {
 
 .demo-notice { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; padding: 12px 16px; background: #e2ebd5; color: #23352c; font-size: 14px; }
 .demo-notice a { color: inherit; }
-.projection-control { position: absolute; z-index: 2; right: 60px; bottom: 100px; display: flex; align-items: center; gap: 8px; padding: 6px 8px; background: #24363d; border: 1px solid #718580; color: #d7e3df; font-size: 12px; }
-.projection-control select { min-height: 32px; border: 1px solid #718580; color: #f9fbf8; background: #24363d; padding: 5px 10px; }
+.projection-control { position: absolute; z-index: 2; left: 25px; bottom: 52px; display: flex; align-items: center; gap: 8px; padding: 0; color: #d7e3df; font-size: 12px; text-shadow: 0 1px 3px #101c25; }
+.projection-control select { min-height: 32px; border: 0; color: #f9fbf8; background: transparent; padding: 5px 4px; }
+.projection-control option { background: #24363d; color: #f9fbf8; }
 .map .maplibregl-ctrl-group button { width: 30px; height: 30px; }
 @media (max-width: 650px) { .projection-control { display: none; } }
 
