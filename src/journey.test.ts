@@ -13,6 +13,7 @@ it("only maps a verified club in its named league, preserving unknown gaps", () 
   expect(locateClub("Kärpät", "Liiga", [], [{...locations[0], coordinates: null}]).coordinates).toBeNull();
   const manual = {...locations[0], city: "Manually corrected city", coordinates: [24, 64] as [number, number]};
   expect(locateClub("Karpat", "Liiga", [], [manual, ...locations]).coordinates).toEqual([24, 64]);
+  expect(locateClub("Karpat", "Liiga", [], [{...locations[0], source: null, coordinateSource: "https://example.com/city"}]).source).toBe("https://example.com/city");
 });
 
 it("starts at birthplace and keeps all recorded stints and zero statistics", () => {

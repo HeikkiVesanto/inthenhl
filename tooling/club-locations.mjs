@@ -4,7 +4,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const clubKey = (value) => String(value ?? '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const pairKey = (name, league) => `${clubKey(name)}|${clubKey(league)}`;
-const hasLocation = (entry) => Array.isArray(entry.coordinates) && typeof entry.city === 'string' && entry.city.trim() && typeof entry.source === 'string' && entry.source.startsWith('https://');
+const locationSource = entry => typeof entry.source === 'string' && entry.source.trim() ? entry.source : entry.coordinateSource;
+const hasLocation = (entry) => Array.isArray(entry.coordinates) && typeof entry.city === 'string' && entry.city.trim() && typeof locationSource(entry) === 'string' && locationSource(entry).startsWith('https://');
 
 export function validateRegistry(registry) {
   if (!registry || registry.schemaVersion !== 1 || !Array.isArray(registry.locations)) throw new Error('Invalid club locations registry');
@@ -15,7 +16,7 @@ export function validateRegistry(registry) {
       const c = entry.coordinates;
       if (!Array.isArray(c) || c.length !== 2 || !c.every(Number.isFinite) || Math.abs(c[0]) > 180 || Math.abs(c[1]) > 90) throw new Error(`Invalid coordinates at location ${index}`);
       if (typeof entry.city !== 'string' || !entry.city.trim()) throw new Error(`City required at location ${index}`);
-      try { if (new URL(entry.source).protocol !== 'https:') throw new Error(); } catch { throw new Error(`HTTPS source required at location ${index}`); }
+      try { if (new URL(locationSource(entry)).protocol !== 'https:') throw new Error(); } catch { throw new Error(`HTTPS source or coordinateSource required at location ${index}`); }
       for (const name of entry.names) for (const league of entry.leagues) {
         const key = pairKey(name, league), previous = mapped.get(key);
         if (previous && (previous[0] !== c[0] || previous[1] !== c[1])) throw new Error(`Conflicting coordinates for ${name} / ${league}`);

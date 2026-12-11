@@ -337,9 +337,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [-73.754722, 42.648611],
-"city": "Albany",
-"source": "https://en.wikipedia.org/wiki/MVP_Arena"
+      "coordinates": [
+        -73.754722,
+        42.648611
+      ],
+      "city": "Albany",
+      "source": "https://en.wikipedia.org/wiki/MVP_Arena"
     },
     {
       "names": [
@@ -1365,9 +1368,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [11.942400, 58.347800],
-"city": "Uddevalla",
-"source": "https://www.swehockey.se/distrikt/bohuslaen-dals-ishockeyfoerbund/bohuslaen-dals-ishockeyfoerbund/kontakta-oss/"
+      "coordinates": [
+        11.9424,
+        58.3478
+      ],
+      "city": "Uddevalla",
+      "source": "https://www.swehockey.se/distrikt/bohuslaen-dals-ishockeyfoerbund/bohuslaen-dals-ishockeyfoerbund/kontakta-oss/"
     },
     {
       "names": [
@@ -1937,9 +1943,12 @@
       "leagues": [
         "T1EBHL"
       ],
-      "coordinates": [-88.046110, 41.747780],
-"city": "Woodridge",
-"source": "https://nationals.usahockey.com/news_article/show/231965"
+      "coordinates": [
+        -88.04611,
+        41.74778
+      ],
+      "city": "Woodridge",
+      "source": "https://nationals.usahockey.com/news_article/show/231965"
     },
     {
       "names": [
@@ -2187,9 +2196,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [15.625970, 60.603570],
-"city": "Falun",
-"source": "https://www.swehockey.se/distrikt/dalarnas-ishockeyfoerbund/dalarnas-ishockeyfoerbund/kontakt/"
+      "coordinates": [
+        15.62597,
+        60.60357
+      ],
+      "city": "Falun",
+      "source": "https://www.swehockey.se/distrikt/dalarnas-ishockeyfoerbund/dalarnas-ishockeyfoerbund/kontakt/"
     },
     {
       "names": [
@@ -2364,7 +2376,7 @@
       ],
       "city": "Penza",
       "coordinates": [
-        45.0,
+        45,
         53.1959
       ],
       "source": null,
@@ -2379,7 +2391,7 @@
       ],
       "city": "Penza",
       "coordinates": [
-        45.0,
+        45,
         53.1959
       ],
       "source": null,
@@ -3408,9 +3420,12 @@
       "leagues": [
         "Rikspucken"
       ],
-      "coordinates": [17.141740, 60.674520],
-"city": "Gävle",
-"source": "https://www.laget.se/gastriklands-ishockeyforbund/Contact"
+      "coordinates": [
+        17.14174,
+        60.67452
+      ],
+      "city": "Gävle",
+      "source": "https://www.laget.se/gastriklands-ishockeyforbund/Contact"
     },
     {
       "names": [
@@ -3625,9 +3640,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [11.967500, 57.707500],
-"city": "Göteborg",
-"source": "https://www.gbgif.se/"
+      "coordinates": [
+        11.9675,
+        57.7075
+      ],
+      "city": "Göteborg",
+      "source": "https://www.gbgif.se/"
     },
     {
       "names": [
@@ -3874,9 +3892,12 @@
       "leagues": [
         "J18 Div.1"
       ],
-      "coordinates": [14.999940, 60.730300],
-"city": "Leksand",
-"source": "https://stats.swehockey.se/Teams/Info/Contacts/9264"
+      "coordinates": [
+        14.99994,
+        60.7303
+      ],
+      "city": "Leksand",
+      "source": "https://stats.swehockey.se/Teams/Info/Contacts/9264"
     },
     {
       "names": [
@@ -4497,9 +4518,12 @@
       "leagues": [
         "U15-Elit"
       ],
-      "coordinates": [7.883330, 46.293700],
-"city": "Visp",
-"source": "https://mj.hcsierre.ch/vwf-1"
+      "coordinates": [
+        7.88333,
+        46.2937
+      ],
+      "city": "Visp",
+      "source": "https://mj.hcsierre.ch/vwf-1"
     },
     {
       "names": [
@@ -4561,9 +4585,12 @@
       "leagues": [
         "Finland-2"
       ],
-      "coordinates": [25.105000, 60.403380],
-"city": "Kerava",
-"source": "https://en.wikipedia.org/wiki/HC_Keski-Uusimaa"
+      "coordinates": [
+        25.105,
+        60.40338
+      ],
+      "city": "Kerava",
+      "source": "https://en.wikipedia.org/wiki/HC_Keski-Uusimaa"
     },
     {
       "names": [
@@ -4647,9 +4674,12 @@
       "leagues": [
         "Ger-Jr."
       ],
-     "coordinates": [8.466040, 49.489100],
-"city": "Mannheim",
-"source": "https://de.wikipedia.org/wiki/Adler_Mannheim"
+      "coordinates": [
+        8.46604,
+        49.4891
+      ],
+      "city": "Mannheim",
+      "source": "https://de.wikipedia.org/wiki/Adler_Mannheim"
     },
     {
       "names": [
@@ -6779,9 +6809,12 @@
       "leagues": [
         "MMCR"
       ],
-      "coordinates": [15.590560, 49.400280],
-"city": "Jihlava",
-"source": "https://vysocina.ceskyhokej.cz/club/detail/188"
+      "coordinates": [
+        15.59056,
+        49.40028
+      ],
+      "city": "Jihlava",
+      "source": "https://vysocina.ceskyhokej.cz/club/detail/188"
     },
     {
       "names": [
@@ -6790,9 +6823,12 @@
       "leagues": [
         "ODM"
       ],
-      "coordinates": [15.590560, 49.400280],
-"city": "Jihlava",
-"source": "https://vysocina.ceskyhokej.cz/club/detail/188"
+      "coordinates": [
+        15.59056,
+        49.40028
+      ],
+      "city": "Jihlava",
+      "source": "https://vysocina.ceskyhokej.cz/club/detail/188"
     },
     {
       "names": [
@@ -6861,9 +6897,12 @@
       "leagues": [
         "J18 Div.1"
       ],
-      "coordinates": [14.152420, 56.031290],
-"city": "Kristianstad",
-"source": "https://stats.swehockey.se/Teams/Info/TeamRoster/2930"
+      "coordinates": [
+        14.15242,
+        56.03129
+      ],
+      "city": "Kristianstad",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/2930"
     },
     {
       "names": [
@@ -6872,9 +6911,12 @@
       "leagues": [
         "J20 Div.1"
       ],
-      "coordinates": [14.152420, 56.031290],
-"city": "Kristianstad",
-"source": "https://stats.swehockey.se/Teams/Info/TeamRoster/2930"
+      "coordinates": [
+        14.15242,
+        56.03129
+      ],
+      "city": "Kristianstad",
+      "source": "https://stats.swehockey.se/Teams/Info/TeamRoster/2930"
     },
     {
       "names": [
@@ -6928,9 +6970,12 @@
       "leagues": [
         "KHL"
       ],
-      "coordinates": [116.274664, 39.909989],
-"city": "Beijing",
-"source": "https://en.wikipedia.org/wiki/Wukesong_Arena"
+      "coordinates": [
+        116.274664,
+        39.909989
+      ],
+      "city": "Beijing",
+      "source": "https://en.wikipedia.org/wiki/Wukesong_Arena"
     },
     {
       "names": [
@@ -7928,9 +7973,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [17.306300, 62.391290],
-"city": "Sundsvall",
-"source": "https://www.swehockey.se/distrikt/medelpads-ishockeyfoerbund/"
+      "coordinates": [
+        17.3063,
+        62.39129
+      ],
+      "city": "Sundsvall",
+      "source": "https://www.swehockey.se/distrikt/medelpads-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -8495,9 +8543,12 @@
       "leagues": [
         "MMCR"
       ],
-      "coordinates": [18.292500, 49.835560],
-"city": "Ostrava",
-"source": "https://moravskoslezsky.ceskyhokej.cz/club/detail/190"
+      "coordinates": [
+        18.2925,
+        49.83556
+      ],
+      "city": "Ostrava",
+      "source": "https://moravskoslezsky.ceskyhokej.cz/club/detail/190"
     },
     {
       "names": [
@@ -8580,9 +8631,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [22.154650, 65.584150],
-"city": "Luleå",
-"source": "https://www.swehockey.se/distrikt/norrbottens-ishockeyfoerbund/"
+      "coordinates": [
+        22.15465,
+        65.58415
+      ],
+      "city": "Luleå",
+      "source": "https://www.swehockey.se/distrikt/norrbottens-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -8750,7 +8804,7 @@
       ],
       "city": "Columbus",
       "coordinates": [
-        -83.0,
+        -83,
         39.9612
       ],
       "source": null,
@@ -8938,9 +8992,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [15.206600, 59.274120],
-"city": "Örebro",
-"source": "https://www.swehockey.se/orebro-laens-ishockeyfoerbund/"
+      "coordinates": [
+        15.2066,
+        59.27412
+      ],
+      "city": "Örebro",
+      "source": "https://www.swehockey.se/orebro-laens-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -8964,9 +9021,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [15.621570, 58.410860],
-"city": "Linköping",
-"source": "https://www.swehockey.se/distrikt/oestergoetlands-ishockeyfoerbund/"
+      "coordinates": [
+        15.62157,
+        58.41086
+      ],
+      "city": "Linköping",
+      "source": "https://www.swehockey.se/distrikt/oestergoetlands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -9256,9 +9316,12 @@
       "leagues": [
         "ODM"
       ],
-      "coordinates": [13.377590, 49.747470],
-"city": "Plzeň",
-"source": "https://plzensky.ceskyhokej.cz/competition/teams/27"
+      "coordinates": [
+        13.37759,
+        49.74747
+      ],
+      "city": "Plzeň",
+      "source": "https://plzensky.ceskyhokej.cz/competition/teams/27"
     },
     {
       "names": [
@@ -9544,9 +9607,12 @@
       "leagues": [
         "U20 SM-liiga"
       ],
-      "coordinates": [13.043990, 47.799410],
-"city": "Salzburg",
-"source": "https://www.eliteprospects.com/team/2524/rb-hockey-juniors"
+      "coordinates": [
+        13.04399,
+        47.79941
+      ],
+      "city": "Salzburg",
+      "source": "https://www.eliteprospects.com/team/2524/rb-hockey-juniors"
     },
     {
       "names": [
@@ -10693,9 +10759,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [13.000730, 55.605870],
-"city": "Malmö",
-"source": "https://www.swehockey.se/distrikt/skaanes-ishockeyfoerbund/"
+      "coordinates": [
+        13.00073,
+        55.60587
+      ],
+      "city": "Malmö",
+      "source": "https://www.swehockey.se/distrikt/skaanes-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -10704,9 +10773,12 @@
       "leagues": [
         "Sweden-3"
       ],
-      "coordinates": [13.501100, 59.407600],
-"city": "Karlstad",
-"source": "https://www.eurohockey.com/arena/290-lfbergs-arena.html"
+      "coordinates": [
+        13.5011,
+        59.4076
+      ],
+      "city": "Karlstad",
+      "source": "https://www.eurohockey.com/arena/290-lfbergs-arena.html"
     },
     {
       "names": [
@@ -10715,9 +10787,12 @@
       "leagues": [
         "Swe-Jr."
       ],
-      "coordinates": [13.501100, 59.407600],
-"city": "Karlstad",
-"source": "https://www.eurohockey.com/arena/290-lfbergs-arena.html"
+      "coordinates": [
+        13.5011,
+        59.4076
+      ],
+      "city": "Karlstad",
+      "source": "https://www.eurohockey.com/arena/290-lfbergs-arena.html"
     },
     {
       "names": [
@@ -10866,9 +10941,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [14.809060, 56.877670],
-"city": "Växjö",
-"source": "https://www.swehockey.se/smaalands-ishockeyfoerbund/"
+      "coordinates": [
+        14.80906,
+        56.87767
+      ],
+      "city": "Växjö",
+      "source": "https://www.swehockey.se/smaalands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -10877,9 +10955,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [14.809060, 56.877670],
-"city": "Växjö",
-"source": "https://www.swehockey.se/smaalands-ishockeyfoerbund/"
+      "coordinates": [
+        14.80906,
+        56.87767
+      ],
+      "city": "Växjö",
+      "source": "https://www.swehockey.se/smaalands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -10888,9 +10969,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [17.625250, 59.195540],
-"city": "Södertälje",
-"source": "https://www.swehockey.se/soedermanlands-ishockeyfoerbund/om-oss/foerbundet/"
+      "coordinates": [
+        17.62525,
+        59.19554
+      ],
+      "city": "Södertälje",
+      "source": "https://www.swehockey.se/soedermanlands-ishockeyfoerbund/om-oss/foerbundet/"
     },
     {
       "names": [
@@ -11386,9 +11470,12 @@
       "leagues": [
         "T1EHL 18U"
       ],
-      "coordinates": [-90.429840, 38.713110],
-"city": "Maryland Heights",
-"source": "https://www.stlaaablues.com/parent-resources/home-rink-information/4299"
+      "coordinates": [
+        -90.42984,
+        38.71311
+      ],
+      "city": "Maryland Heights",
+      "source": "https://www.stlaaablues.com/parent-resources/home-rink-information/4299"
     },
     {
       "names": [
@@ -11501,9 +11588,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [18.068710, 59.329380],
-"city": "Stockholm",
-"source": "https://www.stockholmhockey.se/taevling/distriktslag/"
+      "coordinates": [
+        18.06871,
+        59.32938
+      ],
+      "city": "Stockholm",
+      "source": "https://www.stockholmhockey.se/taevling/distriktslag/"
     },
     {
       "names": [
@@ -11512,9 +11602,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [18.068710, 59.329380],
-"city": "Stockholm",
-"source": "https://www.stockholmhockey.se/taevling/distriktslag/"
+      "coordinates": [
+        18.06871,
+        59.32938
+      ],
+      "city": "Stockholm",
+      "source": "https://www.stockholmhockey.se/taevling/distriktslag/"
     },
     {
       "names": [
@@ -11539,7 +11632,7 @@
       ],
       "city": "Sudbury",
       "coordinates": [
-        -81.0,
+        -81,
         46.49
       ],
       "source": null,
@@ -11554,7 +11647,7 @@
       ],
       "city": "Sudbury",
       "coordinates": [
-        -81.0,
+        -81,
         46.49
       ],
       "source": null,
@@ -11673,9 +11766,12 @@
       "leagues": [
         "EmJHL"
       ],
-      "coordinates": [-82.525830, 27.526940],
-"city": "Ellenton",
-"source": "https://en.wikipedia.org/wiki/Tampa_Bay_Juniors"
+      "coordinates": [
+        -82.52583,
+        27.52694
+      ],
+      "city": "Ellenton",
+      "source": "https://en.wikipedia.org/wiki/Tampa_Bay_Juniors"
     },
     {
       "names": [
@@ -11684,9 +11780,12 @@
       "leagues": [
         "U16 Elit"
       ],
-      "coordinates": [17.937938, 62.632275],
-"city": "Härnösand",
-"source": "https://www.eliteprospects.com/team/16343/team-adalen-u16"
+      "coordinates": [
+        17.937938,
+        62.632275
+      ],
+      "city": "Härnösand",
+      "source": "https://www.eliteprospects.com/team/16343/team-adalen-u16"
     },
     {
       "names": [
@@ -11854,9 +11953,12 @@
       "leagues": [
         "ECEL 16U"
       ],
-      "coordinates": [-79.498270, 43.836100],
-"city": "Vaughan",
-"source": "https://www.eliteprospects.com/team/13238/the-hill-academy-u16-prep/2017-2018"
+      "coordinates": [
+        -79.49827,
+        43.8361
+      ],
+      "city": "Vaughan",
+      "source": "https://www.eliteprospects.com/team/13238/the-hill-academy-u16-prep/2017-2018"
     },
     {
       "names": [
@@ -11865,9 +11967,12 @@
       "leagues": [
         "CSSHLE U18"
       ],
-      "coordinates": [-79.498270, 43.836100],
-"city": "Vaughan",
-"source": "https://www.eliteprospects.com/team/13238/the-hill-academy-u16-prep/2017-2018"
+      "coordinates": [
+        -79.49827,
+        43.8361
+      ],
+      "city": "Vaughan",
+      "source": "https://www.eliteprospects.com/team/13238/the-hill-academy-u16-prep/2017-2018"
     },
     {
       "names": [
@@ -12510,9 +12615,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [17.638890, 59.858820],
-"city": "Uppsala",
-"source": "https://www.swehockey.se/distrikt/upplands-ishockeyfoerbund/om-oss/kontakta-oss/"
+      "coordinates": [
+        17.63889,
+        59.85882
+      ],
+      "city": "Uppsala",
+      "source": "https://www.swehockey.se/distrikt/upplands-ishockeyfoerbund/om-oss/kontakta-oss/"
     },
     {
       "names": [
@@ -12521,9 +12629,12 @@
       "leagues": [
         "MMCR"
       ],
-      "coordinates": [14.041670, 50.658330],
-"city": "Ústí nad Labem",
-"source": "https://ustecky.ceskyhokej.cz/"
+      "coordinates": [
+        14.04167,
+        50.65833
+      ],
+      "city": "Ústí nad Labem",
+      "source": "https://ustecky.ceskyhokej.cz/"
     },
     {
       "names": [
@@ -12607,9 +12718,12 @@
       "leagues": [
         "U15-Elit"
       ],
-      "coordinates": [7.883330, 46.293700],
-"city": "Visp",
-"source": "https://mj.hcsierre.ch/vwf-1"
+      "coordinates": [
+        7.88333,
+        46.2937
+      ],
+      "city": "Visp",
+      "source": "https://mj.hcsierre.ch/vwf-1"
     },
     {
       "names": [
@@ -12618,9 +12732,12 @@
       "leagues": [
         "U17-Top"
       ],
-      "coordinates": [7.883330, 46.293700],
-"city": "Visp",
-"source": "https://mj.hcsierre.ch/vwf-1"
+      "coordinates": [
+        7.88333,
+        46.2937
+      ],
+      "city": "Visp",
+      "source": "https://mj.hcsierre.ch/vwf-1"
     },
     {
       "names": [
@@ -12704,9 +12821,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [13.503570, 59.379300],
-"city": "Karlstad",
-"source": "https://www.swehockey.se/distrikt/vaermlands-ishockeyfoerbund/"
+      "coordinates": [
+        13.50357,
+        59.3793
+      ],
+      "city": "Karlstad",
+      "source": "https://www.swehockey.se/distrikt/vaermlands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -12715,9 +12835,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [13.503570, 59.379300],
-"city": "Karlstad",
-"source": "https://www.swehockey.se/distrikt/vaermlands-ishockeyfoerbund/"
+      "coordinates": [
+        13.50357,
+        59.3793
+      ],
+      "city": "Karlstad",
+      "source": "https://www.swehockey.se/distrikt/vaermlands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -13011,9 +13134,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [20.259722, 63.828425],
-"city": "Umeå",
-"source": "https://www.swehockey.se/vaesterbottens-ishockeyfoerbund/"
+      "coordinates": [
+        20.259722,
+        63.828425
+      ],
+      "city": "Umeå",
+      "source": "https://www.swehockey.se/vaesterbottens-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -13022,9 +13148,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [13.845060, 58.391180],
-"city": "Skövde",
-"source": "https://www.swehockey.se/distrikt/vastergotlandsishockeyforbund"
+      "coordinates": [
+        13.84506,
+        58.39118
+      ],
+      "city": "Skövde",
+      "source": "https://www.swehockey.se/distrikt/vastergotlandsishockeyforbund"
     },
     {
       "names": [
@@ -13048,9 +13177,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [16.552759, 59.616174],
-"city": "Västerås",
-"source": "https://www.swehockey.se/distrikt/vaestmanlands-ishockeyfoerbund/"
+      "coordinates": [
+        16.552759,
+        59.616174
+      ],
+      "city": "Västerås",
+      "source": "https://www.swehockey.se/distrikt/vaestmanlands-ishockeyfoerbund/"
     },
     {
       "names": [
@@ -13139,9 +13271,12 @@
       "leagues": [
         "KHL"
       ],
-      "coordinates": [37.938611, 55.798333],
-"city": "Balashikha",
-"source": "https://en.wikipedia.org/wiki/Balashikha_Arena"
+      "coordinates": [
+        37.938611,
+        55.798333
+      ],
+      "city": "Balashikha",
+      "source": "https://en.wikipedia.org/wiki/Balashikha_Arena"
     },
     {
       "names": [
@@ -13264,9 +13399,12 @@
       "leagues": [
         "AYHL 13U"
       ],
-      "coordinates": [-75.789360, 41.325910],
-"city": "Pittston",
-"source": "https://wbsjrknights.com/"
+      "coordinates": [
+        -75.78936,
+        41.32591
+      ],
+      "city": "Pittston",
+      "source": "https://wbsjrknights.com/"
     },
     {
       "names": [
@@ -13435,9 +13573,12 @@
       "leagues": [
         "15U AAA"
       ],
-      "coordinates": [-72.791210, 41.393708],
-"city": "Northford",
-"source": "https://myhockeyrankings.com/game-preview?g=1287630&y=2025"
+      "coordinates": [
+        -72.79121,
+        41.393708
+      ],
+      "city": "Northford",
+      "source": "https://myhockeyrankings.com/game-preview?g=1287630&y=2025"
     },
     {
       "names": [
@@ -13446,9 +13587,12 @@
       "leagues": [
         "BEAST 15U"
       ],
-      "coordinates": [-72.791210, 41.393708],
-"city": "Northford",
-"source": "https://myhockeyrankings.com/game-preview?g=1287630&y=2025"
+      "coordinates": [
+        -72.79121,
+        41.393708
+      ],
+      "city": "Northford",
+      "source": "https://myhockeyrankings.com/game-preview?g=1287630&y=2025"
     },
     {
       "names": [
@@ -13546,9 +13690,12 @@
       "leagues": [
         "U16 Mestis"
       ],
-      "coordinates": [24.550000, 64.083333],
-"city": "Ylivieska",
-"source": "https://www.eliteprospects.com/team/11895/yjk-u16"
+      "coordinates": [
+        24.55,
+        64.083333
+      ],
+      "city": "Ylivieska",
+      "source": "https://www.eliteprospects.com/team/11895/yjk-u16"
     },
     {
       "names": [
@@ -13647,9 +13794,12 @@
       "leagues": [
         "MMCR"
       ],
-      "coordinates": [17.666940, 49.233060],
-"city": "Zlín",
-"source": "https://zlinsky.ceskyhokej.cz/"
+      "coordinates": [
+        17.66694,
+        49.23306
+      ],
+      "city": "Zlín",
+      "source": "https://zlinsky.ceskyhokej.cz/"
     },
     {
       "names": [
@@ -13658,9 +13808,12 @@
       "leagues": [
         "ODM"
       ],
-      "coordinates": [17.666940, 49.233060],
-"city": "Zlín",
-"source": "https://zlinsky.ceskyhokej.cz/"
+      "coordinates": [
+        17.66694,
+        49.23306
+      ],
+      "city": "Zlín",
+      "source": "https://zlinsky.ceskyhokej.cz/"
     },
     {
       "names": [

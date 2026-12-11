@@ -2,11 +2,11 @@
 
 ## Edit career club locations on GitHub
 
-Edit [club_locations.json](https://github.com/HeikkiVesanto/inthenhl/edit/main/data/club_locations.json). Keep the entry's `names` and `leagues` intact; fill `city`, `coordinates` and `source` using a reliable public HTTPS source. Coordinates are decimal degrees in `[longitude, latitude]` order. Existing registry coordinates, city, source, notes and other authored fields are preserved. A city point is acceptable when the venue is unknown; do not describe it as a historical arena. Leave uncertain locations null.
+Edit [club_locations.json](https://github.com/HeikkiVesanto/inthenhl/edit/main/data/club_locations.json). Keep the entry's `names` and `leagues` intact; fill `city`, `coordinates` and an HTTPS URL in `source` or `coordinateSource`. A nonempty `source` takes priority; otherwise the coordinate source is used. Coordinates are decimal degrees in `[longitude, latitude]` order. Existing registry coordinates, city, source, notes and other authored fields are preserved. A city point is acceptable when the venue is unknown; do not describe it as a historical arena. Leave uncertain locations null.
 
 The [unmapped clubs report](https://github.com/HeikkiVesanto/inthenhl/blob/main/data/unmapped_clubs.json) shows unresolved club/league pairs and affected players. Earlier manual coordinates and notes in that file are retained, including after a club is resolved; the registry is authoritative for maps. The 19 initially entered report locations have been carried into the registry. New missing clubs are added automatically. `count` includes saved report entries; `unmappedCount` is the current unresolved total.
 
-The build validates the registry before writing either file. Invalid coordinates or a missing city/source stop publication without rewriting your edits. No geocoding service or Nominatim request is used.
+The build validates the registry before writing either file. Invalid coordinates or a missing city/source URL stop publication without rewriting your edits. No geocoding service or Nominatim request is used.
 
 `arenas.json` contains manually maintained arena locations. `birthplaces.json` is a permanent cache keyed by normalized city, region, and birth country. Coordinates were matched from the GeoNames cities500 dataset (https://www.geonames.org/; CC BY 4.0); individual matches link to their GeoNames records. Ambiguous or unmatched names remain null. Enrich explicitly with `python scripts/ingest.py --geonames path/to/cities500.zip`; scheduled runs use the committed cache and make no geocoding requests.
 

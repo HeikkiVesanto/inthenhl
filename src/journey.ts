@@ -3,6 +3,7 @@ import registryData from "../data/club_locations.json";
 
 export interface ClubLocation {
   names: string[]; leagues: string[]; city: string | null; coordinates: [number, number] | null; source: string | null;
+  coordinateSource?: string | null;
 }
 export interface JourneyStop extends Omit<JourneyRecord, "firstSeason" | "lastSeason"> {
   firstSeason?: number; lastSeason?: number;
@@ -10,13 +11,14 @@ export interface JourneyStop extends Omit<JourneyRecord, "firstSeason" | "lastSe
   precision: "birthplace" | "city" | null;
 }
 export const clubLocations = registryData.locations as ClubLocation[];
+const locationSource = (entry: ClubLocation) => entry.source?.trim() ? entry.source : entry.coordinateSource;
 export function clubKey(name: string): string {
   return name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 export function locateClub(name: string, league: string, teams: Team[], locations = clubLocations): Pick<JourneyStop, "coordinates" | "city" | "source" | "precision"> {
   const key = clubKey(name);
-  const location = locations.find(entry => entry.coordinates && entry.city && entry.source?.startsWith("https://") && entry.leagues.some(alias => clubKey(alias) === clubKey(league)) && entry.names.some(alias => clubKey(alias) === key));
-  if (location) return {coordinates: location.coordinates, city: location.city, source: location.source, precision: "city"};
+  const location = locations.find(entry => entry.coordinates && entry.city && locationSource(entry)?.startsWith("https://") && entry.leagues.some(alias => clubKey(alias) === clubKey(league)) && entry.names.some(alias => clubKey(alias) === key));
+  if (location) return {coordinates: location.coordinates, city: location.city, source: locationSource(location) || null, precision: "city"};
   if (clubKey(league) === "nhl") {
     const team = teams.find(t => clubKey(t.name) === key || (t.id === "MTL" && key === "montralcanadiens"));
     if (team) return {coordinates: team.coordinates, city: team.city, source: "https://www.nhl.com/info/teams", precision: "city"};

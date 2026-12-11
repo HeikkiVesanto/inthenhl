@@ -25,6 +25,15 @@ test('rejects invalid manually entered coordinates and sources', () => {
   assert.throws(() => collectUnmapped(dataset(), r), /HTTPS/);
 });
 
+test('accepts a coordinate source without overwriting authored fields', () => {
+  const r = registry();
+  r.locations[0].source = null;
+  r.locations[0].coordinateSource = 'https://example.com/city';
+  const before = JSON.stringify(r.locations[0]);
+  assert.equal(collectUnmapped(dataset(), r).unmappedCount, 2);
+  assert.equal(JSON.stringify(r.locations[0]), before);
+});
+
 test('preserves manual entries and generates idempotently', async () => {
   const root = await mkdtemp(join(tmpdir(), 'clubs-'));
   try {
