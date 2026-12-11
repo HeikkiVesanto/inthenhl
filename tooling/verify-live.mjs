@@ -29,6 +29,12 @@ export async function verifyLive(fetcher = fetch) {
     assert.ok(response.headers.get('link')?.includes(`<${root}>`), `${host}: canonical URL`);
     assert.ok(!response.headers.get('x-robots-tag')?.includes('noindex'), `${host}: production indexing`);
     assert.ok(response.headers.get('content-security-policy'), `${host}: security headers`);
+    const policy = new Map(response.headers.get('content-security-policy').split(';').map(directive => {
+      const [name, ...sources] = directive.trim().split(/\s+/);
+      return [name, sources];
+    }));
+    assert.ok(policy.get('script-src')?.includes('https://static.cloudflareinsights.com'), `${host}: analytics script allowed by security policy`);
+    assert.ok(policy.get('connect-src')?.includes('https://cloudflareinsights.com') && policy.get('connect-src')?.includes("'self'"), `${host}: analytics reporting allowed by security policy`);
 
     const dataResponse = await fetcher(`${root}data/dataset.json`, options());
     assert.equal(dataResponse.status, 200, `${host}: dataset status`);
