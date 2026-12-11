@@ -20,8 +20,10 @@ export async function activeRelease(account, script, token, fetcher = fetch) {
   if (!Array.isArray(versions)) throw new Error(`Invalid deployment versions for ${script}`);
   if (versions.length !== 1 || versions[0].percentage !== 100) return null;
   if (typeof versions[0].version_id !== 'string') throw new Error(`Invalid deployed version ID for ${script}`);
-  const version = await get(`${base}/versions/${encodeURIComponent(versions[0].version_id)}`);
-  return version.annotations?.['workers/tag'] ?? null;
+  // A deployment may reference a version no longer available from the API.
+  // Its release cannot be verified, so publish the prepared release again.
+  const version = await get(`${base}/versions/${encodeURIComponent(versions[0].version_id)}`, true);
+  return version?.annotations?.['workers/tag'] ?? null;
 }
 
 export async function needsDeployment(account, token, hash, force = false, fetcher = fetch) {

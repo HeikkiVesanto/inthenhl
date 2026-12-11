@@ -23,3 +23,12 @@ test('authorization failure stops safely; force deliberately bypasses comparison
   await assert.rejects(activeRelease('account', 'script', 'secret', async () => ({ ok: false, status: 403 })), /HTTP 403/);
   assert.equal(await needsDeployment('account', 'secret', 'A', true, async () => { throw Error('not called'); }), true);
 });
+test('a missing active version requires redeployment; permission failures still stop', async () => {
+  const missingVersion = async url => url.endsWith('/deployments')
+    ? ok({ deployments: [{ versions: [{ version_id: 'missing', percentage: 100 }] }] })
+    : { ok: false, status: 404 };
+  assert.equal(await needsDeployment('account', 'secret', 'A', false, missingVersion), true);
+  await assert.rejects(activeRelease('account', 'script', 'secret', async url => url.endsWith('/deployments')
+    ? ok({ deployments: [{ versions: [{ version_id: 'private', percentage: 100 }] }] })
+    : { ok: false, status: 403 }), /HTTP 403/);
+});
