@@ -1,0 +1,36 @@
+{
+  "players": {
+    "8477939": {
+      "nationality": "SWE",
+      "source": "https://www.nhl.com/news/william-nylander-status-for-sweden-at-milano-cortina"
+    },
+    "8477444": {
+      "nationality": "SWE",
+      "source": "https://www.nhl.com/kraken/news/topic/press-releases/seattle-kraken-agree-to-terms-with-left-wing-andre-burakovsky-334967640"
+    },
+    "8476874": {
+      "source": "https://www.nhl.com/wild/team/injury-report",
+      "player": {
+        "name": "Olli Maatta",
+        "position": "D",
+        "number": 3,
+        "nationality": "FIN",
+        "nationalityBasis": "birth-country",
+        "birthCity": "Jyväskylä",
+        "birthCountry": "FIN",
+        "birthStateProvince": "",
+        "birthplace": [
+          25.7473,
+          62.2426
+        ],
+        "team": "MIN",
+        "league": "NHL",
+        "nhlAffiliate": null,
+        "rosterStatus": "IR"
+      },
+      "rosterStatus": "IR",
+      "validUntil": "2026-12-16"
+    }
+  },
+  "exclusions": {}
+}

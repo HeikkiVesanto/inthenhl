@@ -1,0 +1,89 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "inthenhl",
+  "main": "edge/worker.js",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": [
+      "/",
+      "/index.html",
+      "/robots.txt",
+      "/sitemap.xml",
+      "/about",
+      "/about/",
+      "/about/index.html",
+      "/demo",
+      "/demo/",
+      "/demo/index.html"
+    ]
+  },
+  "env": {
+    "production": {
+      "name": "inthenhl",
+      "workers_dev": false,
+      "routes": [
+        {
+          "pattern": "inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "finns.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "austrians.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "belarusians.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "swiss.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "czechs.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "germans.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "danes.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "french.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "latvians.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "norwegians.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "russians.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "slovaks.inthenhl.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "swedes.inthenhl.com",
+          "custom_domain": true
+        }
+      ]
+    }
+  }
+}

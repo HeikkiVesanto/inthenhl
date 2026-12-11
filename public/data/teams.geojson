@@ -1,0 +1,421 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.8765,
+          33.8078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0621,
+          42.3662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8766,
+          42.875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7219,
+          35.8033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0061,
+          39.9693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.0519,
+          51.0374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "CHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6742,
+          41.8807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0076,
+          39.7487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8103,
+          32.7905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.055,
+          42.3411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.497,
+          53.5469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.3256,
+          26.1584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2673,
+          34.043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1011,
+          44.9448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5693,
+          45.496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.171,
+          40.7336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7785,
+          36.1592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7258,
+          40.7117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9934,
+          40.7505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9272,
+          45.2969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1719,
+          39.9012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9892,
+          40.4396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.354,
+          47.6221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9012,
+          37.3329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2026,
+          38.6268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4519,
+          27.9427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3791,
+          43.6435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9011,
+          40.7683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.1089,
+          49.2778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1789,
+          36.1029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "WPG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.1436,
+          49.8928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0209,
+          38.8981
+        ]
+      }
+    }
+  ]
+}

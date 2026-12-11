@@ -1,0 +1,3505 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8471214,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8471215,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.0066,
+          53.39808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8473575,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.13553,
+          53.20767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8474150,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55276,
+          59.61617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8474189,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.45373,
+          55.68062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8474578,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9,
+          57.36667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8474593,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.14174,
+          60.67452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8474600,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.44744,
+          46.94809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475167,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.71525,
+          63.29091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475171,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.58661,
+          56.16156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475179,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.55151,
+          52.5876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475200,
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.13599,
+          53.75752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475218,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.43714,
+          60.4858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475287,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.78518,
+          61.48072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475462,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.42076,
+          50.08804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475683,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.13599,
+          53.75752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475692,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.74609,
+          59.91273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475765,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475798,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475799,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.53287,
+          46.84986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475831,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.12247,
+          47.85637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8475883,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.97662,
+          56.13615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476292,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.35,
+          49.68333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476341,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.93794,
+          62.63228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476448,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.85476,
+          59.62157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476453,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.10242,
+          44.60789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476455,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476457,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95279,
+          64.75067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476459,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476463,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476469,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.78518,
+          61.48072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476480,
+        "team": "WPG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.12028,
+          55.59528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476483,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.97114,
+          59.36128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476854,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.69437,
+          56.04673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476874,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.72088,
+          62.24147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476878,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.10589,
+          56.946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476881,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.42076,
+          50.08804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476882,
+        "team": "CHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.93545,
+          60.16952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476883,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.52722,
+          57.15222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476887,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.18333,
+          60.18333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476889,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.74941,
+          49.77445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476902,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.04099,
+          60.29414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476914,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.78518,
+          61.48072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476927,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.10589,
+          56.946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476979,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.94793,
+          58.90337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8476999,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.909694,
+          62.946194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477320,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.11792,
+          57.65893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477402,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9,
+          59.13333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477406,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.02376,
+          59.40398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477416,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.97662,
+          56.13615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477424,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.62146,
+          60.81462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477444,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.30528,
+          46.62472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477476,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.51601,
+          60.42481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477493,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.78712,
+          61.49911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477496,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.68864,
+          65.82518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477499,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.26869,
+          60.45148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477501,
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.42877,
+          55.1611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477505,
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477507,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477934,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.95,
+          50.93333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477939,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.08529,
+          51.05011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477940,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9187,
+          57.048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477942,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.37477,
+          47.42391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477953,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.67703,
+          62.89238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477956,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.43688,
+          49.77984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477960,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.77646,
+          62.93161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477964,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477969,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95279,
+          64.75067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8477971,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478009,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.06221,
+          53.68993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478024,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.93545,
+          60.16952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478042,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95279,
+          64.75067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478048,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478055,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.62157,
+          58.41086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478109,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.71525,
+          63.29091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478115,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.94082,
+          56.83324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478397,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.00073,
+          55.60587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478399,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55,
+          47.36667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478401,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.60796,
+          49.19522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478414,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.27916,
+          47.38615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478416,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.25802,
+          48.71441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478420,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.07926,
+          60.60416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478427,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.51127,
+          61.12724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478435,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.42076,
+          50.08804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478449,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5,
+          61.46667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478493,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478500,
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478508,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.42877,
+          55.1611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478550,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.39201,
+          54.89151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478831,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478859,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.79744,
+          65.13139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478864,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.13599,
+          53.75752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478872,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.88166,
+          49.21492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8478882,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8479406,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95279,
+          64.75067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8479407,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8479410,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.81502,
+          55.63794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8479425,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.83277,
+          50.20923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8479976,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.78712,
+          61.49911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480002,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.98912,
+          46.32536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480003,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.62597,
+          60.60357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480009,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.31965,
+          60.41699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480012,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3063,
+          62.39129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480036,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6522,
+          60.2052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480039,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.07418,
+          49.56144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480043,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.15242,
+          56.03129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480045,
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6522,
+          60.2052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480074,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.76281,
+          45.1787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480078,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.39312,
+          49.29785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480157,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.80906,
+          56.87767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480185,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.66667,
+          63.08333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480188,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480193,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.13599,
+          53.75752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480281,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480459,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55,
+          47.36667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480796,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.10674,
+          48.14816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480806,
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.65278,
+          67.13387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480829,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.78518,
+          61.48072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480830,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.72786,
+          53.36199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480839,
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.15765,
+          58.50517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480840,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480842,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3063,
+          62.39129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480843,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.60796,
+          49.19522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480873,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.63889,
+          59.85882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480878,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.47944,
+          65.31717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480893,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.72786,
+          53.36199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480947,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.93545,
+          60.16952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480995,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55276,
+          59.61617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481013,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.63889,
+          59.85882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481014,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481020,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.50339,
+          64.91314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481024,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9,
+          57.36667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481028,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.15324,
+          48.57442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481033,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.44744,
+          46.94809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481035,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.62597,
+          60.60357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481068,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.56653,
+          53.90019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481477,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.89851,
+          48.37154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481535,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.221667,
+          65.4375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481542,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.181389,
+          50.0275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481554,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.26869,
+          60.45148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481598,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2066,
+          59.27412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481601,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9782,
+          58.03717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481604,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.965,
+          57.91944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481607,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481611,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.01075,
+          53.19568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481617,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481624,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.36859,
+          54.99244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481641,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.04099,
+          60.29414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481656,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2049,
+          55.1904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481668,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.10589,
+          56.946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481711,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.26869,
+          60.45148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481716,
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.91413,
+          52.55968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481721,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.93136,
+          56.03742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481725,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96679,
+          57.70716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481726,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8481732,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482078,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96679,
+          57.70716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482079,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.59734,
+          47.23645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482100,
+        "team": "CAR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.0791,
+          52.96879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482113,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6522,
+          60.2052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482116,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.39441,
+          51.25435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482137,
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.36859,
+          54.99244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482165,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.09922,
+          68.96778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482166,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.96779,
+          54.74306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482171,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.26667,
+          63.16667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482175,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57549,
+          48.13743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482177,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482245,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.0971,
+          48.46204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482447,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482451,
+        "team": "CBJ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.26869,
+          60.45148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482475,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.36859,
+          54.99244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482476,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.99994,
+          60.7303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482482,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482487,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28204,
+          49.83465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482655,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.24608,
+          47.13713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482661,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55276,
+          59.61617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482667,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482726,
+        "team": "LAK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.80667,
+          32.78306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482758,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482759,
+        "team": "EDM"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482762,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.07612,
+          57.48719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482765,
+        "team": "WPG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.00086,
+          59.36004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482768,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3461,
+          53.5303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482775,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.32613,
+          62.48654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482783,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.56653,
+          53.90019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482866,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482877,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.15147,
+          50.34456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482929,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.10962,
+          59.28391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483425,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.90329,
+          47.34999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483436,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483460,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.29505,
+          49.39552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483463,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6522,
+          60.2052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483464,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.39454,
+          47.26266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483467,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483468,
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.26667,
+          50.38333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483476,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9,
+          59.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483490,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483491,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.95734,
+          43.80467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483495,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.62218,
+          49.08061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483499,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483500,
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483510,
+        "team": "WPG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95279,
+          64.75067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483515,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.25802,
+          48.71441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483525,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.42877,
+          55.1611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483609,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.42076,
+          50.08804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483668,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483669,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.82591,
+          48.59479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483678,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55276,
+          59.61617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483679,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483686,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.566667,
+          59.083333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483703,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483710,
+        "team": "TBL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.833333,
+          59.433333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483733,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.58608,
+          59.59737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483766,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99879,
+          39.96118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483771,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.10589,
+          56.946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8483930,
+        "team": "BOS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.28204,
+          49.83465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484153,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50357,
+          59.3793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484168,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.98229,
+          57.46417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484177,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.72846,
+          64.22728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484220,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.68694,
+          47.36121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484230,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8181,
+          58.07046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484234,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.12214,
+          55.78874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484238,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.00073,
+          55.60587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484240,
+        "team": "VAN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484304,
+        "team": "FLA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.56121,
+          57.39485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484321,
+        "team": "OTT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6522,
+          60.2052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484386,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.92828,
+          57.76638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484387,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.25017,
+          58.01046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484388,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.87368,
+          57.62987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484390,
+        "team": "CHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.0066,
+          53.39808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484783,
+        "team": "CHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.024,
+          52.8926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484794,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.74609,
+          59.91273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484797,
+        "team": "BUF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.59606,
+          61.55632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484859,
+        "team": "ANA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.74609,
+          59.91273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484860,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.34344,
+          55.44905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484938,
+        "team": "DAL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484958,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.61781,
+          55.75204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484984,
+        "team": "MTL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.13869,
+          56.31204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484987,
+        "team": "NJD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.31521,
+          54.94802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484994,
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.01075,
+          53.19568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484996,
+        "team": "COL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.75478,
+          55.88753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8484999,
+        "team": "WSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2049,
+          55.1904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485388,
+        "team": "NYI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485391,
+        "team": "CHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.13333,
+          59.23333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485594,
+        "team": "UTA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.024,
+          52.8926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485702,
+        "team": "MIN"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          61.42877,
+          55.1611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485957,
+        "team": "NYR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.42751,
+          57.54108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8486025,
+        "team": "WPG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8486103,
+        "team": "SJS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96679,
+          57.70716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8486189,
+        "team": "NSH"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.024,
+          52.8926
+        ]
+      }
+    }
+  ]
+}

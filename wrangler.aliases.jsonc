@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "inthenhl-aliases",
+  "main": "edge/aliases.js",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "env": {
+    "production": {
+      "name": "inthenhl-aliases",
+      "workers_dev": false,
+      "routes": [
+        {"pattern": "finnish.inthenhl.com", "custom_domain": true},
+        {"pattern": "suomalaiset.inthenhl.com", "custom_domain": true},
+        {"pattern": "suomi.inthenhl.com", "custom_domain": true}
+      ]
+    }
+  }
+}

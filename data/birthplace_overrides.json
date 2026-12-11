@@ -1,0 +1,54 @@
+{
+  "places": {
+    "lugnvik||swe": {
+      "city": "Lugnvik",
+      "region": "",
+      "country": "SWE",
+      "coordinates": [
+        17.909694,
+        62.946194
+      ],
+      "source": "https://en.wikipedia.org/wiki/Lugnvik"
+    },
+    "bocktrask||swe": {
+      "city": "Bockträsk",
+      "region": "",
+      "country": "SWE",
+      "coordinates": [
+        18.221667,
+        65.4375
+      ],
+      "source": "https://sv.wikipedia.org/wiki/Bocktr%C3%A4sk"
+    },
+    "zell||deu": {
+      "city": "Zell",
+      "region": "",
+      "country": "DEU",
+      "coordinates": [
+        7.181389,
+        50.0275
+      ],
+      "source": "https://en.wikipedia.org/wiki/Zell_(Mosel)"
+    },
+    "jarna||swe": {
+      "city": "Jarna",
+      "region": "",
+      "country": "SWE",
+      "coordinates": [
+        17.566667,
+        59.083333
+      ],
+      "source": "https://en.wikipedia.org/wiki/J%C3%A4rna,_S%C3%B6dert%C3%A4lje_Municipality"
+    },
+    "jarfalla||swe": {
+      "city": "Jarfalla",
+      "region": "",
+      "country": "SWE",
+      "coordinates": [
+        17.833333,
+        59.433333
+      ],
+      "source": "https://en.wikipedia.org/wiki/J%C3%A4rf%C3%A4lla_Municipality"
+    }
+  }
+}

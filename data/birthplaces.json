@@ -1,0 +1,3338 @@
+{
+  "lasalle|qc|can": {
+    "coordinates": [
+      -83.06095,
+      42.24481
+    ],
+    "source": "https://www.geonames.org/6050177",
+    "method": "geonames-city"
+  },
+  "aalborg||dnk": {
+    "coordinates": [
+      9.9187,
+      57.048
+    ],
+    "source": "https://www.geonames.org/2624886",
+    "method": "geonames-city"
+  },
+  "calgary|ab|can": {
+    "coordinates": [
+      -114.08529,
+      51.05011
+    ],
+    "source": "https://www.geonames.org/5913490",
+    "method": "geonames-city"
+  },
+  "brandon|mb|can": {
+    "coordinates": [
+      -99.95306,
+      49.84692
+    ],
+    "source": "https://www.geonames.org/5907896",
+    "method": "geonames-city"
+  },
+  "bellmawr|nj|usa": {
+    "coordinates": [
+      -75.09462,
+      39.86761
+    ],
+    "source": "https://www.geonames.org/4500750",
+    "method": "geonames-city"
+  },
+  "thunder bay|on|can": {
+    "coordinates": [
+      -89.25018,
+      48.38202
+    ],
+    "source": "https://www.geonames.org/6166142",
+    "method": "geonames-city"
+  },
+  "kamloops|bc|can": {
+    "coordinates": [
+      -120.3192,
+      50.66648
+    ],
+    "source": "https://www.geonames.org/5989045",
+    "method": "geonames-city"
+  },
+  "ypsilanti|mi|usa": {
+    "coordinates": [
+      -83.61299,
+      42.24115
+    ],
+    "source": "https://www.geonames.org/5015688",
+    "method": "geonames-city"
+  },
+  "pembroke pines|fl|usa": {
+    "coordinates": [
+      -80.22394,
+      26.00315
+    ],
+    "source": "https://www.geonames.org/4168139",
+    "method": "geonames-city"
+  },
+  "st. paul|mn|usa": {
+    "coordinates": [
+      -93.09327,
+      44.94441
+    ],
+    "source": "https://www.geonames.org/5045360",
+    "method": "geonames-city"
+  },
+  "denver|co|usa": {
+    "coordinates": [
+      -104.9847,
+      39.73915
+    ],
+    "source": "https://www.geonames.org/5419384",
+    "method": "geonames-city"
+  },
+  "keswick|on|can": {
+    "coordinates": [
+      -79.46632,
+      44.25011
+    ],
+    "source": "https://www.geonames.org/5991370",
+    "method": "geonames-city"
+  },
+  "sound beach|ny|usa": {
+    "coordinates": [
+      -72.96788,
+      40.95621
+    ],
+    "source": "https://www.geonames.org/5138704",
+    "method": "geonames-city"
+  },
+  "milford|ma|usa": {
+    "coordinates": [
+      -71.51617,
+      42.13982
+    ],
+    "source": "https://www.geonames.org/4943958",
+    "method": "geonames-city"
+  },
+  "plano|tx|usa": {
+    "coordinates": [
+      -96.69889,
+      33.01984
+    ],
+    "source": "https://www.geonames.org/4719457",
+    "method": "geonames-city"
+  },
+  "buffalo|ny|usa": {
+    "coordinates": [
+      -78.87837,
+      42.88645
+    ],
+    "source": "https://www.geonames.org/5110629",
+    "method": "geonames-city"
+  },
+  "bonney lake|wa|usa": {
+    "coordinates": [
+      -122.18651,
+      47.17705
+    ],
+    "source": "https://www.geonames.org/5787776",
+    "method": "geonames-city"
+  },
+  "novokuznetsk||rus": {
+    "coordinates": [
+      87.13599,
+      53.75752
+    ],
+    "source": "https://www.geonames.org/1496990",
+    "method": "geonames-city"
+  },
+  "grosse pointe|mi|usa": {
+    "coordinates": [
+      -82.91186,
+      42.38615
+    ],
+    "source": "https://www.geonames.org/4994862",
+    "method": "geonames-city"
+  },
+  "chelyabinsk||rus": {
+    "coordinates": [
+      61.42877,
+      55.1611
+    ],
+    "source": "https://www.geonames.org/1508291",
+    "method": "geonames-city"
+  },
+  "augsburg||deu": {
+    "coordinates": [
+      10.89851,
+      48.37154
+    ],
+    "source": "https://www.geonames.org/2954172",
+    "method": "geonames-city"
+  },
+  "massena|ny|usa": {
+    "coordinates": [
+      -74.89186,
+      44.9281
+    ],
+    "source": "https://www.geonames.org/5126194",
+    "method": "geonames-city"
+  },
+  "maple grove|mn|usa": {
+    "coordinates": [
+      -93.45579,
+      45.07246
+    ],
+    "source": "https://www.geonames.org/5036493",
+    "method": "geonames-city"
+  },
+  "elk river|mn|usa": {
+    "coordinates": [
+      -93.56718,
+      45.30385
+    ],
+    "source": "https://www.geonames.org/5025471",
+    "method": "geonames-city"
+  },
+  "jyvaskyla||fin": {
+    "coordinates": [
+      25.72088,
+      62.24147
+    ],
+    "source": "https://www.geonames.org/655194",
+    "method": "geonames-city"
+  },
+  "columbus|oh|usa": {
+    "coordinates": [
+      -82.99879,
+      39.96118
+    ],
+    "source": "https://www.geonames.org/4509177",
+    "method": "geonames-city"
+  },
+  "vasteras||swe": {
+    "coordinates": [
+      16.55276,
+      59.61617
+    ],
+    "source": "https://www.geonames.org/2664454",
+    "method": "geonames-city"
+  },
+  "fort saskatchewan|ab|can": {
+    "coordinates": [
+      -113.21382,
+      53.69814
+    ],
+    "source": "https://www.geonames.org/5955948",
+    "method": "geonames-city"
+  },
+  "cologne||deu": {
+    "coordinates": [
+      6.95,
+      50.93333
+    ],
+    "source": "https://www.geonames.org/2886242",
+    "method": "geonames-city"
+  },
+  "barrie|on|can": {
+    "coordinates": [
+      -79.66634,
+      44.40011
+    ],
+    "source": "https://www.geonames.org/5894171",
+    "method": "geonames-city"
+  },
+  "st. louis|mo|usa": {
+    "coordinates": [
+      -90.19789,
+      38.62727
+    ],
+    "source": "https://www.geonames.org/4407066",
+    "method": "geonames-city"
+  },
+  "sundsvall||swe": {
+    "coordinates": [
+      17.3063,
+      62.39129
+    ],
+    "source": "https://www.geonames.org/2670781",
+    "method": "geonames-city"
+  },
+  "danderyd||swe": {
+    "coordinates": [
+      18.02376,
+      59.40398
+    ],
+    "source": "https://www.geonames.org/2718000",
+    "method": "geonames-city"
+  },
+  "rochester|mi|usa": {
+    "coordinates": [
+      -83.13382,
+      42.68059
+    ],
+    "source": "https://www.geonames.org/5007400",
+    "method": "geonames-city"
+  },
+  "laval|qc|can": {
+    "coordinates": [
+      -73.692,
+      45.56995
+    ],
+    "source": "https://www.geonames.org/6050610",
+    "method": "geonames-city"
+  },
+  "oulu||fin": {
+    "coordinates": [
+      25.46816,
+      65.01236
+    ],
+    "source": "https://www.geonames.org/643492",
+    "method": "geonames-city"
+  },
+  "richmond hill|on|can": {
+    "coordinates": [
+      -79.43725,
+      43.87111
+    ],
+    "source": "https://www.geonames.org/6122091",
+    "method": "geonames-city"
+  },
+  "burnaby|bc|can": {
+    "coordinates": [
+      -122.95263,
+      49.26636
+    ],
+    "source": "https://www.geonames.org/5911606",
+    "method": "geonames-city"
+  },
+  "moscow||rus": {
+    "coordinates": [
+      37.61781,
+      55.75204
+    ],
+    "source": "https://www.geonames.org/524901",
+    "method": "geonames-city"
+  },
+  "oakville|on|can": {
+    "coordinates": [
+      -79.68292,
+      43.45011
+    ],
+    "source": "https://www.geonames.org/6092122",
+    "method": "geonames-city"
+  },
+  "borlange||swe": {
+    "coordinates": [
+      15.43714,
+      60.4858
+    ],
+    "source": "https://www.geonames.org/2720383",
+    "method": "geonames-city"
+  },
+  "eau claire|wi|usa": {
+    "coordinates": [
+      -91.49849,
+      44.81135
+    ],
+    "source": "https://www.geonames.org/5251436",
+    "method": "geonames-city"
+  },
+  "boston|ma|usa": {
+    "coordinates": [
+      -71.05977,
+      42.35843
+    ],
+    "source": "https://www.geonames.org/4930956",
+    "method": "geonames-city"
+  },
+  "west bloomfield|mi|usa": {
+    "coordinates": [
+      -83.38356,
+      42.56891
+    ],
+    "source": "https://www.geonames.org/7259621",
+    "method": "geonames-city"
+  },
+  "milton|ma|usa": {
+    "coordinates": [
+      -71.06616,
+      42.24954
+    ],
+    "source": "https://www.geonames.org/4944193",
+    "method": "geonames-city"
+  },
+  "herning||dnk": {
+    "coordinates": [
+      8.97662,
+      56.13615
+    ],
+    "source": "https://www.geonames.org/2620425",
+    "method": "geonames-city"
+  },
+  "surrey|bc|can": {
+    "coordinates": [
+      -122.82509,
+      49.10635
+    ],
+    "source": "https://www.geonames.org/6159905",
+    "method": "geonames-city"
+  },
+  "falun||swe": {
+    "coordinates": [
+      15.62597,
+      60.60357
+    ],
+    "source": "https://www.geonames.org/2715459",
+    "method": "geonames-city"
+  },
+  "stockholm||swe": {
+    "coordinates": [
+      18.06871,
+      59.32938
+    ],
+    "source": "https://www.geonames.org/2673730",
+    "method": "geonames-city"
+  },
+  "krasnoyarsk||rus": {
+    "coordinates": [
+      92.93136,
+      56.03742
+    ],
+    "source": "https://www.geonames.org/1502026",
+    "method": "geonames-city"
+  },
+  "kajaani||fin": {
+    "coordinates": [
+      27.72846,
+      64.22728
+    ],
+    "source": "https://www.geonames.org/654899",
+    "method": "geonames-city"
+  },
+  "naters||che": {
+    "coordinates": [
+      7.98912,
+      46.32536
+    ],
+    "source": "https://www.geonames.org/2659510",
+    "method": "geonames-city"
+  },
+  "newmarket|on|can": {
+    "coordinates": [
+      -79.46631,
+      44.05011
+    ],
+    "source": "https://www.geonames.org/6087701",
+    "method": "geonames-city"
+  },
+  "longueuil|qc|can": {
+    "coordinates": [
+      -73.46818,
+      45.5152
+    ],
+    "source": "https://www.geonames.org/6059891",
+    "method": "geonames-city"
+  },
+  "herisau||che": {
+    "coordinates": [
+      9.27916,
+      47.38615
+    ],
+    "source": "https://www.geonames.org/2660365",
+    "method": "geonames-city"
+  },
+  "bedford|nh|usa": {
+    "coordinates": [
+      -71.5159,
+      42.94647
+    ],
+    "source": "https://www.geonames.org/5083221",
+    "method": "geonames-city"
+  },
+  "coon rapids|mn|usa": {
+    "coordinates": [
+      -93.28773,
+      45.11997
+    ],
+    "source": "https://www.geonames.org/5022025",
+    "method": "geonames-city"
+  },
+  "bowmanville|on|can": {
+    "coordinates": [
+      -78.68286,
+      43.91682
+    ],
+    "source": "https://www.geonames.org/5906831",
+    "method": "geonames-city"
+  },
+  "new westminster|bc|can": {
+    "coordinates": [
+      -122.91092,
+      49.20678
+    ],
+    "source": "https://www.geonames.org/6087844",
+    "method": "geonames-city"
+  },
+  "grande prairie|ab|can": {
+    "coordinates": [
+      -118.80271,
+      55.16667
+    ],
+    "source": "https://www.geonames.org/5964347",
+    "method": "geonames-city"
+  },
+  "manchester|nh|usa": {
+    "coordinates": [
+      -71.45479,
+      42.99564
+    ],
+    "source": "https://www.geonames.org/5089178",
+    "method": "geonames-city"
+  },
+  "tarrytown|ny|usa": {
+    "coordinates": [
+      -73.85875,
+      41.07621
+    ],
+    "source": "https://www.geonames.org/5140538",
+    "method": "geonames-city"
+  },
+  "sarov||rus": {
+    "coordinates": [
+      43.31521,
+      54.94802
+    ],
+    "source": "https://www.geonames.org/498525",
+    "method": "geonames-city"
+  },
+  "fredericton|nb|can": {
+    "coordinates": [
+      -66.66558,
+      45.94541
+    ],
+    "source": "https://www.geonames.org/5957776",
+    "method": "geonames-city"
+  },
+  "sault ste. marie|on|can": {
+    "coordinates": [
+      -84.33325,
+      46.51677
+    ],
+    "source": "https://www.geonames.org/6141439",
+    "method": "geonames-city"
+  },
+  "fort wayne|in|usa": {
+    "coordinates": [
+      -85.12886,
+      41.1306
+    ],
+    "source": "https://www.geonames.org/4920423",
+    "method": "geonames-city"
+  },
+  "klagenfurt||aut": {
+    "coordinates": [
+      14.30528,
+      46.62472
+    ],
+    "source": "https://www.geonames.org/2774326",
+    "method": "geonames-city"
+  },
+  "belleville|on|can": {
+    "coordinates": [
+      -77.38277,
+      44.16682
+    ],
+    "source": "https://www.geonames.org/5897884",
+    "method": "geonames-city"
+  },
+  "whitehorse|yt|can": {
+    "coordinates": [
+      -135.05375,
+      60.71611
+    ],
+    "source": "https://www.geonames.org/6180550",
+    "method": "geonames-city"
+  },
+  "markham|on|can": {
+    "coordinates": [
+      -79.2663,
+      43.86682
+    ],
+    "source": "https://www.geonames.org/6066513",
+    "method": "geonames-city"
+  },
+  "hearst|on|can": {
+    "coordinates": [
+      -83.66654,
+      49.68351
+    ],
+    "source": "https://www.geonames.org/5973108",
+    "method": "geonames-city"
+  },
+  "ajax|on|can": {
+    "coordinates": [
+      -79.03288,
+      43.85012
+    ],
+    "source": "https://www.geonames.org/5882873",
+    "method": "geonames-city"
+  },
+  "franklin square|ny|usa": {
+    "coordinates": [
+      -73.67596,
+      40.70732
+    ],
+    "source": "https://www.geonames.org/5117891",
+    "method": "geonames-city"
+  },
+  "viersen||deu": {
+    "coordinates": [
+      6.39441,
+      51.25435
+    ],
+    "source": "https://www.geonames.org/2817311",
+    "method": "geonames-city"
+  },
+  "mississauga|on|can": {
+    "coordinates": [
+      -79.6583,
+      43.5789
+    ],
+    "source": "https://www.geonames.org/6075357",
+    "method": "geonames-city"
+  },
+  "sainte-marie|qc|can": {
+    "coordinates": [
+      -71.01168,
+      46.43401
+    ],
+    "source": "https://www.geonames.org/6945989",
+    "method": "geonames-city"
+  },
+  "espoo||fin": {
+    "coordinates": [
+      24.6522,
+      60.2052
+    ],
+    "source": "https://www.geonames.org/660158",
+    "method": "geonames-city"
+  },
+  "whitefish|mt|usa": {
+    "coordinates": [
+      -114.33763,
+      48.41108
+    ],
+    "source": "https://www.geonames.org/5686121",
+    "method": "geonames-city"
+  },
+  "manly||aus": {
+    "coordinates": [
+      151.28826,
+      -33.79798
+    ],
+    "source": "https://www.geonames.org/2158867",
+    "method": "geonames-city"
+  },
+  "fort mcmurray|ab|can": {
+    "coordinates": [
+      -111.38103,
+      56.72676
+    ],
+    "source": "https://www.geonames.org/5955895",
+    "method": "geonames-city"
+  },
+  "kitchener|on|can": {
+    "coordinates": [
+      -80.5112,
+      43.42537
+    ],
+    "source": "https://www.geonames.org/5992996",
+    "method": "geonames-city"
+  },
+  "tustin|ca|usa": {
+    "coordinates": [
+      -117.82617,
+      33.74585
+    ],
+    "source": "https://www.geonames.org/5404119",
+    "method": "geonames-city"
+  },
+  "huntsville|al|usa": {
+    "coordinates": [
+      -86.58594,
+      34.7304
+    ],
+    "source": "https://www.geonames.org/4068590",
+    "method": "geonames-city"
+  },
+  "woburn|ma|usa": {
+    "coordinates": [
+      -71.15228,
+      42.47926
+    ],
+    "source": "https://www.geonames.org/4956032",
+    "method": "geonames-city"
+  },
+  "praha||cze": {
+    "coordinates": [
+      14.42076,
+      50.08804
+    ],
+    "source": "https://www.geonames.org/3067696",
+    "method": "geonames-city"
+  },
+  "oakbank|mb|can": {
+    "coordinates": [
+      -96.84342,
+      49.9436
+    ],
+    "source": "https://www.geonames.org/6091910",
+    "method": "geonames-city"
+  },
+  "chambly|qc|can": {
+    "coordinates": [
+      -73.28246,
+      45.45008
+    ],
+    "source": "https://www.geonames.org/5919566",
+    "method": "geonames-city"
+  },
+  "duncan|bc|can": {
+    "coordinates": [
+      -123.70266,
+      48.78293
+    ],
+    "source": "https://www.geonames.org/5943865",
+    "method": "geonames-city"
+  },
+  "val-d'or|qc|can": {
+    "coordinates": [
+      -77.79737,
+      48.0974
+    ],
+    "source": "https://www.geonames.org/6173017",
+    "method": "geonames-city"
+  },
+  "davidson|sk|can": {
+    "coordinates": [
+      -105.98449,
+      51.26676
+    ],
+    "source": "https://www.geonames.org/5935486",
+    "method": "geonames-city"
+  },
+  "sherwood park|ab|can": {
+    "coordinates": [
+      -113.3187,
+      53.51684
+    ],
+    "source": "https://www.geonames.org/6146279",
+    "method": "geonames-city"
+  },
+  "comox|bc|can": {
+    "coordinates": [
+      -124.93613,
+      49.68294
+    ],
+    "source": "https://www.geonames.org/5926432",
+    "method": "geonames-city"
+  },
+  "london|on|can": {
+    "coordinates": [
+      -81.23304,
+      42.98339
+    ],
+    "source": "https://www.geonames.org/6058560",
+    "method": "geonames-city"
+  },
+  "camrose|ab|can": {
+    "coordinates": [
+      -112.83525,
+      53.01684
+    ],
+    "source": "https://www.geonames.org/5914653",
+    "method": "geonames-city"
+  },
+  "piikkio||fin": {
+    "coordinates": [
+      22.51601,
+      60.42481
+    ],
+    "source": "https://www.geonames.org/641651",
+    "method": "geonames-city"
+  },
+  "halifax|ns|can": {
+    "coordinates": [
+      -63.57688,
+      44.64269
+    ],
+    "source": "https://www.geonames.org/6324729",
+    "method": "geonames-city"
+  },
+  "warroad|mn|usa": {
+    "coordinates": [
+      -95.3144,
+      48.90527
+    ],
+    "source": "https://www.geonames.org/5051893",
+    "method": "geonames-city"
+  },
+  "missouri city|tx|usa": {
+    "coordinates": [
+      -95.53772,
+      29.61857
+    ],
+    "source": "https://www.geonames.org/4711801",
+    "method": "geonames-city"
+  },
+  "amos|qc|can": {
+    "coordinates": [
+      -78.11624,
+      48.56688
+    ],
+    "source": "https://www.geonames.org/5884588",
+    "method": "geonames-city"
+  },
+  "togliatti||rus": {
+    "coordinates": [
+      49.3461,
+      53.5303
+    ],
+    "source": "https://www.geonames.org/482283",
+    "method": "geonames-city"
+  },
+  "lakeville|mn|usa": {
+    "coordinates": [
+      -93.24272,
+      44.64969
+    ],
+    "source": "https://www.geonames.org/5034059",
+    "method": "geonames-city"
+  },
+  "hinsdale|il|usa": {
+    "coordinates": [
+      -87.93701,
+      41.80086
+    ],
+    "source": "https://www.geonames.org/4896012",
+    "method": "geonames-city"
+  },
+  "glenview|il|usa": {
+    "coordinates": [
+      -87.78784,
+      42.06975
+    ],
+    "source": "https://www.geonames.org/4893886",
+    "method": "geonames-city"
+  },
+  "abbotsford|bc|can": {
+    "coordinates": [
+      -122.25257,
+      49.05798
+    ],
+    "source": "https://www.geonames.org/5881791",
+    "method": "geonames-city"
+  },
+  "brampton|on|can": {
+    "coordinates": [
+      -79.76633,
+      43.68341
+    ],
+    "source": "https://www.geonames.org/5907364",
+    "method": "geonames-city"
+  },
+  "rodovre||dnk": {
+    "coordinates": [
+      12.45373,
+      55.68062
+    ],
+    "source": "https://www.geonames.org/2614600",
+    "method": "geonames-city"
+  },
+  "whitby|on|can": {
+    "coordinates": [
+      -78.93287,
+      43.88342
+    ],
+    "source": "https://www.geonames.org/6180170",
+    "method": "geonames-city"
+  },
+  "naples|fl|usa": {
+    "coordinates": [
+      -81.79596,
+      26.14234
+    ],
+    "source": "https://www.geonames.org/4165565",
+    "method": "geonames-city"
+  },
+  "siilinjarvi||fin": {
+    "coordinates": [
+      27.66667,
+      63.08333
+    ],
+    "source": "https://www.geonames.org/636947",
+    "method": "geonames-city"
+  },
+  "west vancouver|bc|can": {
+    "coordinates": [
+      -123.16019,
+      49.3286
+    ],
+    "source": "https://www.geonames.org/8533869",
+    "method": "geonames-city"
+  },
+  "scottsdale|az|usa": {
+    "coordinates": [
+      -111.89903,
+      33.50921
+    ],
+    "source": "https://www.geonames.org/5313457",
+    "method": "geonames-city"
+  },
+  "ventspils||lva": {
+    "coordinates": [
+      21.56121,
+      57.39485
+    ],
+    "source": "https://www.geonames.org/454310",
+    "method": "geonames-city"
+  },
+  "prague||cze": {
+    "coordinates": [
+      14.42076,
+      50.08804
+    ],
+    "source": "https://www.geonames.org/3067696",
+    "method": "geonames-city"
+  },
+  "arlington|tx|usa": {
+    "coordinates": [
+      -97.10807,
+      32.73569
+    ],
+    "source": "https://www.geonames.org/4671240",
+    "method": "geonames-city"
+  },
+  "kiiminki||fin": {
+    "coordinates": [
+      25.79744,
+      65.13139
+    ],
+    "source": "https://www.geonames.org/652858",
+    "method": "geonames-city"
+  },
+  "gavle||swe": {
+    "coordinates": [
+      17.14174,
+      60.67452
+    ],
+    "source": "https://www.geonames.org/2712414",
+    "method": "geonames-city"
+  },
+  "bern||che": {
+    "coordinates": [
+      7.44744,
+      46.94809
+    ],
+    "source": "https://www.geonames.org/2661552",
+    "method": "geonames-city"
+  },
+  "north andover|ma|usa": {
+    "coordinates": [
+      -71.13506,
+      42.6987
+    ],
+    "source": "https://www.geonames.org/4832272",
+    "method": "geonames-city"
+  },
+  "vantaa||fin": {
+    "coordinates": [
+      25.04099,
+      60.29414
+    ],
+    "source": "https://www.geonames.org/632453",
+    "method": "geonames-city"
+  },
+  "nousiainen||fin": {
+    "coordinates": [
+      22.07926,
+      60.60416
+    ],
+    "source": "https://www.geonames.org/644326",
+    "method": "geonames-city"
+  },
+  "arcadia|ca|usa": {
+    "coordinates": [
+      -118.03534,
+      34.13973
+    ],
+    "source": "https://www.geonames.org/5324477",
+    "method": "geonames-city"
+  },
+  "ardrossan|ab|can": {
+    "coordinates": [
+      -113.13529,
+      53.55014
+    ],
+    "source": "https://www.geonames.org/5886795",
+    "method": "geonames-city"
+  },
+  "vancouver|bc|can": {
+    "coordinates": [
+      -123.11934,
+      49.24966
+    ],
+    "source": "https://www.geonames.org/6173331",
+    "method": "geonames-city"
+  },
+  "syracuse|ny|usa": {
+    "coordinates": [
+      -76.14742,
+      43.04812
+    ],
+    "source": "https://www.geonames.org/5140405",
+    "method": "geonames-city"
+  },
+  "houston|tx|usa": {
+    "coordinates": [
+      -95.36327,
+      29.76328
+    ],
+    "source": "https://www.geonames.org/4699066",
+    "method": "geonames-city"
+  },
+  "rochester|nh|usa": {
+    "coordinates": [
+      -70.97562,
+      43.30453
+    ],
+    "source": "https://www.geonames.org/5091872",
+    "method": "geonames-city"
+  },
+  "etobicoke|on|can": {
+    "coordinates": [
+      -79.56985,
+      43.64415
+    ],
+    "source": "https://www.geonames.org/5950268",
+    "method": "geonames-city"
+  },
+  "saint-narcisse|qc|can": {
+    "coordinates": [
+      -72.47051,
+      46.56395
+    ],
+    "source": "https://www.geonames.org/6138813",
+    "method": "geonames-city"
+  },
+  "saskatoon|sk|can": {
+    "coordinates": [
+      -106.66892,
+      52.13238
+    ],
+    "source": "https://www.geonames.org/6141256",
+    "method": "geonames-city"
+  },
+  "plymouth|mi|usa": {
+    "coordinates": [
+      -83.47021,
+      42.37143
+    ],
+    "source": "https://www.geonames.org/5006059",
+    "method": "geonames-city"
+  },
+  "maykop||rus": {
+    "coordinates": [
+      40.10242,
+      44.60789
+    ],
+    "source": "https://www.geonames.org/528293",
+    "method": "geonames-city"
+  },
+  "omsk||rus": {
+    "coordinates": [
+      73.36859,
+      54.99244
+    ],
+    "source": "https://www.geonames.org/1496153",
+    "method": "geonames-city"
+  },
+  "quebec city|qc|can": {
+    "coordinates": [
+      -71.21454,
+      46.81228
+    ],
+    "source": "https://www.geonames.org/6325494",
+    "method": "geonames-city"
+  },
+  "rimouski|qc|can": {
+    "coordinates": [
+      -68.52396,
+      48.44879
+    ],
+    "source": "https://www.geonames.org/6354895",
+    "method": "geonames-city"
+  },
+  "natick|ma|usa": {
+    "coordinates": [
+      -71.3495,
+      42.28343
+    ],
+    "source": "https://www.geonames.org/4944994",
+    "method": "geonames-city"
+  },
+  "sarpsborg||nor": {
+    "coordinates": [
+      11.10962,
+      59.28391
+    ],
+    "source": "https://www.geonames.org/3140084",
+    "method": "geonames-city"
+  },
+  "biel||che": {
+    "coordinates": [
+      7.24608,
+      47.13713
+    ],
+    "source": "https://www.geonames.org/2661513",
+    "method": "geonames-city"
+  },
+  "uppsala||swe": {
+    "coordinates": [
+      17.63889,
+      59.85882
+    ],
+    "source": "https://www.geonames.org/2666199",
+    "method": "geonames-city"
+  },
+  "charlottetown|pe|can": {
+    "coordinates": [
+      -63.1256,
+      46.23459
+    ],
+    "source": "https://www.geonames.org/5920288",
+    "method": "geonames-city"
+  },
+  "stenungsund||swe": {
+    "coordinates": [
+      11.8181,
+      58.07046
+    ],
+    "source": "https://www.geonames.org/2673875",
+    "method": "geonames-city"
+  },
+  "aurora|on|can": {
+    "coordinates": [
+      -79.46632,
+      44.00011
+    ],
+    "source": "https://www.geonames.org/5888377",
+    "method": "geonames-city"
+  },
+  "colorado springs|co|usa": {
+    "coordinates": [
+      -104.82136,
+      38.83388
+    ],
+    "source": "https://www.geonames.org/5417598",
+    "method": "geonames-city"
+  },
+  "belle river|on|can": {
+    "coordinates": [
+      -82.71192,
+      42.29264
+    ],
+    "source": "https://www.geonames.org/5897865",
+    "method": "geonames-city"
+  },
+  "st. albert|ab|can": {
+    "coordinates": [
+      -113.63533,
+      53.63344
+    ],
+    "source": "https://www.geonames.org/6155033",
+    "method": "geonames-city"
+  },
+  "plessisville|qc|can": {
+    "coordinates": [
+      -71.76201,
+      46.21856
+    ],
+    "source": "https://www.geonames.org/6945991",
+    "method": "geonames-city"
+  },
+  "robbinsville|nj|usa": {
+    "coordinates": [
+      -74.61932,
+      40.21455
+    ],
+    "source": "https://www.geonames.org/5103354",
+    "method": "geonames-city"
+  },
+  "new york|ny|usa": {
+    "coordinates": [
+      -74.00597,
+      40.71427
+    ],
+    "source": "https://www.geonames.org/5128581",
+    "method": "geonames-city"
+  },
+  "cap-rouge|qc|can": {
+    "coordinates": [
+      -71.3524,
+      46.74804
+    ],
+    "source": "https://www.geonames.org/13712913",
+    "method": "geonames-city"
+  },
+  "chur||che": {
+    "coordinates": [
+      9.53287,
+      46.84986
+    ],
+    "source": "https://www.geonames.org/2661169",
+    "method": "geonames-city"
+  },
+  "zhlobin||blr": {
+    "coordinates": [
+      30.024,
+      52.8926
+    ],
+    "source": "https://www.geonames.org/618806",
+    "method": "geonames-city"
+  },
+  "burlington|on|can": {
+    "coordinates": [
+      -79.83713,
+      43.38621
+    ],
+    "source": "https://www.geonames.org/5911592",
+    "method": "geonames-city"
+  },
+  "kempele||fin": {
+    "coordinates": [
+      25.50339,
+      64.91314
+    ],
+    "source": "https://www.geonames.org/653252",
+    "method": "geonames-city"
+  },
+  "forssa||fin": {
+    "coordinates": [
+      23.62146,
+      60.81462
+    ],
+    "source": "https://www.geonames.org/659935",
+    "method": "geonames-city"
+  },
+  "hauppauge|ny|usa": {
+    "coordinates": [
+      -73.20261,
+      40.82565
+    ],
+    "source": "https://www.geonames.org/5120228",
+    "method": "geonames-city"
+  },
+  "phoenix|az|usa": {
+    "coordinates": [
+      -112.07404,
+      33.44838
+    ],
+    "source": "https://www.geonames.org/5308655",
+    "method": "geonames-city"
+  },
+  "niagara falls|ny|usa": {
+    "coordinates": [
+      -79.05671,
+      43.0945
+    ],
+    "source": "https://www.geonames.org/5128723",
+    "method": "geonames-city"
+  },
+  "boden||swe": {
+    "coordinates": [
+      21.68864,
+      65.82518
+    ],
+    "source": "https://www.geonames.org/606531",
+    "method": "geonames-city"
+  },
+  "eden prairie|mn|usa": {
+    "coordinates": [
+      -93.47079,
+      44.85469
+    ],
+    "source": "https://www.geonames.org/5025219",
+    "method": "geonames-city"
+  },
+  "mascouche|qc|can": {
+    "coordinates": [
+      -73.59956,
+      45.74965
+    ],
+    "source": "https://www.geonames.org/6067494",
+    "method": "geonames-city"
+  },
+  "moorhead|mn|usa": {
+    "coordinates": [
+      -96.76951,
+      46.87386
+    ],
+    "source": "https://www.geonames.org/5038108",
+    "method": "geonames-city"
+  },
+  "gatineau|qc|can": {
+    "coordinates": [
+      -75.70164,
+      45.47723
+    ],
+    "source": "https://www.geonames.org/5959974",
+    "method": "geonames-city"
+  },
+  "matawan|nj|usa": {
+    "coordinates": [
+      -74.22959,
+      40.41483
+    ],
+    "source": "https://www.geonames.org/5100940",
+    "method": "geonames-city"
+  },
+  "helsingborg||swe": {
+    "coordinates": [
+      12.69437,
+      56.04673
+    ],
+    "source": "https://www.geonames.org/2706767",
+    "method": "geonames-city"
+  },
+  "baton rouge|la|usa": {
+    "coordinates": [
+      -91.18747,
+      30.44332
+    ],
+    "source": "https://www.geonames.org/4315588",
+    "method": "geonames-city"
+  },
+  "anchorage|ak|usa": {
+    "coordinates": [
+      -149.90028,
+      61.21806
+    ],
+    "source": "https://www.geonames.org/5879400",
+    "method": "geonames-city"
+  },
+  "yaroslavl||rus": {
+    "coordinates": [
+      39.87368,
+      57.62987
+    ],
+    "source": "https://www.geonames.org/468902",
+    "method": "geonames-city"
+  },
+  "pittsburgh|pa|usa": {
+    "coordinates": [
+      -79.99589,
+      40.44062
+    ],
+    "source": "https://www.geonames.org/5206379",
+    "method": "geonames-city"
+  },
+  "peterborough|on|can": {
+    "coordinates": [
+      -78.31623,
+      44.30012
+    ],
+    "source": "https://www.geonames.org/6101645",
+    "method": "geonames-city"
+  },
+  "chesterfield|mo|usa": {
+    "coordinates": [
+      -90.57707,
+      38.66311
+    ],
+    "source": "https://www.geonames.org/4381072",
+    "method": "geonames-city"
+  },
+  "edina|mn|usa": {
+    "coordinates": [
+      -93.34995,
+      44.88969
+    ],
+    "source": "https://www.geonames.org/5025264",
+    "method": "geonames-city"
+  },
+  "spokane|wa|usa": {
+    "coordinates": [
+      -117.42908,
+      47.65966
+    ],
+    "source": "https://www.geonames.org/5811696",
+    "method": "geonames-city"
+  },
+  "east amherst|ny|usa": {
+    "coordinates": [
+      -78.6967,
+      43.01839
+    ],
+    "source": "https://www.geonames.org/5115699",
+    "method": "geonames-city"
+  },
+  "richmond|va|usa": {
+    "coordinates": [
+      -77.46026,
+      37.55376
+    ],
+    "source": "https://www.geonames.org/4781708",
+    "method": "geonames-city"
+  },
+  "parkland|fl|usa": {
+    "coordinates": [
+      -80.23727,
+      26.31008
+    ],
+    "source": "https://www.geonames.org/4167829",
+    "method": "geonames-city"
+  },
+  "st. cloud|mn|usa": {
+    "coordinates": [
+      -94.16249,
+      45.5608
+    ],
+    "source": "https://www.geonames.org/5044407",
+    "method": "geonames-city"
+  },
+  "nizhnekamsk||rus": {
+    "coordinates": [
+      51.81502,
+      55.63794
+    ],
+    "source": "https://www.geonames.org/521118",
+    "method": "geonames-city"
+  },
+  "ottawa|on|can": {
+    "coordinates": [
+      -75.69812,
+      45.41117
+    ],
+    "source": "https://www.geonames.org/6094817",
+    "method": "geonames-city"
+  },
+  "port hope|on|can": {
+    "coordinates": [
+      -78.39953,
+      44.01682
+    ],
+    "source": "https://www.geonames.org/6111882",
+    "method": "geonames-city"
+  },
+  "mosinee|wi|usa": {
+    "coordinates": [
+      -89.70318,
+      44.79302
+    ],
+    "source": "https://www.geonames.org/5263580",
+    "method": "geonames-city"
+  },
+  "victoriaville|qc|can": {
+    "coordinates": [
+      -71.96579,
+      46.05007
+    ],
+    "source": "https://www.geonames.org/6174151",
+    "method": "geonames-city"
+  },
+  "sergiyev posad||rus": {
+    "coordinates": [
+      38.13869,
+      56.31204
+    ],
+    "source": "https://www.geonames.org/496638",
+    "method": "geonames-city"
+  },
+  "boxford|ma|usa": {
+    "coordinates": [
+      -70.99672,
+      42.6612
+    ],
+    "source": "https://www.geonames.org/4931108",
+    "method": "geonames-city"
+  },
+  "waterford|mi|usa": {
+    "coordinates": [
+      -83.41181,
+      42.69303
+    ],
+    "source": "https://www.geonames.org/5014130",
+    "method": "geonames-city"
+  },
+  "st. john's|nl|can": {
+    "coordinates": [
+      -52.70931,
+      47.56494
+    ],
+    "source": "https://www.geonames.org/6324733",
+    "method": "geonames-city"
+  },
+  "holland|mi|usa": {
+    "coordinates": [
+      -86.10893,
+      42.78752
+    ],
+    "source": "https://www.geonames.org/4996248",
+    "method": "geonames-city"
+  },
+  "pointe-claire|qc|can": {
+    "coordinates": [
+      -73.81669,
+      45.44868
+    ],
+    "source": "https://www.geonames.org/6107325",
+    "method": "geonames-city"
+  },
+  "hohenems||aut": {
+    "coordinates": [
+      9.68694,
+      47.36121
+    ],
+    "source": "https://www.geonames.org/2775742",
+    "method": "geonames-city"
+  },
+  "melbourne|fl|usa": {
+    "coordinates": [
+      -80.60811,
+      28.08363
+    ],
+    "source": "https://www.geonames.org/4163971",
+    "method": "geonames-city"
+  },
+  "two harbors|mn|usa": {
+    "coordinates": [
+      -91.67073,
+      47.02271
+    ],
+    "source": "https://www.geonames.org/5050817",
+    "method": "geonames-city"
+  },
+  "carbonear|nl|can": {
+    "coordinates": [
+      -53.2272,
+      47.73919
+    ],
+    "source": "https://www.geonames.org/5916722",
+    "method": "geonames-city"
+  },
+  "zhukovskiy||rus": {
+    "coordinates": [
+      38.12028,
+      55.59528
+    ],
+    "source": "https://www.geonames.org/462755",
+    "method": "geonames-city"
+  },
+  "solna||swe": {
+    "coordinates": [
+      18.00086,
+      59.36004
+    ],
+    "source": "https://www.geonames.org/2675397",
+    "method": "geonames-city"
+  },
+  "carlyle|sk|can": {
+    "coordinates": [
+      -102.26765,
+      49.63334
+    ],
+    "source": "https://www.geonames.org/5917262",
+    "method": "geonames-city"
+  },
+  "southborough|ma|usa": {
+    "coordinates": [
+      -71.52451,
+      42.30565
+    ],
+    "source": "https://www.geonames.org/4951591",
+    "method": "geonames-city"
+  },
+  "coquitlam|bc|can": {
+    "coordinates": [
+      -122.78217,
+      49.2846
+    ],
+    "source": "https://www.geonames.org/5927690",
+    "method": "geonames-city"
+  },
+  "grand rapids|mi|usa": {
+    "coordinates": [
+      -85.66809,
+      42.96336
+    ],
+    "source": "https://www.geonames.org/4994358",
+    "method": "geonames-city"
+  },
+  "ljungby||swe": {
+    "coordinates": [
+      13.94082,
+      56.83324
+    ],
+    "source": "https://www.geonames.org/2694560",
+    "method": "geonames-city"
+  },
+  "leksand||swe": {
+    "coordinates": [
+      14.99994,
+      60.7303
+    ],
+    "source": "https://www.geonames.org/2696650",
+    "method": "geonames-city"
+  },
+  "smithtown|ny|usa": {
+    "coordinates": [
+      -73.20067,
+      40.85593
+    ],
+    "source": "https://www.geonames.org/5138539",
+    "method": "geonames-city"
+  },
+  "sewell|nj|usa": {
+    "coordinates": [
+      -75.14434,
+      39.7665
+    ],
+    "source": "https://www.geonames.org/4504048",
+    "method": "geonames-city"
+  },
+  "bloomfield hills|mi|usa": {
+    "coordinates": [
+      -83.24549,
+      42.58364
+    ],
+    "source": "https://www.geonames.org/4986429",
+    "method": "geonames-city"
+  },
+  "stoney creek|on|can": {
+    "coordinates": [
+      -79.76633,
+      43.21681
+    ],
+    "source": "https://www.geonames.org/6157390",
+    "method": "geonames-city"
+  },
+  "nizhny tagil||rus": {
+    "coordinates": [
+      59.965,
+      57.91944
+    ],
+    "source": "https://www.geonames.org/520494",
+    "method": "geonames-city"
+  },
+  "northville|mi|usa": {
+    "coordinates": [
+      -83.48327,
+      42.43115
+    ],
+    "source": "https://www.geonames.org/5003956",
+    "method": "geonames-city"
+  },
+  "east palestine|oh|usa": {
+    "coordinates": [
+      -80.54035,
+      40.83395
+    ],
+    "source": "https://www.geonames.org/5152794",
+    "method": "geonames-city"
+  },
+  "caledon|on|can": {
+    "coordinates": [
+      -79.99322,
+      43.86544
+    ],
+    "source": "https://www.geonames.org/5913414",
+    "method": "geonames-city"
+  },
+  "birmingham|mi|usa": {
+    "coordinates": [
+      -83.21132,
+      42.5467
+    ],
+    "source": "https://www.geonames.org/4986172",
+    "method": "geonames-city"
+  },
+  "vihti||fin": {
+    "coordinates": [
+      24.31965,
+      60.41699
+    ],
+    "source": "https://www.geonames.org/631707",
+    "method": "geonames-city"
+  },
+  "darien|ct|usa": {
+    "coordinates": [
+      -73.46929,
+      41.07871
+    ],
+    "source": "https://www.geonames.org/4832425",
+    "method": "geonames-city"
+  },
+  "prince albert|sk|can": {
+    "coordinates": [
+      -105.76772,
+      53.20008
+    ],
+    "source": "https://www.geonames.org/6113335",
+    "method": "geonames-city"
+  },
+  "hingham|ma|usa": {
+    "coordinates": [
+      -70.88977,
+      42.24177
+    ],
+    "source": "https://www.geonames.org/4939549",
+    "method": "geonames-city"
+  },
+  "bromont|qc|can": {
+    "coordinates": [
+      -72.64912,
+      45.31678
+    ],
+    "source": "https://www.geonames.org/5909403",
+    "method": "geonames-city"
+  },
+  "wainwright|ab|can": {
+    "coordinates": [
+      -110.85342,
+      52.83482
+    ],
+    "source": "https://www.geonames.org/6175059",
+    "method": "geonames-city"
+  },
+  "delano|mn|usa": {
+    "coordinates": [
+      -93.78913,
+      45.04191
+    ],
+    "source": "https://www.geonames.org/5024138",
+    "method": "geonames-city"
+  },
+  "burnsville|mn|usa": {
+    "coordinates": [
+      -93.27772,
+      44.76774
+    ],
+    "source": "https://www.geonames.org/5019767",
+    "method": "geonames-city"
+  },
+  "brantford|on|can": {
+    "coordinates": [
+      -80.26636,
+      43.1334
+    ],
+    "source": "https://www.geonames.org/5907990",
+    "method": "geonames-city"
+  },
+  "chilliwack|bc|can": {
+    "coordinates": [
+      -121.95257,
+      49.16638
+    ],
+    "source": "https://www.geonames.org/5921356",
+    "method": "geonames-city"
+  },
+  "stouffville|on|can": {
+    "coordinates": [
+      -79.2496,
+      43.96682
+    ],
+    "source": "https://www.geonames.org/6157718",
+    "method": "geonames-city"
+  },
+  "ylojarvi||fin": {
+    "coordinates": [
+      23.59606,
+      61.55632
+    ],
+    "source": "https://www.geonames.org/630752",
+    "method": "geonames-city"
+  },
+  "oxford|mi|usa": {
+    "coordinates": [
+      -83.26466,
+      42.82475
+    ],
+    "source": "https://www.geonames.org/5004817",
+    "method": "geonames-city"
+  },
+  "newport beach|ca|usa": {
+    "coordinates": [
+      -117.92895,
+      33.61891
+    ],
+    "source": "https://www.geonames.org/5376890",
+    "method": "geonames-city"
+  },
+  "charlestown|ma|usa": {
+    "coordinates": [
+      -71.062,
+      42.37787
+    ],
+    "source": "https://www.geonames.org/4932819",
+    "method": "geonames-city"
+  },
+  "delafield|wi|usa": {
+    "coordinates": [
+      -88.40371,
+      43.06084
+    ],
+    "source": "https://www.geonames.org/5250393",
+    "method": "geonames-city"
+  },
+  "philadelphia|pa|usa": {
+    "coordinates": [
+      -75.16362,
+      39.95238
+    ],
+    "source": "https://www.geonames.org/4560349",
+    "method": "geonames-city"
+  },
+  "st. catharines|on|can": {
+    "coordinates": [
+      -79.24267,
+      43.17126
+    ],
+    "source": "https://www.geonames.org/6155721",
+    "method": "geonames-city"
+  },
+  "whycocomagh|ns|can": {
+    "coordinates": [
+      -61.11521,
+      45.98344
+    ],
+    "source": "https://www.geonames.org/6181367",
+    "method": "geonames-city"
+  },
+  "baudette|mn|usa": {
+    "coordinates": [
+      -94.59993,
+      48.71247
+    ],
+    "source": "https://www.geonames.org/5017385",
+    "method": "geonames-city"
+  },
+  "north vancouver|bc|can": {
+    "coordinates": [
+      -123.06934,
+      49.31636
+    ],
+    "source": "https://www.geonames.org/6090785",
+    "method": "geonames-city"
+  },
+  "port perry|on|can": {
+    "coordinates": [
+      -78.94441,
+      44.10676
+    ],
+    "source": "https://www.geonames.org/7499201",
+    "method": "geonames-city"
+  },
+  "lincoln|ma|usa": {
+    "coordinates": [
+      -71.30395,
+      42.42593
+    ],
+    "source": "https://www.geonames.org/4942021",
+    "method": "geonames-city"
+  },
+  "bridgewater|ma|usa": {
+    "coordinates": [
+      -70.97504,
+      41.99038
+    ],
+    "source": "https://www.geonames.org/4931303",
+    "method": "geonames-city"
+  },
+  "uxbridge|on|can": {
+    "coordinates": [
+      -79.11628,
+      44.10012
+    ],
+    "source": "https://www.geonames.org/6172932",
+    "method": "geonames-city"
+  },
+  "gothenburg||swe": {
+    "coordinates": [
+      11.96679,
+      57.70716
+    ],
+    "source": "https://www.geonames.org/2711537",
+    "method": "geonames-city"
+  },
+  "florence|sc|usa": {
+    "coordinates": [
+      -79.76256,
+      34.19543
+    ],
+    "source": "https://www.geonames.org/4578737",
+    "method": "geonames-city"
+  },
+  "sorel-tracy|qc|can": {
+    "coordinates": [
+      -73.11358,
+      46.04178
+    ],
+    "source": "https://www.geonames.org/6151350",
+    "method": "geonames-city"
+  },
+  "northampton|ma|usa": {
+    "coordinates": [
+      -72.6412,
+      42.32509
+    ],
+    "source": "https://www.geonames.org/4945819",
+    "method": "geonames-city"
+  },
+  "ussuriysk||rus": {
+    "coordinates": [
+      131.95734,
+      43.80467
+    ],
+    "source": "https://www.geonames.org/2014006",
+    "method": "geonames-city"
+  },
+  "kristianstad||swe": {
+    "coordinates": [
+      14.15242,
+      56.03129
+    ],
+    "source": "https://www.geonames.org/2699310",
+    "method": "geonames-city"
+  },
+  "manhattan beach|ca|usa": {
+    "coordinates": [
+      -118.41091,
+      33.88474
+    ],
+    "source": "https://www.geonames.org/5370082",
+    "method": "geonames-city"
+  },
+  "drayton valley|ab|can": {
+    "coordinates": [
+      -114.98544,
+      53.21682
+    ],
+    "source": "https://www.geonames.org/5942547",
+    "method": "geonames-city"
+  },
+  "grand forks|nd|usa": {
+    "coordinates": [
+      -97.03285,
+      47.92526
+    ],
+    "source": "https://www.geonames.org/5059429",
+    "method": "geonames-city"
+  },
+  "stoneham|ma|usa": {
+    "coordinates": [
+      -71.0995,
+      42.4801
+    ],
+    "source": "https://www.geonames.org/4952121",
+    "method": "geonames-city"
+  },
+  "joliette|qc|can": {
+    "coordinates": [
+      -73.4236,
+      46.0164
+    ],
+    "source": "https://www.geonames.org/5987650",
+    "method": "geonames-city"
+  },
+  "brooklyn|ny|usa": {
+    "coordinates": [
+      -73.94958,
+      40.6501
+    ],
+    "source": "https://www.geonames.org/5110302",
+    "method": "geonames-city"
+  },
+  "east longmeadow|ma|usa": {
+    "coordinates": [
+      -72.51259,
+      42.06454
+    ],
+    "source": "https://www.geonames.org/4935434",
+    "method": "geonames-city"
+  },
+  "farmington|mn|usa": {
+    "coordinates": [
+      -93.14355,
+      44.64024
+    ],
+    "source": "https://www.geonames.org/5026321",
+    "method": "geonames-city"
+  },
+  "salt lake city|ut|usa": {
+    "coordinates": [
+      -111.89105,
+      40.76078
+    ],
+    "source": "https://www.geonames.org/5780993",
+    "method": "geonames-city"
+  },
+  "greenlawn|ny|usa": {
+    "coordinates": [
+      -73.36512,
+      40.86899
+    ],
+    "source": "https://www.geonames.org/5119377",
+    "method": "geonames-city"
+  },
+  "pickering|on|can": {
+    "coordinates": [
+      -79.13289,
+      43.90012
+    ],
+    "source": "https://www.geonames.org/6104111",
+    "method": "geonames-city"
+  },
+  "los gatos|ca|usa": {
+    "coordinates": [
+      -121.97468,
+      37.22661
+    ],
+    "source": "https://www.geonames.org/5368518",
+    "method": "geonames-city"
+  },
+  "gilroy|ca|usa": {
+    "coordinates": [
+      -121.56828,
+      37.00578
+    ],
+    "source": "https://www.geonames.org/5352214",
+    "method": "geonames-city"
+  },
+  "scituate|ma|usa": {
+    "coordinates": [
+      -70.72587,
+      42.19593
+    ],
+    "source": "https://www.geonames.org/4950395",
+    "method": "geonames-city"
+  },
+  "port moody|bc|can": {
+    "coordinates": [
+      -122.82457,
+      49.28124
+    ],
+    "source": "https://www.geonames.org/6111962",
+    "method": "geonames-city"
+  },
+  "gallivare||swe": {
+    "coordinates": [
+      20.65278,
+      67.13387
+    ],
+    "source": "https://www.geonames.org/606086",
+    "method": "geonames-city"
+  },
+  "biloxi|ms|usa": {
+    "coordinates": [
+      -88.88531,
+      30.39603
+    ],
+    "source": "https://www.geonames.org/4418478",
+    "method": "geonames-city"
+  },
+  "biddeford|me|usa": {
+    "coordinates": [
+      -70.45338,
+      43.49258
+    ],
+    "source": "https://www.geonames.org/4958141",
+    "method": "geonames-city"
+  },
+  "melville|sk|can": {
+    "coordinates": [
+      -102.80099,
+      50.91671
+    ],
+    "source": "https://www.geonames.org/6071971",
+    "method": "geonames-city"
+  },
+  "mount brydges|on|can": {
+    "coordinates": [
+      -81.48306,
+      42.90009
+    ],
+    "source": "https://www.geonames.org/6080088",
+    "method": "geonames-city"
+  },
+  "coral springs|fl|usa": {
+    "coordinates": [
+      -80.2706,
+      26.27119
+    ],
+    "source": "https://www.geonames.org/4151909",
+    "method": "geonames-city"
+  },
+  "dearborn|mi|usa": {
+    "coordinates": [
+      -83.17631,
+      42.32226
+    ],
+    "source": "https://www.geonames.org/4990510",
+    "method": "geonames-city"
+  },
+  "fenton|mo|usa": {
+    "coordinates": [
+      -90.43595,
+      38.51311
+    ],
+    "source": "https://www.geonames.org/4386381",
+    "method": "geonames-city"
+  },
+  "alton|il|usa": {
+    "coordinates": [
+      -90.18428,
+      38.8906
+    ],
+    "source": "https://www.geonames.org/4232679",
+    "method": "geonames-city"
+  },
+  "beaconsfield|qc|can": {
+    "coordinates": [
+      -73.86586,
+      45.43341
+    ],
+    "source": "https://www.geonames.org/5895650",
+    "method": "geonames-city"
+  },
+  "edison|nj|usa": {
+    "coordinates": [
+      -74.4121,
+      40.51872
+    ],
+    "source": "https://www.geonames.org/5097529",
+    "method": "geonames-city"
+  },
+  "st. gallen||che": {
+    "coordinates": [
+      9.37477,
+      47.42391
+    ],
+    "source": "https://www.geonames.org/2658822",
+    "method": "geonames-city"
+  },
+  "kramfors||swe": {
+    "coordinates": [
+      17.77646,
+      62.93161
+    ],
+    "source": "https://www.geonames.org/2699394",
+    "method": "geonames-city"
+  },
+  "chatham|nj|usa": {
+    "coordinates": [
+      -74.38376,
+      40.74093
+    ],
+    "source": "https://www.geonames.org/5096495",
+    "method": "geonames-city"
+  },
+  "thousand oaks|ca|usa": {
+    "coordinates": [
+      -118.83759,
+      34.17056
+    ],
+    "source": "https://www.geonames.org/5402405",
+    "method": "geonames-city"
+  },
+  "korkino||rus": {
+    "coordinates": [
+      61.39201,
+      54.89151
+    ],
+    "source": "https://www.geonames.org/1502536",
+    "method": "geonames-city"
+  },
+  "elk grove|il|usa": {
+    "coordinates": [
+      -87.97035,
+      42.00392
+    ],
+    "source": "https://www.geonames.org/4890925",
+    "method": "geonames-city"
+  },
+  "roseville|mn|usa": {
+    "coordinates": [
+      -93.15661,
+      45.00608
+    ],
+    "source": "https://www.geonames.org/5043799",
+    "method": "geonames-city"
+  },
+  "nepean|on|can": {
+    "coordinates": [
+      -75.7225,
+      45.33619
+    ],
+    "source": "https://www.geonames.org/6087029",
+    "method": "geonames-city"
+  },
+  "nynashamn||swe": {
+    "coordinates": [
+      17.94793,
+      58.90337
+    ],
+    "source": "https://www.geonames.org/2687636",
+    "method": "geonames-city"
+  },
+  "harnosand||swe": {
+    "coordinates": [
+      17.93794,
+      62.63228
+    ],
+    "source": "https://www.geonames.org/2707684",
+    "method": "geonames-city"
+  },
+  "new liskeard|on|can": {
+    "coordinates": [
+      -79.71529,
+      47.49376
+    ],
+    "source": "https://www.geonames.org/6162659",
+    "method": "geonames-city"
+  },
+  "moose jaw|sk|can": {
+    "coordinates": [
+      -105.53445,
+      50.40005
+    ],
+    "source": "https://www.geonames.org/6078112",
+    "method": "geonames-city"
+  },
+  "cole harbour|ns|can": {
+    "coordinates": [
+      -63.47506,
+      44.67244
+    ],
+    "source": "https://www.geonames.org/7280414",
+    "method": "geonames-city"
+  },
+  "the pas|mb|can": {
+    "coordinates": [
+      -101.24488,
+      53.82159
+    ],
+    "source": "https://www.geonames.org/6164499",
+    "method": "geonames-city"
+  },
+  "magnitogorsk||rus": {
+    "coordinates": [
+      59.0066,
+      53.39808
+    ],
+    "source": "https://www.geonames.org/532288",
+    "method": "geonames-city"
+  },
+  "lincoln|ne|usa": {
+    "coordinates": [
+      -96.66696,
+      40.8
+    ],
+    "source": "https://www.geonames.org/5072006",
+    "method": "geonames-city"
+  },
+  "sundbyberg||swe": {
+    "coordinates": [
+      17.97114,
+      59.36128
+    ],
+    "source": "https://www.geonames.org/2670879",
+    "method": "geonames-city"
+  },
+  "pontiac|mi|usa": {
+    "coordinates": [
+      -83.29105,
+      42.63892
+    ],
+    "source": "https://www.geonames.org/5006166",
+    "method": "geonames-city"
+  },
+  "roberval|qc|can": {
+    "coordinates": [
+      -72.23244,
+      48.5168
+    ],
+    "source": "https://www.geonames.org/6125653",
+    "method": "geonames-city"
+  },
+  "landsbro||swe": {
+    "coordinates": [
+      14.9,
+      57.36667
+    ],
+    "source": "https://www.geonames.org/2697727",
+    "method": "geonames-city"
+  },
+  "yorkton|sk|can": {
+    "coordinates": [
+      -102.46766,
+      51.2167
+    ],
+    "source": "https://www.geonames.org/6185607",
+    "method": "geonames-city"
+  },
+  "woodridge|il|usa": {
+    "coordinates": [
+      -88.05034,
+      41.74697
+    ],
+    "source": "https://www.geonames.org/4917089",
+    "method": "geonames-city"
+  },
+  "sudbury|on|can": {
+    "coordinates": [
+      -80.99001,
+      46.49
+    ],
+    "source": "https://www.geonames.org/5964700",
+    "method": "geonames-city"
+  },
+  "canton|ny|usa": {
+    "coordinates": [
+      -75.16909,
+      44.59562
+    ],
+    "source": "https://www.geonames.org/5111484",
+    "method": "geonames-city"
+  },
+  "mounds view|mn|usa": {
+    "coordinates": [
+      -93.20856,
+      45.10497
+    ],
+    "source": "https://www.geonames.org/5038373",
+    "method": "geonames-city"
+  },
+  "south bend|in|usa": {
+    "coordinates": [
+      -86.25001,
+      41.68338
+    ],
+    "source": "https://www.geonames.org/4926563",
+    "method": "geonames-city"
+  },
+  "brainerd|mn|usa": {
+    "coordinates": [
+      -94.20083,
+      46.35802
+    ],
+    "source": "https://www.geonames.org/5019116",
+    "method": "geonames-city"
+  },
+  "cranbrook|bc|can": {
+    "coordinates": [
+      -115.76879,
+      49.49991
+    ],
+    "source": "https://www.geonames.org/5931800",
+    "method": "geonames-city"
+  },
+  "ann arbor|mi|usa": {
+    "coordinates": [
+      -83.74088,
+      42.27756
+    ],
+    "source": "https://www.geonames.org/4984247",
+    "method": "geonames-city"
+  },
+  "andover|mn|usa": {
+    "coordinates": [
+      -93.29134,
+      45.2333
+    ],
+    "source": "https://www.geonames.org/5016374",
+    "method": "geonames-city"
+  },
+  "tower lakes|il|usa": {
+    "coordinates": [
+      -88.15202,
+      42.23197
+    ],
+    "source": "https://www.geonames.org/4913816",
+    "method": "geonames-city"
+  },
+  "wilmette|il|usa": {
+    "coordinates": [
+      -87.72284,
+      42.07225
+    ],
+    "source": "https://www.geonames.org/4916732",
+    "method": "geonames-city"
+  },
+  "norwell|ma|usa": {
+    "coordinates": [
+      -70.79393,
+      42.16177
+    ],
+    "source": "https://www.geonames.org/4945936",
+    "method": "geonames-city"
+  },
+  "johnston|ri|usa": {
+    "coordinates": [
+      -71.50675,
+      41.82186
+    ],
+    "source": "https://www.geonames.org/8604682",
+    "method": "geonames-city"
+  },
+  "stillwater|mn|usa": {
+    "coordinates": [
+      -92.80604,
+      45.05636
+    ],
+    "source": "https://www.geonames.org/5048814",
+    "method": "geonames-city"
+  },
+  "alliston|on|can": {
+    "coordinates": [
+      -79.86635,
+      44.15011
+    ],
+    "source": "https://www.geonames.org/5884051",
+    "method": "geonames-city"
+  },
+  "serov||rus": {
+    "coordinates": [
+      60.58608,
+      59.59737
+    ],
+    "source": "https://www.geonames.org/1492663",
+    "method": "geonames-city"
+  },
+  "perm||rus": {
+    "coordinates": [
+      56.25017,
+      58.01046
+    ],
+    "source": "https://www.geonames.org/511196",
+    "method": "geonames-city"
+  },
+  "bedford|ny|usa": {
+    "coordinates": [
+      -73.64374,
+      41.20426
+    ],
+    "source": "https://www.geonames.org/5108531",
+    "method": "geonames-city"
+  },
+  "klatovy||cze": {
+    "coordinates": [
+      13.29505,
+      49.39552
+    ],
+    "source": "https://www.geonames.org/3073660",
+    "method": "geonames-city"
+  },
+  "anaheim|ca|usa": {
+    "coordinates": [
+      -117.9145,
+      33.83529
+    ],
+    "source": "https://www.geonames.org/5323810",
+    "method": "geonames-city"
+  },
+  "dardenne prairie|mo|usa": {
+    "coordinates": [
+      -90.72902,
+      38.7695
+    ],
+    "source": "https://www.geonames.org/4383306",
+    "method": "geonames-city"
+  },
+  "green bay|wi|usa": {
+    "coordinates": [
+      -88.01983,
+      44.51916
+    ],
+    "source": "https://www.geonames.org/5254962",
+    "method": "geonames-city"
+  },
+  "northbrook|il|usa": {
+    "coordinates": [
+      -87.82895,
+      42.12753
+    ],
+    "source": "https://www.geonames.org/4904056",
+    "method": "geonames-city"
+  },
+  "red deer|ab|can": {
+    "coordinates": [
+      -113.802,
+      52.26682
+    ],
+    "source": "https://www.geonames.org/6118158",
+    "method": "geonames-city"
+  },
+  "farmington hills|mi|usa": {
+    "coordinates": [
+      -83.37716,
+      42.48531
+    ],
+    "source": "https://www.geonames.org/4992523",
+    "method": "geonames-city"
+  },
+  "jackson|mi|usa": {
+    "coordinates": [
+      -84.40135,
+      42.24587
+    ],
+    "source": "https://www.geonames.org/4997384",
+    "method": "geonames-city"
+  },
+  "kungsbacka||swe": {
+    "coordinates": [
+      12.07612,
+      57.48719
+    ],
+    "source": "https://www.geonames.org/2698729",
+    "method": "geonames-city"
+  },
+  "canton|mi|usa": {
+    "coordinates": [
+      -83.48216,
+      42.30865
+    ],
+    "source": "https://www.geonames.org/4987990",
+    "method": "geonames-city"
+  },
+  "tullinge||swe": {
+    "coordinates": [
+      17.9,
+      59.2
+    ],
+    "source": "https://www.geonames.org/2667109",
+    "method": "geonames-city"
+  },
+  "dartmouth|ns|can": {
+    "coordinates": [
+      -63.57719,
+      44.67134
+    ],
+    "source": "https://www.geonames.org/5935277",
+    "method": "geonames-city"
+  },
+  "feldkirch||aut": {
+    "coordinates": [
+      9.59734,
+      47.23645
+    ],
+    "source": "https://www.geonames.org/2779674",
+    "method": "geonames-city"
+  },
+  "north battleford|sk|can": {
+    "coordinates": [
+      -108.2967,
+      52.77972
+    ],
+    "source": "https://www.geonames.org/6089404",
+    "method": "geonames-city"
+  },
+  "san diego|ca|usa": {
+    "coordinates": [
+      -117.16472,
+      32.71571
+    ],
+    "source": "https://www.geonames.org/5391811",
+    "method": "geonames-city"
+  },
+  "rauma||fin": {
+    "coordinates": [
+      21.51127,
+      61.12724
+    ],
+    "source": "https://www.geonames.org/639734",
+    "method": "geonames-city"
+  },
+  "fargo|nd|usa": {
+    "coordinates": [
+      -96.7898,
+      46.87719
+    ],
+    "source": "https://www.geonames.org/5059163",
+    "method": "geonames-city"
+  },
+  "winnipeg|mb|can": {
+    "coordinates": [
+      -97.14704,
+      49.8844
+    ],
+    "source": "https://www.geonames.org/6183235",
+    "method": "geonames-city"
+  },
+  "pori||fin": {
+    "coordinates": [
+      21.78518,
+      61.48072
+    ],
+    "source": "https://www.geonames.org/640999",
+    "method": "geonames-city"
+  },
+  "barnaul||rus": {
+    "coordinates": [
+      83.72786,
+      53.36199
+    ],
+    "source": "https://www.geonames.org/1510853",
+    "method": "geonames-city"
+  },
+  "orel||rus": {
+    "coordinates": [
+      36.0791,
+      52.96879
+    ],
+    "source": "https://www.geonames.org/515012",
+    "method": "geonames-city"
+  },
+  "tampere||fin": {
+    "coordinates": [
+      23.78712,
+      61.49911
+    ],
+    "source": "https://www.geonames.org/634963",
+    "method": "geonames-city"
+  },
+  "penza||rus": {
+    "coordinates": [
+      45.01075,
+      53.19568
+    ],
+    "source": "https://www.geonames.org/511565",
+    "method": "geonames-city"
+  },
+  "karlstad||swe": {
+    "coordinates": [
+      13.50357,
+      59.3793
+    ],
+    "source": "https://www.geonames.org/2701680",
+    "method": "geonames-city"
+  },
+  "orlando|fl|usa": {
+    "coordinates": [
+      -81.37924,
+      28.53834
+    ],
+    "source": "https://www.geonames.org/4167147",
+    "method": "geonames-city"
+  },
+  "edmonton|ab|can": {
+    "coordinates": [
+      -113.46871,
+      53.55014
+    ],
+    "source": "https://www.geonames.org/5946768",
+    "method": "geonames-city"
+  },
+  "skelleftea||swe": {
+    "coordinates": [
+      20.95279,
+      64.75067
+    ],
+    "source": "https://www.geonames.org/602913",
+    "method": "geonames-city"
+  },
+  "toronto|on|can": {
+    "coordinates": [
+      -79.38389,
+      43.65333
+    ],
+    "source": "https://www.geonames.org/6167865",
+    "method": "geonames-city"
+  },
+  "kuopio||fin": {
+    "coordinates": [
+      27.67703,
+      62.89238
+    ],
+    "source": "https://www.geonames.org/650224",
+    "method": "geonames-city"
+  },
+  "detroit|mi|usa": {
+    "coordinates": [
+      -83.04575,
+      42.33143
+    ],
+    "source": "https://www.geonames.org/4990729",
+    "method": "geonames-city"
+  },
+  "ufa||rus": {
+    "coordinates": [
+      55.96779,
+      54.74306
+    ],
+    "source": "https://www.geonames.org/479561",
+    "method": "geonames-city"
+  },
+  "dollard-des-ormeaux|qc|can": {
+    "coordinates": [
+      -73.82419,
+      45.49452
+    ],
+    "source": "https://www.geonames.org/5940956",
+    "method": "geonames-city"
+  },
+  "zurich||che": {
+    "coordinates": [
+      8.55,
+      47.36667
+    ],
+    "source": "https://www.geonames.org/2657896",
+    "method": "geonames-city"
+  },
+  "khabarovsk||rus": {
+    "coordinates": [
+      135.0971,
+      48.46204
+    ],
+    "source": "https://www.geonames.org/2022890",
+    "method": "geonames-city"
+  },
+  "marsta||swe": {
+    "coordinates": [
+      17.85476,
+      59.62157
+    ],
+    "source": "https://www.geonames.org/2692475",
+    "method": "geonames-city"
+  },
+  "ornskoldsvik||swe": {
+    "coordinates": [
+      18.71525,
+      63.29091
+    ],
+    "source": "https://www.geonames.org/2686469",
+    "method": "geonames-city"
+  },
+  "malmo||swe": {
+    "coordinates": [
+      13.00073,
+      55.60587
+    ],
+    "source": "https://www.geonames.org/2692969",
+    "method": "geonames-city"
+  },
+  "montreal|qc|can": {
+    "coordinates": [
+      -73.58781,
+      45.50884
+    ],
+    "source": "https://www.geonames.org/6077243",
+    "method": "geonames-city"
+  },
+  "nove mesto na morave||cze": {
+    "coordinates": [
+      16.07418,
+      49.56144
+    ],
+    "source": "https://www.geonames.org/3069465",
+    "method": "geonames-city"
+  },
+  "kasli||rus": {
+    "coordinates": [
+      60.75478,
+      55.88753
+    ],
+    "source": "https://www.geonames.org/1504251",
+    "method": "geonames-city"
+  },
+  "riga||lva": {
+    "coordinates": [
+      24.10589,
+      56.946
+    ],
+    "source": "https://www.geonames.org/456172",
+    "method": "geonames-city"
+  },
+  "linkoping||swe": {
+    "coordinates": [
+      15.62157,
+      58.41086
+    ],
+    "source": "https://www.geonames.org/2694762",
+    "method": "geonames-city"
+  },
+  "lipetsk||rus": {
+    "coordinates": [
+      39.55151,
+      52.5876
+    ],
+    "source": "https://www.geonames.org/535121",
+    "method": "geonames-city"
+  },
+  "vitkov||cze": {
+    "coordinates": [
+      17.74941,
+      49.77445
+    ],
+    "source": "https://www.geonames.org/3062811",
+    "method": "geonames-city"
+  },
+  "nokia||fin": {
+    "coordinates": [
+      23.5,
+      61.46667
+    ],
+    "source": "https://www.geonames.org/644450",
+    "method": "geonames-city"
+  },
+  "olten||che": {
+    "coordinates": [
+      7.90329,
+      47.34999
+    ],
+    "source": "https://www.geonames.org/2659297",
+    "method": "geonames-city"
+  },
+  "pitea||swe": {
+    "coordinates": [
+      21.47944,
+      65.31717
+    ],
+    "source": "https://www.geonames.org/603570",
+    "method": "geonames-city"
+  },
+  "omaha|ne|usa": {
+    "coordinates": [
+      -95.94043,
+      41.25626
+    ],
+    "source": "https://www.geonames.org/5074472",
+    "method": "geonames-city"
+  },
+  "orleans|on|can": {
+    "coordinates": [
+      -75.50433,
+      45.45732
+    ],
+    "source": "https://www.geonames.org/8556295",
+    "method": "geonames-city"
+  },
+  "kosice||svk": {
+    "coordinates": [
+      21.25802,
+      48.71441
+    ],
+    "source": "https://www.geonames.org/724443",
+    "method": "geonames-city"
+  },
+  "tyumen||rus": {
+    "coordinates": [
+      65.52722,
+      57.15222
+    ],
+    "source": "https://www.geonames.org/1488754",
+    "method": "geonames-city"
+  },
+  "cherepovets||rus": {
+    "coordinates": [
+      37.9,
+      59.13333
+    ],
+    "source": "https://www.geonames.org/569223",
+    "method": "geonames-city"
+  },
+  "minneapolis|mn|usa": {
+    "coordinates": [
+      -93.26384,
+      44.97997
+    ],
+    "source": "https://www.geonames.org/5037649",
+    "method": "geonames-city"
+  },
+  "orebro||swe": {
+    "coordinates": [
+      15.2066,
+      59.27412
+    ],
+    "source": "https://www.geonames.org/2686657",
+    "method": "geonames-city"
+  },
+  "vaxjo||swe": {
+    "coordinates": [
+      14.80906,
+      56.87767
+    ],
+    "source": "https://www.geonames.org/2663536",
+    "method": "geonames-city"
+  },
+  "ostervala||swe": {
+    "coordinates": [
+      17.18333,
+      60.18333
+    ],
+    "source": "https://www.geonames.org/2685724",
+    "method": "geonames-city"
+  },
+  "ostrava||cze": {
+    "coordinates": [
+      18.28204,
+      49.83465
+    ],
+    "source": "https://www.geonames.org/3068799",
+    "method": "geonames-city"
+  },
+  "estevan|sk|can": {
+    "coordinates": [
+      -102.98422,
+      49.13337
+    ],
+    "source": "https://www.geonames.org/5949568",
+    "method": "geonames-city"
+  },
+  "havirov||cze": {
+    "coordinates": [
+      18.43688,
+      49.77984
+    ],
+    "source": "https://www.geonames.org/3075921",
+    "method": "geonames-city"
+  },
+  "munich||deu": {
+    "coordinates": [
+      11.57549,
+      48.13743
+    ],
+    "source": "https://www.geonames.org/2867714",
+    "method": "geonames-city"
+  },
+  "brno||cze": {
+    "coordinates": [
+      16.60796,
+      49.19522
+    ],
+    "source": "https://www.geonames.org/3078610",
+    "method": "geonames-city"
+  },
+  "madison|wi|usa": {
+    "coordinates": [
+      -89.40123,
+      43.07305
+    ],
+    "source": "https://www.geonames.org/5261457",
+    "method": "geonames-city"
+  },
+  "kostroma||rus": {
+    "coordinates": [
+      40.92828,
+      57.76638
+    ],
+    "source": "https://www.geonames.org/543878",
+    "method": "geonames-city"
+  },
+  "trebic||cze": {
+    "coordinates": [
+      15.88166,
+      49.21492
+    ],
+    "source": "https://www.geonames.org/3064104",
+    "method": "geonames-city"
+  },
+  "trois-rivieres|qc|can": {
+    "coordinates": [
+      -72.5477,
+      46.34515
+    ],
+    "source": "https://www.geonames.org/6169141",
+    "method": "geonames-city"
+  },
+  "timra||swe": {
+    "coordinates": [
+      17.32613,
+      62.48654
+    ],
+    "source": "https://www.geonames.org/2669047",
+    "method": "geonames-city"
+  },
+  "saint-martin-d'heres||fra": {
+    "coordinates": [
+      5.76281,
+      45.1787
+    ],
+    "source": "https://www.geonames.org/2978317",
+    "method": "geonames-city"
+  },
+  "valparaiso|in|usa": {
+    "coordinates": [
+      -87.06114,
+      41.47309
+    ],
+    "source": "https://www.geonames.org/4927537",
+    "method": "geonames-city"
+  },
+  "tranas||swe": {
+    "coordinates": [
+      14.9782,
+      58.03717
+    ],
+    "source": "https://www.geonames.org/2667628",
+    "method": "geonames-city"
+  },
+  "turku||fin": {
+    "coordinates": [
+      22.26869,
+      60.45148
+    ],
+    "source": "https://www.geonames.org/633679",
+    "method": "geonames-city"
+  },
+  "frydek-mistek||cze": {
+    "coordinates": [
+      18.35,
+      49.68333
+    ],
+    "source": "https://www.geonames.org/3076127",
+    "method": "geonames-city"
+  },
+  "dauphin|mb|can": {
+    "coordinates": [
+      -100.05023,
+      51.14941
+    ],
+    "source": "https://www.geonames.org/5935341",
+    "method": "geonames-city"
+  },
+  "mezhdurechensk||rus": {
+    "coordinates": [
+      88.06221,
+      53.68993
+    ],
+    "source": "https://www.geonames.org/1498920",
+    "method": "geonames-city"
+  },
+  "samara||rus": {
+    "coordinates": [
+      50.13553,
+      53.20767
+    ],
+    "source": "https://www.geonames.org/499099",
+    "method": "geonames-city"
+  },
+  "molnlycke||swe": {
+    "coordinates": [
+      12.11792,
+      57.65893
+    ],
+    "source": "https://www.geonames.org/2691440",
+    "method": "geonames-city"
+  },
+  "nove mesto nad metuji||cze": {
+    "coordinates": [
+      16.15147,
+      50.34456
+    ],
+    "source": "https://www.geonames.org/3069466",
+    "method": "geonames-city"
+  },
+  "piestany||svk": {
+    "coordinates": [
+      17.82591,
+      48.59479
+    ],
+    "source": "https://www.geonames.org/3058202",
+    "method": "geonames-city"
+  },
+  "valmiera||lva": {
+    "coordinates": [
+      25.42751,
+      57.54108
+    ],
+    "source": "https://www.geonames.org/453754",
+    "method": "geonames-city"
+  },
+  "regina|sk|can": {
+    "coordinates": [
+      -104.6178,
+      50.45008
+    ],
+    "source": "https://www.geonames.org/6119109",
+    "method": "geonames-city"
+  },
+  "nanaimo|bc|can": {
+    "coordinates": [
+      -123.94003,
+      49.16638
+    ],
+    "source": "https://www.geonames.org/6085772",
+    "method": "geonames-city"
+  },
+  "rosenheim||deu": {
+    "coordinates": [
+      12.12247,
+      47.85637
+    ],
+    "source": "https://www.geonames.org/2844988",
+    "method": "geonames-city"
+  },
+  "oshawa|on|can": {
+    "coordinates": [
+      -78.84957,
+      43.90012
+    ],
+    "source": "https://www.geonames.org/6094578",
+    "method": "geonames-city"
+  },
+  "kadan||cze": {
+    "coordinates": [
+      13.26667,
+      50.38333
+    ],
+    "source": "https://www.geonames.org/3074020",
+    "method": "geonames-city"
+  },
+  "delta|bc|can": {
+    "coordinates": [
+      -123.05322,
+      49.08917
+    ],
+    "source": "https://www.geonames.org/5937615",
+    "method": "geonames-city"
+  },
+  "lidkoping||swe": {
+    "coordinates": [
+      13.15765,
+      58.50517
+    ],
+    "source": "https://www.geonames.org/2696329",
+    "method": "geonames-city"
+  },
+  "aurora|co|usa": {
+    "coordinates": [
+      -104.83192,
+      39.72943
+    ],
+    "source": "https://www.geonames.org/5412347",
+    "method": "geonames-city"
+  },
+  "vitebsk||blr": {
+    "coordinates": [
+      30.2049,
+      55.1904
+    ],
+    "source": "https://www.geonames.org/620127",
+    "method": "geonames-city"
+  },
+  "boca raton|fl|usa": {
+    "coordinates": [
+      -80.0831,
+      26.35869
+    ],
+    "source": "https://www.geonames.org/4148411",
+    "method": "geonames-city"
+  },
+  "bratislava||svk": {
+    "coordinates": [
+      17.10674,
+      48.14816
+    ],
+    "source": "https://www.geonames.org/3060972",
+    "method": "geonames-city"
+  },
+  "oslo||nor": {
+    "coordinates": [
+      10.74609,
+      59.91273
+    ],
+    "source": "https://www.geonames.org/3143244",
+    "method": "geonames-city"
+  },
+  "helsinki||fin": {
+    "coordinates": [
+      24.93545,
+      60.16952
+    ],
+    "source": "https://www.geonames.org/658225",
+    "method": "geonames-city"
+  },
+  "kurgan||rus": {
+    "coordinates": [
+      65.34344,
+      55.44905
+    ],
+    "source": "https://www.geonames.org/1501321",
+    "method": "geonames-city"
+  },
+  "saint-jerome|qc|can": {
+    "coordinates": [
+      -74.00365,
+      45.78036
+    ],
+    "source": "https://www.geonames.org/6138501",
+    "method": "geonames-city"
+  },
+  "zvolen||svk": {
+    "coordinates": [
+      19.15324,
+      48.57442
+    ],
+    "source": "https://www.geonames.org/3056459",
+    "method": "geonames-city"
+  },
+  "minsk||blr": {
+    "coordinates": [
+      27.56653,
+      53.90019
+    ],
+    "source": "https://www.geonames.org/625144",
+    "method": "geonames-city"
+  },
+  "kazan||rus": {
+    "coordinates": [
+      49.12214,
+      55.78874
+    ],
+    "source": "https://www.geonames.org/551487",
+    "method": "geonames-city"
+  },
+  "murmansk||rus": {
+    "coordinates": [
+      33.09922,
+      68.96778
+    ],
+    "source": "https://www.geonames.org/524305",
+    "method": "geonames-city"
+  },
+  "liptovsky mikulas||svk": {
+    "coordinates": [
+      19.62218,
+      49.08061
+    ],
+    "source": "https://www.geonames.org/3059050",
+    "method": "geonames-city"
+  },
+  "angarsk||rus": {
+    "coordinates": [
+      103.91413,
+      52.55968
+    ],
+    "source": "https://www.geonames.org/2027667",
+    "method": "geonames-city"
+  },
+  "san ramon|ca|usa": {
+    "coordinates": [
+      -121.97802,
+      37.77993
+    ],
+    "source": "https://www.geonames.org/5392593",
+    "method": "geonames-city"
+  },
+  "karlskrona||swe": {
+    "coordinates": [
+      15.58661,
+      56.16156
+    ],
+    "source": "https://www.geonames.org/2701713",
+    "method": "geonames-city"
+  },
+  "dallas|tx|usa": {
+    "coordinates": [
+      -96.80667,
+      32.78306
+    ],
+    "source": "https://www.geonames.org/4684888",
+    "method": "geonames-city"
+  },
+  "lindstrom|mn|usa": {
+    "coordinates": [
+      -92.84799,
+      45.38941
+    ],
+    "source": "https://www.geonames.org/5034746",
+    "method": "geonames-city"
+  },
+  "pasadena|ca|usa": {
+    "coordinates": [
+      -118.14452,
+      34.14778
+    ],
+    "source": "https://www.geonames.org/5381396",
+    "method": "geonames-city"
+  },
+  "trangsund||swe": {
+    "coordinates": [
+      18.13333,
+      59.23333
+    ],
+    "source": "https://www.geonames.org/2667569",
+    "method": "geonames-city"
+  },
+  "chanhassen|mn|usa": {
+    "coordinates": [
+      -93.53079,
+      44.86219
+    ],
+    "source": "https://www.geonames.org/5020881",
+    "method": "geonames-city"
+  },
+  "innsbruck||aut": {
+    "coordinates": [
+      11.39454,
+      47.26266
+    ],
+    "source": "https://www.geonames.org/2775220",
+    "method": "geonames-city"
+  },
+  "solleftea||swe": {
+    "coordinates": [
+      17.26667,
+      63.16667
+    ],
+    "source": "https://www.geonames.org/2675416",
+    "method": "geonames-city"
+  },
+  "becancour|qc|can": {
+    "coordinates": [
+      -72.43224,
+      46.34106
+    ],
+    "source": "https://www.geonames.org/5897209",
+    "method": "geonames-city"
+  },
+  "kromeriz||cze": {
+    "coordinates": [
+      17.39312,
+      49.29785
+    ],
+    "source": "https://www.geonames.org/3072649",
+    "method": "geonames-city"
+  },
+  "hradec kralove||cze": {
+    "coordinates": [
+      15.83277,
+      50.20923
+    ],
+    "source": "https://www.geonames.org/3074967",
+    "method": "geonames-city"
+  },
+  "saint paul|mn|usa": {
+    "coordinates": [
+      -93.09327,
+      44.94441
+    ],
+    "source": "https://www.geonames.org/5045360",
+    "method": "geonames-city"
+  },
+  "cleveland|oh|usa": {
+    "coordinates": [
+      -81.69541,
+      41.4995
+    ],
+    "source": "https://www.geonames.org/5150529",
+    "method": "geonames-city"
+  },
+  "hjørring||dnk": {
+    "coordinates": [
+      9.98229,
+      57.46417
+    ],
+    "source": "https://www.geonames.org/2620214",
+    "method": "geonames-city"
+  }
+}

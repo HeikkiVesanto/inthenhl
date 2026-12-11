@@ -1,0 +1,258 @@
+{
+  "ANA": {
+    "arena": "Honda Center",
+    "coordinates": [
+      -117.8765,
+      33.8078
+    ],
+    "color": "#182d48"
+  },
+  "BOS": {
+    "arena": "TD Garden",
+    "coordinates": [
+      -71.0621,
+      42.3662
+    ],
+    "color": "#182d48"
+  },
+  "BUF": {
+    "arena": "KeyBank Center",
+    "coordinates": [
+      -78.8766,
+      42.875
+    ],
+    "color": "#182d48"
+  },
+  "CAR": {
+    "arena": "Lenovo Center",
+    "coordinates": [
+      -78.7219,
+      35.8033
+    ],
+    "color": "#182d48"
+  },
+  "CBJ": {
+    "arena": "Nationwide Arena",
+    "coordinates": [
+      -83.0061,
+      39.9693
+    ],
+    "color": "#182d48"
+  },
+  "CGY": {
+    "arena": "Scotiabank Saddledome",
+    "coordinates": [
+      -114.0519,
+      51.0374
+    ],
+    "color": "#182d48"
+  },
+  "CHI": {
+    "arena": "United Center",
+    "coordinates": [
+      -87.6742,
+      41.8807
+    ],
+    "color": "#182d48"
+  },
+  "COL": {
+    "arena": "Ball Arena",
+    "coordinates": [
+      -105.0076,
+      39.7487
+    ],
+    "color": "#182d48"
+  },
+  "DAL": {
+    "arena": "American Airlines Center",
+    "coordinates": [
+      -96.8103,
+      32.7905
+    ],
+    "color": "#182d48"
+  },
+  "DET": {
+    "arena": "Little Caesars Arena",
+    "coordinates": [
+      -83.055,
+      42.3411
+    ],
+    "color": "#182d48"
+  },
+  "EDM": {
+    "arena": "Rogers Place",
+    "coordinates": [
+      -113.497,
+      53.5469
+    ],
+    "color": "#182d48"
+  },
+  "FLA": {
+    "arena": "Amerant Bank Arena",
+    "coordinates": [
+      -80.3256,
+      26.1584
+    ],
+    "color": "#182d48"
+  },
+  "LAK": {
+    "arena": "Crypto.com Arena",
+    "coordinates": [
+      -118.2673,
+      34.043
+    ],
+    "color": "#182d48"
+  },
+  "MIN": {
+    "arena": "Xcel Energy Center",
+    "coordinates": [
+      -93.1011,
+      44.9448
+    ],
+    "color": "#182d48"
+  },
+  "MTL": {
+    "arena": "Bell Centre",
+    "coordinates": [
+      -73.5693,
+      45.496
+    ],
+    "color": "#182d48"
+  },
+  "NJD": {
+    "arena": "Prudential Center",
+    "coordinates": [
+      -74.171,
+      40.7336
+    ],
+    "color": "#182d48"
+  },
+  "NSH": {
+    "arena": "Bridgestone Arena",
+    "coordinates": [
+      -86.7785,
+      36.1592
+    ],
+    "color": "#182d48"
+  },
+  "NYI": {
+    "arena": "UBS Arena",
+    "coordinates": [
+      -73.7258,
+      40.7117
+    ],
+    "color": "#182d48"
+  },
+  "NYR": {
+    "arena": "Madison Square Garden",
+    "coordinates": [
+      -73.9934,
+      40.7505
+    ],
+    "color": "#182d48"
+  },
+  "OTT": {
+    "arena": "Canadian Tire Centre",
+    "coordinates": [
+      -75.9272,
+      45.2969
+    ],
+    "color": "#182d48"
+  },
+  "PHI": {
+    "arena": "Wells Fargo Center",
+    "coordinates": [
+      -75.1719,
+      39.9012
+    ],
+    "color": "#182d48"
+  },
+  "PIT": {
+    "arena": "PPG Paints Arena",
+    "coordinates": [
+      -79.9892,
+      40.4396
+    ],
+    "color": "#182d48"
+  },
+  "SEA": {
+    "arena": "Climate Pledge Arena",
+    "coordinates": [
+      -122.354,
+      47.6221
+    ],
+    "color": "#182d48"
+  },
+  "SJS": {
+    "arena": "SAP Center",
+    "coordinates": [
+      -121.9012,
+      37.3329
+    ],
+    "color": "#182d48"
+  },
+  "STL": {
+    "arena": "Enterprise Center",
+    "coordinates": [
+      -90.2026,
+      38.6268
+    ],
+    "color": "#182d48"
+  },
+  "TBL": {
+    "arena": "Amalie Arena",
+    "coordinates": [
+      -82.4519,
+      27.9427
+    ],
+    "color": "#182d48"
+  },
+  "TOR": {
+    "arena": "Scotiabank Arena",
+    "coordinates": [
+      -79.3791,
+      43.6435
+    ],
+    "color": "#182d48"
+  },
+  "UTA": {
+    "arena": "Delta Center",
+    "coordinates": [
+      -111.9011,
+      40.7683
+    ],
+    "color": "#182d48"
+  },
+  "VAN": {
+    "arena": "Rogers Arena",
+    "coordinates": [
+      -123.1089,
+      49.2778
+    ],
+    "color": "#182d48"
+  },
+  "VGK": {
+    "arena": "T-Mobile Arena",
+    "coordinates": [
+      -115.1789,
+      36.1029
+    ],
+    "color": "#182d48"
+  },
+  "WPG": {
+    "arena": "Canada Life Centre",
+    "coordinates": [
+      -97.1436,
+      49.8928
+    ],
+    "color": "#182d48"
+  },
+  "WSH": {
+    "arena": "Capital One Arena",
+    "coordinates": [
+      -77.0209,
+      38.8981
+    ],
+    "color": "#182d48"
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>In The NHL globe and hockey stick</title>
+  <rect width="64" height="64" rx="14" fill="#14242a"/>
+  <circle cx="27" cy="26" r="20" fill="#d4ff5d"/>
+  <g fill="none" stroke="#14242a" stroke-width="2.5">
+    <ellipse cx="27" cy="26" rx="9" ry="20"/>
+    <path d="M7 26h40M10 16h34M10 36h34"/>
+  </g>
+  <path d="M55 10 34 50c-1 2-3 3-5 3H12" fill="none" stroke="#14242a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M55 10 34 50c-1 2-3 3-5 3H12" fill="none" stroke="#f9fbf8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 49.5v7M22 49.5v7" fill="none" stroke="#14242a" stroke-width="2"/>
+</svg>
