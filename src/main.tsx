@@ -23,15 +23,6 @@ import "./style.css";
 import {flagColors} from "./branding";
 function App() {
   const [projection, setProjection] = useState<DemoProjection>(() => siteProjection(location.search, isDemo));
-  const [desktop, setDesktop] = useState(() => window.matchMedia("(min-width: 651px)").matches);
-  const mapProjection = desktop ? projection : "mercator";
-  useEffect(() => {
-    const media = window.matchMedia("(min-width: 651px)");
-    const update = () => setDesktop(media.matches);
-    media.addEventListener("change", update);
-    update();
-    return () => media.removeEventListener("change", update);
-  }, []);
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState("");
   const [filters, setFilters] = useState<Filters | null>(null);
@@ -359,8 +350,8 @@ function App() {
                 </div>
               </div>
               <HockeyMap
-                key={mapProjection}
-                projection={mapProjection}
+                key={projection}
+                projection={projection}
                 players={players}
                 teams={data.teams}
                 mode={filters.mode}

@@ -936,7 +936,10 @@ body {
 .projection-control select { min-height: 32px; border: 0; color: #f9fbf8; background: transparent; padding: 5px 4px; }
 .projection-control option { background: #24363d; color: #f9fbf8; }
 .map .maplibregl-ctrl-group button { width: 30px; height: 30px; }
-@media (max-width: 650px) { .projection-control { display: none; } }
+@media (max-width: 650px) {
+  .projection-control { grid-area: 2 / 1; position: relative; align-self: end; justify-self: start; left: auto; bottom: auto; margin: 0 0 8px 12px; }
+  .projection-control select { min-height: 44px; }
+}
 
 .player-stats { display: grid; grid-template-columns: repeat(4, max-content); gap: 7px; margin-top: 7px; color: #536460; font-size: 10px; font-weight: 400; }
 .player-stats b { font-size: 12px; font-weight: 650; color: #20332e; }
