@@ -2,7 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import HockeyMap from "./Map";
 import PlayerDetails from "./PlayerDetails";
-import {isDemoPath, demoProjection, type DemoProjection} from "./demo";
+import {isDemoPath, siteProjection, type DemoProjection} from "./demo";
 const isDemo = isDemoPath(location.pathname);
 import {
   filterPlayers,
@@ -22,7 +22,16 @@ import "./style.css";
 
 import {flagColors} from "./branding";
 function App() {
-  const [projection, setProjection] = useState<DemoProjection>(() => isDemo ? demoProjection(location.search) : "mercator");
+  const [projection, setProjection] = useState<DemoProjection>(() => siteProjection(location.search, isDemo));
+  const [desktop, setDesktop] = useState(() => window.matchMedia("(min-width: 651px)").matches);
+  const mapProjection = desktop ? projection : "mercator";
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 651px)");
+    const update = () => setDesktop(media.matches);
+    media.addEventListener("change", update);
+    update();
+    return () => media.removeEventListener("change", update);
+  }, []);
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState("");
   const [filters, setFilters] = useState<Filters | null>(null);
@@ -53,7 +62,7 @@ function App() {
   useEffect(() => {
     if (filters) {
       const params = new URLSearchParams(queryFor(filters));
-      if (isDemo) params.set("projection", projection);
+      if (isDemo || projection === "arctic") params.set("projection", projection);
       if (citySelection) params.set("city", citySelection);
       if (selected !== null) params.set("player", String(selected));
       history.replaceState(
@@ -66,7 +75,7 @@ function App() {
   useEffect(() => {
     if (!data) return;
     const restore = () => {
-      if (isDemo) setProjection(demoProjection(location.search));
+      setProjection(siteProjection(location.search, isDemo));
       setFilters(
         initialFilters(data.countries, location.hostname, location.search),
       );
@@ -350,8 +359,8 @@ function App() {
                 </div>
               </div>
               <HockeyMap
-                key={projection}
-                projection={projection}
+                key={mapProjection}
+                projection={mapProjection}
                 players={players}
                 teams={data.teams}
                 mode={filters.mode}
@@ -382,11 +391,11 @@ function App() {
                     Reset map
                   </button>
                   )}
-                  {isDemo && <label className="projection-control">Projection
+                  <label className="projection-control">Projection
                     <select aria-label="Map projection" value={projection} onChange={e => setProjection(e.target.value as DemoProjection)}>
                       <option value="mercator">Standard</option><option value="arctic">Arctic</option>
                     </select>
-                  </label>}
+                  </label>
               {(filters.country === "RUS" || filters.country === "BLR") && (
                 <div className="solidarity-banner mobile-solidarity-banner">
                   <span className="ukraine-flag" role="img" aria-label="Flag of Ukraine" />

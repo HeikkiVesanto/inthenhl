@@ -1,12 +1,18 @@
 import {it, expect} from "vitest";
 import proj4 from "proj4";
-import {isDemoPath, demoProjection} from "./demo";
+import {isDemoPath, demoProjection, siteProjection} from "./demo";
 import {ARCTIC_CRS} from "./arctic-demo";
-it("only enables the projection controls on the demo route", () => {
+it("recognizes the demo route and its Arctic default", () => {
   for(const path of ["/demo", "/demo/", "/demo/index.html"]) expect(isDemoPath(path)).toBe(true);
   for(const path of ["/", "/about/", "/demonstration", "/demo-other"]) expect(isDemoPath(path)).toBe(false);
   expect(demoProjection("")).toBe("arctic");
   expect(demoProjection("?projection=mercator")).toBe("mercator");
+});
+it("defaults the main site to Standard and accepts shared Arctic links", () => {
+  expect(siteProjection("")).toBe("mercator");
+  expect(siteProjection("?projection=arctic")).toBe("arctic");
+  expect(siteProjection("?projection=invalid")).toBe("mercator");
+  expect(siteProjection("", true)).toBe("arctic");
 });
 it("projects NHL teams and homes consistently in the Arctic CRS", () => {
   const converter = proj4("EPSG:4326", ARCTIC_CRS);

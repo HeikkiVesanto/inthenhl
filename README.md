@@ -65,7 +65,7 @@ Branding uses self-hosted Cal Sans (`@fontsource/cal-sans`); its SIL Open Font L
 
 ## Public development demo
 
-`https://inthenhl.com/demo` opens the Arctic projection preview; its Projection selector switches between Standard and EPSG:3413 polar stereographic north. The chosen projection is shareable with `projection=arctic` or `projection=mercator`. The demo shares the validated weekly roster, filters and selections. Projection UI and Arctic loading are gated to the exact demo paths; the main site remains Standard.
+`https://inthenhl.com/demo` opens the Arctic projection preview; its Projection selector switches between Standard and EPSG:3413 polar stereographic north. The chosen projection is shareable with `projection=arctic` or `projection=mercator`. The demo shares the validated weekly roster, filters and selections. The main and national sites also offer the Projection selector on desktop. They default to Standard and accept shared `projection=arctic` links. At widths of 650px and below the selector is hidden and the map uses Standard, including when opening an Arctic link; returning to desktop restores the requested projection.
 
 Arctic uses local Natural Earth country polygons and labels (public domain; provenance at `/licenses/natural-earth.txt`). Its proj4 helper is compiled directly into a separate MapLibre worker (`src/arctic-worker.ts`). It does not call `importScriptInWorkers`, use `eval`, or require relaxing CSP. The demo is public and marked noindex, nofollow to keep a development page out of search indexes. The original security headers still apply. Verify with `wrangler dev --local` as well as a live browser check; a plain Vite preview does not exercise Cloudflare asset security headers.
 
