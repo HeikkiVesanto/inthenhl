@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:31:28Z",
+  "updatedAt": "2026-12-11T16:17:13Z",
   "season": 20262027,
   "players": [
     {
@@ -80897,6 +80897,37 @@
       }
     },
     {
+      "id": 8481743,
+      "name": "Marc Del Gaizo",
+      "position": "D",
+      "number": 27,
+      "nationality": "USA",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Basking Ridge",
+      "birthCountry": "USA",
+      "birthStateProvince": "NJ",
+      "birthplace": [
+        -74.54932,
+        40.70621
+      ],
+      "team": "NYR",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-11T16:17:13Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
+      "profile": {
+        "birthDate": "1999-10-11",
+        "shootsCatches": "L",
+        "draft": null,
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8481743.png",
+        "heightCm": 178,
+        "weightKg": 85
+      },
+      "stats": null
+    },
+    {
       "id": 8481754,
       "name": "Nikita Nesterenko",
       "position": "C",
@@ -124911,7 +124942,7 @@
   ],
   "quality": {
     "unmappedBirthplaces": 75,
-    "unverifiedNationalities": 22,
+    "unverifiedNationalities": 23,
     "retainedPlayers": 8,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",

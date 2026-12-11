@@ -3334,5 +3334,13 @@
     ],
     "source": "https://www.geonames.org/2620214",
     "method": "geonames-city"
+  },
+  "basking ridge|nj|usa": {
+    "coordinates": [
+      -74.54932,
+      40.70621
+    ],
+    "source": "https://www.geonames.org/5095409",
+    "method": "geonames-city"
   }
 }
