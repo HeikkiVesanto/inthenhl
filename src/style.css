@@ -405,7 +405,8 @@ a:focus-visible {
 .journey-navigation small { display: block; font-size: 12px; color: #536460; margin-bottom: 5px; }
 .journey-navigation strong { display: block; font-size: 16px; }
 .journey-location-state { display: block; margin-top: 5px; font-size: 11px; color: #806b26; }
-.journey-workspace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 22px; align-items: start; }
+.journey-workspace { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: start; }
+.journey-workspace .journey-navigation { margin: 0; }
 .journey-map-wrap { position: relative; display: grid; min-width: 0; background: #14242c; }
 .journey-map { height: 580px; min-width: 0; grid-area: 1 / 1; }
 .journey-solidarity { grid-area: 1 / 1; align-self: start; justify-self: start; position: relative; z-index: 2; margin: 12px; pointer-events: none; }

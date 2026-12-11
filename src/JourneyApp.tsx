@@ -44,15 +44,16 @@ export default function JourneyApp() {
       </> : <>
         <h1>{player.name}</h1>
         <p className="journey-intro">From {player.birthCity || "their birthplace"} through their recorded clubs. Follow each stop with the arrows.</p>
+
+        <div className="journey-workspace">
+          <div className="journey-map-wrap"><JourneyMap key={player.id} stops={stops} step={step} onStep={changeStep} />
+            {(player.nationality === "RUS" || player.nationality === "BLR") && <div className="solidarity-banner journey-solidarity"><span className="ukraine-flag" role="img" aria-label="Flag of Ukraine" /><strong>Slava Ukraini!</strong></div>}
+          </div>
         <nav className="journey-navigation" aria-label="Journey steps">
           <button disabled={step === 0} onClick={() => changeStep(step - 1)} aria-label="Previous journey stop">← Previous</button>
           <div aria-live="polite"><small>{counter}</small><strong>{stop?.name}</strong>{stop && !stop.coordinates && <span className="journey-location-state">Location pending</span>}</div>
           <button disabled={step === stops.length - 1} onClick={() => changeStep(step + 1)} aria-label="Next journey stop">Next →</button>
         </nav>
-        <div className="journey-workspace">
-          <div className="journey-map-wrap"><JourneyMap key={player.id} stops={stops} step={step} onStep={changeStep} />
-            {(player.nationality === "RUS" || player.nationality === "BLR") && <div className="solidarity-banner journey-solidarity"><span className="ukraine-flag" role="img" aria-label="Flag of Ukraine" /><strong>Slava Ukraini!</strong></div>}
-          </div>
           {stop && <section className="journey-stop" aria-label="Current journey stop">
             <p className="kicker">{stop.league}</p><h2>{stop.name}</h2>
             {stop.firstSeason && stop.lastSeason && <p>{seasonRange(stop.firstSeason, stop.lastSeason)} · {stop.seasons.length} {stop.seasons.length === 1 ? "season" : "seasons"}</p>}
