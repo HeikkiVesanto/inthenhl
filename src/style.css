@@ -431,6 +431,7 @@ a:focus-visible {
   .journey-page .header { padding: 18px 4%; }
   .journey-page .about-link { max-width: 125px; font-size: 12px; line-height: 1.5; text-align: right; }
   .journey-workspace { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .journey-workspace .journey-navigation, .journey-stop { width: calc(100% - 28px); }
   .journey-navigation { gap: 7px; }
   .journey-navigation button { padding: 10px; font-size: 13px; flex-shrink: 0; }
   .journey-navigation strong { font-size: 13px; overflow-wrap: anywhere; }
@@ -877,6 +878,7 @@ body {
     grid-template-columns: minmax(0, 1fr) 28px;
     grid-template-rows: auto 470px auto;
     height: auto;
+    background: #edf1ed;
   }
   .map-panel::after {
     content: "";
@@ -885,16 +887,17 @@ body {
     touch-action: pan-y;
   }
   .map-top {
-    grid-area: 1 / 1 / 2 / -1;
+    grid-area: 1 / 1;
     position: static;
-    padding: 18px;
+    padding: 18px 12px;
     background: #14242c;
   }
   .map-top h2 { font-size: 23px; }
   .map-actions { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 10px; }
-  .modes { margin-top: 12px; flex-basis: 100%; justify-content: space-between; }
+  .modes { margin-top: 12px; flex-basis: 100%; display: grid; grid-template-columns: .7fr 1.15fr 1.35fr; min-width: 0; }
+  .modes button { min-width: 0; padding: 8px 4px; font-size: clamp(12px, 3.6vw, 14px); }
   .map-legend {
-    grid-area: 3 / 1 / 4 / -1;
+    grid-area: 3 / 1;
     position: static;
     flex-wrap: wrap;
     gap: 10px 16px;
