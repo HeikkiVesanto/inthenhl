@@ -88,6 +88,15 @@ async function writeIfChanged(path, value) {
   if (previous !== content) await writeFile(path, content);
 }
 
+export function alphabetizeRegistry(registry) {
+  const compare = new Intl.Collator('en', {sensitivity: 'base', numeric: true}).compare;
+  for (const entry of registry.locations) {
+    entry.names.sort(compare);
+    entry.leagues.sort(compare);
+  }
+  registry.locations.sort((a, b) => compare(a.names[0], b.names[0]) || compare(a.leagues.join('|'), b.leagues.join('|')));
+}
+
 export async function generate(root) {
   const registryPath = resolve(root, 'data/club_locations.json');
   const registry = JSON.parse(await readFile(registryPath, 'utf8'));
@@ -96,6 +105,7 @@ export async function generate(root) {
   let previous;
   try { previous = JSON.parse(await readFile(editablePath, 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
   const unmapped = collectUnmapped(dataset, registry, previous);
+  alphabetizeRegistry(registry);
   await writeIfChanged(registryPath, registry);
   await writeIfChanged(editablePath, unmapped);
   return unmapped.unmappedCount;
