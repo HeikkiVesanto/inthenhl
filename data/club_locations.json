@@ -1527,9 +1527,12 @@
       "leagues": [
         "Russia-3"
       ],
-      "coordinates": [18.007410, 59.374170],
-"city": "Solna",
-"source": "https://fritidskartan.se/id/fkvny5x6fb/"
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -1549,9 +1552,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Bridgeport",
+      "coordinates": [
+        -73.1869,
+        41.17322
+      ],
+      "source": "https://mapcarta.com/W206485501"
     },
     {
       "names": [
@@ -1780,9 +1786,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [-87.916940, 43.042220],
-"city": "Milwaukee",
-"source": "https://en.wikipedia.org/wiki/UW–Milwaukee_Panther_Arena"
+      "coordinates": [
+        -87.91694,
+        43.04222
+      ],
+      "city": "Milwaukee",
+      "source": "https://en.wikipedia.org/wiki/UW–Milwaukee_Panther_Arena"
     },
     {
       "names": [
@@ -1802,9 +1811,12 @@
       "leagues": [
         "Swe-U18"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Örnsköldsvik",
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -1813,9 +1825,12 @@
       "leagues": [
         "Swe-Jr."
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Örnsköldsvik",
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -1824,9 +1839,12 @@
       "leagues": [
         "Sweden"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Örnsköldsvik",
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -2033,9 +2051,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Houston",
+      "coordinates": [
+        -95.36223,
+        29.75074
+      ],
+      "source": "https://mapcarta.com/21743820"
     },
     {
       "names": [
@@ -2121,9 +2142,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [-76.286722, 36.853275],
-"city": "Norfolk",
-"source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
+      "coordinates": [
+        -76.286722,
+        36.853275
+      ],
+      "city": "Norfolk",
+      "source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
     },
     {
       "names": [
@@ -2132,9 +2156,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Syracuse",
+      "coordinates": [
+        -76.14818,
+        43.04487
+      ],
+      "source": "https://mapcarta.com/W200830231"
     },
     {
       "names": [
@@ -2462,9 +2489,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Thousand Palms",
+      "coordinates": [
+        -116.338889,
+        33.779167
+      ],
+      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
     },
     {
       "names": [
@@ -2550,9 +2580,12 @@
       "leagues": [
         "HockeyAllsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Södertälje",
+      "coordinates": [
+        17.57,
+        59.18922
+      ],
+      "source": "https://fritidskartan.se/sodertalje/ishallar/scaniarinken/"
     },
     {
       "names": [
@@ -2594,9 +2627,12 @@
       "leagues": [
         "Sweden"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Jönköping",
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -2605,9 +2641,12 @@
       "leagues": [
         "Swe-Jr."
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Jönköping",
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -2660,9 +2699,12 @@
       "leagues": [
         "Swe-U18"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -2759,9 +2801,12 @@
       "leagues": [
         "Swe-Jr."
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -2803,9 +2848,12 @@
       "leagues": [
         "Swe-U18"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -2814,9 +2862,12 @@
       "leagues": [
         "Swe-Jr."
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -2825,9 +2876,12 @@
       "leagues": [
         "Sweden-2"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -2836,9 +2890,12 @@
       "leagues": [
         "HockeyAllsvenskan"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -3012,9 +3069,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Cedar Park",
+      "coordinates": [
+        -97.8202,
+        30.5414
+      ],
+      "source": "https://en.wikipedia.org/wiki/H-E-B_Center_at_Cedar_Park"
     },
     {
       "names": [
@@ -3089,9 +3149,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Wilkes-Barre Township",
+      "coordinates": [
+        -75.848504,
+        41.240471
+      ],
+      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
     },
     {
       "names": [
@@ -3188,9 +3251,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -3210,9 +3276,12 @@
       "leagues": [
         "J18 Elit"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -3771,9 +3840,12 @@
       "leagues": [
         "VHL"
       ],
-      "coordinates": [30.291900, 59.950300],
-"city": "Saint Petersburg",
-"source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
+      "coordinates": [
+        30.2919,
+        59.9503
+      ],
+      "city": "Saint Petersburg",
+      "source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
     },
     {
       "names": [
@@ -3782,9 +3854,12 @@
       "leagues": [
         "MHL"
       ],
-      "coordinates": [30.291900, 59.950300],
-"city": "Saint Petersburg",
-"source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
+      "coordinates": [
+        30.2919,
+        59.9503
+      ],
+      "city": "Saint Petersburg",
+      "source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
     },
     {
       "names": [
@@ -3859,9 +3934,12 @@
       "leagues": [
         "SHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Jönköping",
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -3914,9 +3992,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Stockton",
+      "coordinates": [
+        -121.295832,
+        37.955936
+      ],
+      "source": "https://www.eurohockey.com/arena/1650-stockton-arena.html"
     },
     {
       "names": [
@@ -4101,9 +4182,12 @@
       "leagues": [
         "AHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Binghamton",
+      "coordinates": [
+        -75.91325,
+        42.09566
+      ],
+      "source": "https://mapcarta.com/W120750326"
     },
     {
       "names": [
@@ -4827,9 +4911,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Luleå",
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "source": "https://stats.swehockey.se/Teams/Info/Contacts/8698"
     },
     {
       "names": [
@@ -4838,9 +4925,12 @@
       "leagues": [
         "SHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Luleå",
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -4948,9 +5038,12 @@
       "leagues": [
         "HockeyAllsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Stockholm",
+      "coordinates": [
+        18.081944,
+        59.294861
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
       "names": [
@@ -4959,9 +5052,12 @@
       "leagues": [
         "J20 SuperElit"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Solna",
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -5410,9 +5506,12 @@
       "leagues": [
         "SHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Ängelholm",
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -6092,9 +6191,12 @@
       "leagues": [
         "HockeyAllsvenskan"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Karlskoga",
+      "coordinates": [
+        14.5203,
+        59.3367
+      ],
+      "source": "https://sport.com.info/stadiums/nobelhallen/"
     },
     {
       "names": [
@@ -6279,9 +6381,12 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Saint Petersburg",
+      "coordinates": [
+        30.469758,
+        59.923843
+      ],
+      "source": "https://www.eliteprospects.com/team/17611/ska-varyagi-st-petersburg"
     },
     {
       "names": [
@@ -6620,9 +6725,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [-122.287145, 49.030665],
-"city": "Abbotsford",
-"source": "https://en.wikipedia.org/wiki/Rogers_Forum"
+      "coordinates": [
+        -122.287145,
+        49.030665
+      ],
+      "city": "Abbotsford",
+      "source": "https://en.wikipedia.org/wiki/Rogers_Forum"
     },
     {
       "names": [
@@ -6664,9 +6772,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [-114.051944, 51.037500],
-"city": "Calgary",
-"source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
+      "coordinates": [
+        -114.051944,
+        51.0375
+      ],
+      "city": "Calgary",
+      "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
       "names": [
@@ -7104,9 +7215,12 @@
       "leagues": [
         "U16 Elit"
       ],
-      "coordinates": [14.232500, 57.786944],
-"city": "Jönköping",
-"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -7115,9 +7229,12 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "coordinates": [14.232500, 57.786944],
-"city": "Jönköping",
-"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -7126,9 +7243,12 @@
       "leagues": [
         "U16 SM"
       ],
-      "coordinates": [14.232500, 57.786944],
-"city": "Jönköping",
-"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -7137,9 +7257,12 @@
       "leagues": [
         "J18 Elit"
       ],
-      "coordinates": [14.232500, 57.786944],
-"city": "Jönköping",
-"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -7148,9 +7271,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "coordinates": [14.232500, 57.786944],
-"city": "Jönköping",
-"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "names": [
@@ -7170,9 +7296,12 @@
       "leagues": [
         "MHL"
       ],
-      "coordinates": [58.992500, 53.381670],
-"city": "Magnitogorsk",
-"source": "https://mapcarta.com/W54243091"
+      "coordinates": [
+        58.9925,
+        53.38167
+      ],
+      "city": "Magnitogorsk",
+      "source": "https://mapcarta.com/W54243091"
     },
     {
       "names": [
@@ -7247,9 +7376,12 @@
       "leagues": [
         "KHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Sochi",
+      "coordinates": [
+        39.949933,
+        43.404478
+      ],
+      "source": "https://www.eurohockey.com/arena/1929-bolshoy-ice-dome-sochi.html"
     },
     {
       "names": [
@@ -7280,9 +7412,12 @@
       "leagues": [
         "Russia U16"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Podolsk",
+      "coordinates": [
+        37.515986,
+        55.420147
+      ],
+      "source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
       "names": [
@@ -7291,9 +7426,12 @@
       "leagues": [
         "Russia U17"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Podolsk",
+      "coordinates": [
+        37.515986,
+        55.420147
+      ],
+      "source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
       "names": [
@@ -7302,9 +7440,12 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Omsk",
+      "coordinates": [
+        73.30597,
+        55.01877
+      ],
+      "source": "https://superfan.ru/stadiums/europa/Russia/khokkeynaya-akademiya-avangard/"
     },
     {
       "names": [
@@ -7390,9 +7531,12 @@
       "leagues": [
         "Belarus Vysshaya"
       ],
-      "coordinates": [27.737500, 54.058889],
-"city": "Raubichi",
-"source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
+      "coordinates": [
+        27.7375,
+        54.058889
+      ],
+      "city": "Raubichi",
+      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
     },
     {
       "names": [
@@ -7489,9 +7633,12 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Piņķi",
+      "coordinates": [
+        23.91007,
+        56.95528
+      ],
+      "source": "https://mapcarta.com/W110795101"
     },
     {
       "names": [
@@ -7687,9 +7834,12 @@
       "leagues": [
         "Champions HL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Ängelholm",
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -7984,9 +8134,12 @@
       "leagues": [
         "J20 SuperElit"
       ],
-      "coordinates": [18.725000, 63.283889],
-"city": "Örnsköldsvik",
-"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -7995,9 +8148,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "coordinates": [18.725000, 63.283889],
-"city": "Örnsköldsvik",
-"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -8006,9 +8162,12 @@
       "leagues": [
         "JCWC"
       ],
-      "coordinates": [18.725000, 63.283889],
-"city": "Örnsköldsvik",
-"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -8017,9 +8176,12 @@
       "leagues": [
         "HockeyAllsvenskan"
       ],
-      "coordinates": [18.725000, 63.283889],
-"city": "Örnsköldsvik",
-"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -8028,9 +8190,12 @@
       "leagues": [
         "J20 Nationell"
       ],
-      "coordinates": [18.725000, 63.283889],
-"city": "Örnsköldsvik",
-"source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+      "coordinates": [
+        18.725,
+        63.283889
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
       "names": [
@@ -8039,9 +8204,12 @@
       "leagues": [
         "J20 Nationell"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -8215,9 +8383,12 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "coordinates": [18.081944, 59.294861],
-"city": "Stockholm",
-"source": "https://en.wikipedia.org/wiki/Hovet"
+      "coordinates": [
+        18.081944,
+        59.294861
+      ],
+      "city": "Stockholm",
+      "source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
       "names": [
@@ -8226,9 +8397,12 @@
       "leagues": [
         "U16 SM"
       ],
-      "coordinates": [18.081944, 59.294861],
-"city": "Stockholm",
-"source": "https://en.wikipedia.org/wiki/Hovet"
+      "coordinates": [
+        18.081944,
+        59.294861
+      ],
+      "city": "Stockholm",
+      "source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
       "names": [
@@ -8490,9 +8664,12 @@
       "leagues": [
         "J20 SuperElit"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -8501,9 +8678,12 @@
       "leagues": [
         "J18 Region"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -8512,9 +8692,12 @@
       "leagues": [
         "J18 Elit"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -8523,9 +8706,12 @@
       "leagues": [
         "J18 Nationell"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -8534,9 +8720,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -8545,9 +8734,12 @@
       "leagues": [
         "J20 Nationell"
       ],
-      "coordinates": [22.148350, 65.597850],
-"city": "Luleå",
-"source": "https://mapcarta.com/28743970"
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "names": [
@@ -9139,9 +9331,12 @@
       "leagues": [
         "J18 Region"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -9150,9 +9345,12 @@
       "leagues": [
         "J20 Nationell"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -9183,9 +9381,12 @@
       "leagues": [
         "MHL"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Yaroslavl",
+      "coordinates": [
+        39.903576,
+        57.584503
+      ],
+      "source": "https://superfan.ru/stadiums/europa/Russia/mfsk-lokomotiv/"
     },
     {
       "names": [
@@ -10327,9 +10528,12 @@
       "leagues": [
         "J18 Region"
       ],
-      "coordinates": [18.007410, 59.374170],
-"city": "Solna",
-"source": "https://fritidskartan.se/id/fkvny5x6fb/"
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -10338,9 +10542,12 @@
       "leagues": [
         "J20 Nationell"
       ],
-      "coordinates": [18.007410, 59.374170],
-"city": "Solna",
-"source": "https://fritidskartan.se/id/fkvny5x6fb/"
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -10349,9 +10556,12 @@
       "leagues": [
         "J18 Nationell"
       ],
-      "coordinates": [18.007410, 59.374170],
-"city": "Solna",
-"source": "https://fritidskartan.se/id/fkvny5x6fb/"
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "names": [
@@ -10360,9 +10570,12 @@
       "leagues": [
         "J18 Region"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -10371,9 +10584,12 @@
       "leagues": [
         "J18 Nationell"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
@@ -10382,9 +10598,12 @@
       "leagues": [
         "J18 Nationell"
       ],
-      "coordinates": [12.845000, 56.225833],
+      "coordinates": [
+        12.845,
+        56.225833
+      ],
       "city": "Ängelholm",
-      "source": "Wikepedia"
+      "source": "https://en.wikipedia.org/wiki/Catena_Arena"
     },
     {
       "names": [
