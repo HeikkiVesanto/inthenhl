@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:56:58Z",
+  "updatedAt": "2026-12-11T17:12:02Z",
   "season": 20262027,
   "players": [
     {
@@ -34584,7 +34584,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T17:12:02Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYI/current",
       "profile": {
         "birthDate": "1995-08-04",
@@ -34610,10 +34610,10 @@
         "otLosses": 3,
         "gamesStarted": 22,
         "shutouts": 1,
-        "savePct": 0.91653,
+        "savePct": 0.91666,
         "goalsAgainstAverage": 2.43206,
-        "saves": 582,
-        "shotsAgainst": 635,
+        "saves": 583,
+        "shotsAgainst": 636,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -102128,7 +102128,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T17:12:02Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CGY/current",
       "profile": {
         "birthDate": "2004-02-15",
@@ -102158,8 +102158,8 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 49,
-        "shootingPct": 0.06122,
+        "shots": 50,
+        "shootingPct": 0.06,
         "plusMinus": -17,
         "penaltyMinutes": 6,
         "pointsPerGame": 0.48484,
@@ -122111,7 +122111,7 @@
       "league": "NHL",
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
-      "rosterSource": "current-roster",
+      "rosterSource": "retained",
       "lastSeen": "2026-12-11T09:59:14Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/DAL/current",
       "profile": {
@@ -124975,7 +124975,7 @@
   "quality": {
     "unmappedBirthplaces": 75,
     "unverifiedNationalities": 24,
-    "retainedPlayers": 8,
+    "retainedPlayers": 9,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",
       "Roster membership does not establish injury status or availability.",
