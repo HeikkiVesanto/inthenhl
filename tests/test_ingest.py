@@ -314,6 +314,15 @@ class ProfileTests(unittest.TestCase):
 
 
 class CareerTests(unittest.TestCase):
+    def test_journey_continuing_club_follows_same_season_team(self):
+        def row(team, league, season):
+            return {"teamName": {"default": team}, "leagueAbbrev": league, "season": season, "gameTypeId": 2}
+        rows = [row("New club", "NHL", 20202021), row("New club", "NHL", 20212022), row("Old club", "NHL", 20192020), row("Old club", "NHL", 20202021)]
+        self.assertEqual([s["name"] for s in m.journey_from_rows(rows)], ["Old club", "New club"])
+        # A league change can leave both earlier stints ending the same season.
+        rows[1] = row("New club", "Junior", 20212022)
+        self.assertEqual([s["name"] for s in m.journey_from_rows(rows)], ["Old club", "New club", "New club"])
+
     def test_journey_shorter_ending_stints_precede_long_overlapping_nhl_stint(self):
         def row(team, league, season):
             return {"teamName": {"default": team}, "leagueAbbrev": league, "season": season, "gameTypeId": 2, "gamesPlayed": 1}

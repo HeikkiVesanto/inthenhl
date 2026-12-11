@@ -62,3 +62,13 @@ it("orders even older cached journeys by end season with AHL before NHL ties", (
   expect(journeyStops(player, [], []).map(s => s.name)).toEqual(["Home", "San Antonio", "San Antonio Rampage", "NHL", "Colorado"]);
   expect(recorded[0]).toBe(colorado);
 });
+it("puts the team continuing next season after the other same-season team", () => {
+  const old = {...record("Old club", "NHL"), firstSeason: 20192020, lastSeason: 20202021, seasons: [20192020, 20202021]};
+  const next = {...record("New club", "NHL"), lastSeason: 20212022, seasons: [20202021, 20212022]};
+  const player = {birthCity: "Home", birthplace: [1, 2], career: {journey: [next, old]}} as Player;
+  expect(journeyStops(player, [], []).slice(1).map(s => s.name)).toEqual(["Old club", "New club"]);
+  // Same end-season tie: continuity can cross a league change.
+  const moved = {...record("New club", "Junior"), firstSeason: 20212022, lastSeason: 20212022, seasons: [20212022]};
+  const tied = {...record("New club", "NHL")};
+  expect(journeyStops({...player, career: {journey: [tied, old, moved]}} as Player, [], []).slice(1).map(s => s.name)).toEqual(["Old club", "New club", "New club"]);
+});

@@ -687,7 +687,12 @@ def journey_from_rows(rows):
     # A short development stint should precede a longer overlapping NHL stint.
     # This is presentation order, not a claim about exact transfer dates.
     league_order = {"AHL": 0, "NHL": 2}
-    return [stop for _, _, stop in sorted(stints, key=lambda x: (x[2]["lastSeason"], league_order.get(x[2]["league"], 1), x[0], x[1]))]
+    club_key = lambda name: re.sub(r"[^a-z0-9]", "", norm(name))
+    clubs_by_season = {year: {club_key(name) for name, _ in clubs} for year, clubs in seasons.items()}
+    # When ending seasons tie, place the club retained next season second.
+    # Match the club name across league changes, without inferring dates.
+    continues = lambda stop: club_key(stop["name"]) in clubs_by_season.get(stop["lastSeason"] + 10001, set())
+    return [stop for _, _, stop in sorted(stints, key=lambda x: (x[2]["lastSeason"], continues(x[2]), league_order.get(x[2]["league"], 1), x[0], x[1]))]
 
 
 def career_from_landing(data, pid):

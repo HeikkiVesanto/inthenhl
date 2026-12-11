@@ -28,7 +28,11 @@ export function locateClub(name: string, league: string, teams: Team[], location
 }
 export function journeyStops(player: Player, teams: Team[], locations = clubLocations): JourneyStop[] {
   const rank = (league: string) => league === "AHL" ? 0 : league === "NHL" ? 2 : 1;
-  const clubs = [...(player.career?.journey || [])].sort((a, b) => a.lastSeason - b.lastSeason || rank(a.league) - rank(b.league) || a.firstSeason - b.firstSeason);
+  const recorded = player.career?.journey || [];
+  // Keep the continuing club last among stints ending in the same season,
+  // including when it appears under a different league the following year.
+  const continues = (stop: JourneyRecord) => Number(recorded.some(next => clubKey(next.name) === clubKey(stop.name) && next.seasons.includes(stop.lastSeason + 10001)));
+  const clubs = [...recorded].sort((a, b) => a.lastSeason - b.lastSeason || continues(a) - continues(b) || rank(a.league) - rank(b.league) || a.firstSeason - b.firstSeason);
   const stops: JourneyStop[] = [{
     id: "birthplace", name: player.birthCity || "Birthplace unavailable", league: "Birthplace",
     coordinates: player.birthplace, city: player.birthCity || null, source: null, precision: player.birthplace ? "birthplace" : null,
