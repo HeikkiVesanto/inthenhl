@@ -830,6 +830,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8477573,
+        "team": "STL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.18,
+          51.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8477934,
         "team": "EDM"
       },

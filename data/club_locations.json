@@ -4565,6 +4565,17 @@
     },
     {
       "names": [
+        "HC Vitkovice U18"
+      ],
+      "leagues": [
+        "Czech U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "HC Zdar nad Sazavou U16"
       ],
       "leagues": [
@@ -8812,6 +8823,17 @@
     },
     {
       "names": [
+        "Olomouc"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Olten U15"
       ],
       "leagues": [
@@ -11655,6 +11677,17 @@
     },
     {
       "names": [
+        "Sumperk"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Suomi U20"
       ],
       "leagues": [
@@ -11725,6 +11758,17 @@
       ],
       "leagues": [
         "Swiss-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sydney"
+      ],
+      "leagues": [
+        "Australia"
       ],
       "city": null,
       "coordinates": null,
@@ -13266,6 +13310,28 @@
     },
     {
       "names": [
+        "Vitkovice"
+      ],
+      "leagues": [
+        "CzRep"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vitkovice U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Vityaz Moscow Region"
       ],
       "leagues": [
@@ -13696,6 +13762,17 @@
       ],
       "city": "Ylivieska",
       "source": "https://www.eliteprospects.com/team/11895/yjk-u16"
+    },
+    {
+      "names": [
+        "Youngstown"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 824,
+  "count": 831,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -3550,6 +3550,24 @@
         {
           "id": 8480873,
           "name": "Rasmus Sandin"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "South Carolina",
+      "league": "ECHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        },
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
         }
       ],
       "coordinates": null,
@@ -7237,6 +7255,20 @@
       "source": null
     },
     {
+      "name": "HC Vitkovice U18",
+      "league": "Czech U18",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
       "name": "HC Zdar nad Sazavou U16",
       "league": "Czech U16",
       "playerCount": 1,
@@ -9729,6 +9761,20 @@
       "source": null
     },
     {
+      "name": "Olomouc",
+      "league": "CzRep-2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
       "name": "Olten U15",
       "league": "Mini A",
       "playerCount": 1,
@@ -11143,20 +11189,6 @@
       "source": null
     },
     {
-      "name": "South Carolina",
-      "league": "ECHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Spanga",
       "league": "Sweden-4",
       "playerCount": 1,
@@ -11479,6 +11511,20 @@
       "source": null
     },
     {
+      "name": "Sumperk",
+      "league": "CzRep-2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
       "name": "Swiss Eastern Selects",
       "league": "QC Int PW",
       "playerCount": 1,
@@ -11505,6 +11551,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Sydney",
+      "league": "Australia",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
     },
     {
       "name": "Tampa Bay",
@@ -12417,6 +12477,34 @@
       "source": null
     },
     {
+      "name": "Vitkovice",
+      "league": "CzRep",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
+      "name": "Vitkovice U18",
+      "league": "CzR-U18",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
       "name": "Vityaz Moscow Region",
       "league": "KHL",
       "playerCount": 1,
@@ -12711,6 +12799,20 @@
       "source": null
     },
     {
+      "name": "Youngstown",
+      "league": "USHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        }
+      ]
+    },
+    {
       "name": "Yugra Khanty-Mansiysk",
       "league": "KHL",
       "playerCount": 1,
@@ -12991,5 +13093,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 20
+  "unmappedCount": 27
 }

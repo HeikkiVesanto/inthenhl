@@ -3350,5 +3350,13 @@
     ],
     "source": "https://www.geonames.org/3057124",
     "method": "geonames-city"
+  },
+  "cardiff||gbr": {
+    "coordinates": [
+      -3.18,
+      51.48
+    ],
+    "source": "https://www.geonames.org/2653822",
+    "method": "geonames-city"
   }
 }

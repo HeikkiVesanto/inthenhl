@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:12:02Z",
+  "updatedAt": "2026-12-11T22:56:04Z",
   "season": 20262027,
   "players": [
     {
@@ -20326,7 +20326,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T22:56:04Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CBJ/current",
       "profile": {
         "birthDate": "1995-03-04",
@@ -20356,8 +20356,8 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 45,
-        "shootingPct": 0.08888,
+        "shots": 46,
+        "shootingPct": 0.08695,
         "plusMinus": 1,
         "penaltyMinutes": 8,
         "pointsPerGame": 0.51724,
@@ -21305,6 +21305,590 @@
             "savePct": null,
             "goalsAgainstAverage": null,
             "orderUncertain": false
+          }
+        ]
+      }
+    },
+    {
+      "id": 8477573,
+      "name": "Nathan Walker",
+      "position": "L",
+      "number": 26,
+      "nationality": "AUS",
+      "nationalityBasis": "nhl-nationality",
+      "birthCity": "Cardiff",
+      "birthCountry": "GBR",
+      "birthStateProvince": "",
+      "birthplace": [
+        -3.18,
+        51.48
+      ],
+      "team": "STL",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-11T22:56:04Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
+      "profile": {
+        "birthDate": "1994-02-07",
+        "shootsCatches": "L",
+        "draft": {
+          "year": 2014,
+          "round": 3,
+          "overallPick": 89,
+          "teamAbbrev": "WSH"
+        },
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/STL/8477573.png",
+        "heightCm": 175,
+        "weightKg": 87
+      },
+      "stats": {
+        "season": 20262027,
+        "gamesPlayed": 2,
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "wins": null,
+        "losses": null,
+        "otLosses": null,
+        "gamesStarted": null,
+        "shutouts": null,
+        "savePct": null,
+        "goalsAgainstAverage": null,
+        "saves": null,
+        "shotsAgainst": null,
+        "shots": 0,
+        "shootingPct": null,
+        "plusMinus": -2,
+        "penaltyMinutes": 0,
+        "pointsPerGame": 0.0,
+        "timeOnIcePerGame": 603.0,
+        "ppGoals": 0,
+        "ppPoints": 0,
+        "faceoffWinPct": 0.28571
+      },
+      "career": {
+        "nhlSeasons": 10,
+        "firstNhlSeason": 20172018,
+        "totals": {
+          "gamesPlayed": 277,
+          "goals": 32,
+          "assists": 35,
+          "points": 67,
+          "wins": null,
+          "shutouts": null,
+          "savePct": null,
+          "goalsAgainstAverage": null
+        },
+        "nhlTeams": [
+          {
+            "name": "Edmonton Oilers",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "Washington Capitals",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "St. Louis Blues",
+            "firstSeason": 20192020,
+            "lastSeason": 20262027
+          }
+        ],
+        "otherClubs": [
+          {
+            "name": "HC Vitkovice U18",
+            "league": "Czech U18",
+            "firstSeason": 20072008,
+            "lastSeason": 20072008
+          },
+          {
+            "name": "Vitkovice U17",
+            "league": "CzR-U17",
+            "firstSeason": 20082009,
+            "lastSeason": 20082009
+          },
+          {
+            "name": "Sydney",
+            "league": "Australia",
+            "firstSeason": 20092010,
+            "lastSeason": 20102011
+          },
+          {
+            "name": "Vitkovice U18",
+            "league": "CzR-U18",
+            "firstSeason": 20092010,
+            "lastSeason": 20112012
+          },
+          {
+            "name": "Vitkovice Jr.",
+            "league": "CzRep-Jr.",
+            "firstSeason": 20092010,
+            "lastSeason": 20122013
+          },
+          {
+            "name": "Olomouc",
+            "league": "CzRep-2",
+            "firstSeason": 20112012,
+            "lastSeason": 20112012
+          },
+          {
+            "name": "Vitkovice",
+            "league": "CzRep",
+            "firstSeason": 20112012,
+            "lastSeason": 20122013
+          },
+          {
+            "name": "Sumperk",
+            "league": "CzRep-2",
+            "firstSeason": 20122013,
+            "lastSeason": 20122013
+          },
+          {
+            "name": "Youngstown",
+            "league": "USHL",
+            "firstSeason": 20122013,
+            "lastSeason": 20122013
+          },
+          {
+            "name": "Hershey",
+            "league": "AHL",
+            "firstSeason": 20132014,
+            "lastSeason": 20152016
+          },
+          {
+            "name": "South Carolina",
+            "league": "ECHL",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "Hershey Bears",
+            "league": "AHL",
+            "firstSeason": 20162017,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "San Antonio Rampage",
+            "league": "AHL",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "Utica Comets",
+            "league": "AHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20202021
+          },
+          {
+            "name": "Springfield Thunderbirds",
+            "league": "AHL",
+            "firstSeason": 20212022,
+            "lastSeason": 20262027
+          }
+        ],
+        "journey": [
+          {
+            "id": "741ce17471602884",
+            "name": "HC Vitkovice U18",
+            "league": "Czech U18",
+            "firstSeason": 20072008,
+            "lastSeason": 20072008,
+            "seasons": [
+              20072008
+            ],
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "fd11ee9e27c5181b",
+            "name": "Vitkovice U17",
+            "league": "CzR-U17",
+            "firstSeason": 20082009,
+            "lastSeason": 20082009,
+            "seasons": [
+              20082009
+            ],
+            "gamesPlayed": 33,
+            "goals": 6,
+            "assists": 9,
+            "points": 15,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "655c355e80ca3f5a",
+            "name": "Sydney",
+            "league": "Australia",
+            "firstSeason": 20092010,
+            "lastSeason": 20102011,
+            "seasons": [
+              20092010,
+              20102011
+            ],
+            "gamesPlayed": 7,
+            "goals": 1,
+            "assists": 2,
+            "points": 3,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "c7d35d6a5b35a4b3",
+            "name": "Vitkovice U18",
+            "league": "CzR-U18",
+            "firstSeason": 20092010,
+            "lastSeason": 20112012,
+            "seasons": [
+              20092010,
+              20102011,
+              20112012
+            ],
+            "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "0b67b475f6203183",
+            "name": "Olomouc",
+            "league": "CzRep-2",
+            "firstSeason": 20112012,
+            "lastSeason": 20112012,
+            "seasons": [
+              20112012
+            ],
+            "gamesPlayed": 2,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "593287cc358148d2",
+            "name": "Vitkovice Jr.",
+            "league": "CzRep-Jr.",
+            "firstSeason": 20092010,
+            "lastSeason": 20122013,
+            "seasons": [
+              20092010,
+              20102011,
+              20112012,
+              20122013
+            ],
+            "gamesPlayed": 87,
+            "goals": 51,
+            "assists": 45,
+            "points": 96,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "ce42308ee531a65e",
+            "name": "Vitkovice",
+            "league": "CzRep",
+            "firstSeason": 20112012,
+            "lastSeason": 20122013,
+            "seasons": [
+              20112012,
+              20122013
+            ],
+            "gamesPlayed": 54,
+            "goals": 4,
+            "assists": 6,
+            "points": 10,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "88ec5189c5ef2de0",
+            "name": "Sumperk",
+            "league": "CzRep-2",
+            "firstSeason": 20122013,
+            "lastSeason": 20122013,
+            "seasons": [
+              20122013
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "a6dc22420ccbb52c",
+            "name": "Youngstown",
+            "league": "USHL",
+            "firstSeason": 20122013,
+            "lastSeason": 20122013,
+            "seasons": [
+              20122013
+            ],
+            "gamesPlayed": 29,
+            "goals": 7,
+            "assists": 20,
+            "points": 27,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "309dc54e845d0d7a",
+            "name": "South Carolina",
+            "league": "ECHL",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 6,
+            "goals": 2,
+            "assists": 2,
+            "points": 4,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "59f76d42f484526f",
+            "name": "Hershey",
+            "league": "AHL",
+            "firstSeason": 20132014,
+            "lastSeason": 20152016,
+            "seasons": [
+              20132014,
+              20142015,
+              20152016
+            ],
+            "gamesPlayed": 144,
+            "goals": 23,
+            "assists": 33,
+            "points": 56,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e55858e697d7fd92",
+            "name": "Edmonton Oilers",
+            "league": "NHL",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "216495bda0a75908",
+            "name": "Hershey Bears",
+            "league": "AHL",
+            "firstSeason": 20162017,
+            "lastSeason": 20182019,
+            "seasons": [
+              20162017,
+              20172018,
+              20182019
+            ],
+            "gamesPlayed": 156,
+            "goals": 37,
+            "assists": 47,
+            "points": 84,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "a97092264981341e",
+            "name": "Washington Capitals",
+            "league": "NHL",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019,
+            "seasons": [
+              20172018,
+              20182019
+            ],
+            "gamesPlayed": 10,
+            "goals": 1,
+            "assists": 1,
+            "points": 2,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "d63ff25132881f78",
+            "name": "San Antonio Rampage",
+            "league": "AHL",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 46,
+            "goals": 19,
+            "assists": 13,
+            "points": 32,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "87a741c90facb4ff",
+            "name": "Utica Comets",
+            "league": "AHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20202021,
+            "seasons": [
+              20202021
+            ],
+            "gamesPlayed": 4,
+            "goals": 2,
+            "assists": 0,
+            "points": 2,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "64e59b8d7e851c2c",
+            "name": "Springfield Thunderbirds",
+            "league": "AHL",
+            "firstSeason": 20212022,
+            "lastSeason": 20212022,
+            "seasons": [
+              20212022
+            ],
+            "gamesPlayed": 47,
+            "goals": 19,
+            "assists": 25,
+            "points": 44,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "5cf9de1815b29e2b",
+            "name": "Springfield Thunderbirds",
+            "league": "AHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20232024,
+            "seasons": [
+              20232024
+            ],
+            "gamesPlayed": 30,
+            "goals": 13,
+            "assists": 16,
+            "points": 29,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "c7976f72fe415da0",
+            "name": "Springfield Thunderbirds",
+            "league": "AHL",
+            "firstSeason": 20262027,
+            "lastSeason": 20262027,
+            "seasons": [
+              20262027
+            ],
+            "gamesPlayed": 16,
+            "goals": 5,
+            "assists": 6,
+            "points": 11,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "f4cc73b70da923f4",
+            "name": "St. Louis Blues",
+            "league": "NHL",
+            "firstSeason": 20192020,
+            "lastSeason": 20262027,
+            "seasons": [
+              20192020,
+              20202021,
+              20212022,
+              20222023,
+              20232024,
+              20242025,
+              20252026,
+              20262027
+            ],
+            "gamesPlayed": 265,
+            "goals": 31,
+            "assists": 34,
+            "points": 65,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
           }
         ]
       }
@@ -25048,7 +25632,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T17:12:02Z",
+      "lastSeen": "2026-12-11T22:56:04Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYI/current",
       "profile": {
         "birthDate": "1995-08-04",
@@ -25098,7 +25682,7 @@
           "points": null,
           "wins": 166,
           "shutouts": 30,
-          "savePct": 0.914859,
+          "savePct": 0.914867,
           "goalsAgainstAverage": 2.584804
         },
         "nhlTeams": [
@@ -34639,7 +35223,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-11T22:56:04Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/MIN/current",
       "profile": {
         "birthDate": "1998-06-07",
@@ -34665,10 +35249,10 @@
         "otLosses": 0,
         "gamesStarted": 4,
         "shutouts": 0,
-        "savePct": 0.86301,
+        "savePct": 0.86486,
         "goalsAgainstAverage": 3.02851,
-        "saves": 63,
-        "shotsAgainst": 73,
+        "saves": 64,
+        "shotsAgainst": 74,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -34689,7 +35273,7 @@
           "points": null,
           "wins": 113,
           "shutouts": 15,
-          "savePct": 0.910222,
+          "savePct": 0.910236,
           "goalsAgainstAverage": 2.678774
         },
         "nhlTeams": [
