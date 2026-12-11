@@ -3,6 +3,7 @@ import type {Dataset} from "./model";
 import JourneyMap from "./JourneyMap";
 import {journeyStep, journeyStops} from "./journey";
 import {seasonRange} from "./profile";
+import {flagColors} from "./branding";
 
 export default function JourneyApp() {
   const [data, setData] = useState<Dataset | null>(null);
@@ -24,6 +25,12 @@ export default function JourneyApp() {
     return () => window.removeEventListener("popstate", restore);
   }, []);
   const player = data?.players.find(p => p.id === playerId);
+  const country = data?.countries.find(c => c.code === player?.nationality);
+  const brand = country?.label || "Internationals";
+  const home = country ? `https://${country.slug}.inthenhl.com/` : "/";
+  useEffect(() => {
+    document.title = player ? `${player.name} — Journey to the NHL | ${brand} In The NHL` : "Player career journey | In The NHL";
+  }, [player, brand]);
   const stops = useMemo(() => player && data ? journeyStops(player, data.teams) : [], [player, data]);
   const step = journeyStep(requestedStep, stops.length);
   const stop = stops[step];
@@ -35,8 +42,8 @@ export default function JourneyApp() {
   };
   const mapped = stops.filter(s => s.coordinates).length;
   const counter = stop ? `Stop ${step + 1} of ${stops.length}` : "";
-  return <div className="app journey-page">
-    <header className="header"><a className="wordmark" href="/">In The NHL</a><a className="about-link" href={player ? `/?country=${player.nationality}&player=${player.id}` : "/"}>Back to the player map</a></header>
+  return <div className="app journey-page" style={{"--country-color": flagColors[player?.nationality || ""] || "#347b36"} as React.CSSProperties}>
+    <header className="header"><a className="wordmark" href={home} aria-label={`${brand} In The NHL home`}><span><span className="country-name">{brand} </span>In The NHL</span></a><a className="about-link" href={player ? `${home}?country=${player.nationality}&player=${player.id}` : home}>Back to the player map</a></header>
     <main className="journey-content">
       <p className="kicker">JOURNEY TO THE NHL</p>
       {error ? <div role="alert"><h1>The journey couldn’t be loaded.</h1><p>Please reload this page to try again.</p></div> : !data ? <p role="status">Loading the player’s journey…</p> : !player ? <>
