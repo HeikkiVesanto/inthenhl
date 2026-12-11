@@ -4570,9 +4570,13 @@
       "leagues": [
         "Czech U18"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Ostrava",
+      "coordinates": [
+        18.28204,
+        49.83465
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+      "coordinateSource": "https://www.geonames.org/3068799"
     },
     {
       "names": [
