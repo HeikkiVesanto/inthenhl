@@ -1,7 +1,8 @@
 name: Refresh rosters and conditionally deploy
 on:
   schedule:
-    - cron: '17 10 * * *'
+    - cron: '0 5 * * *'
+      timezone: 'America/Toronto'
   push:
     branches: [main]
   workflow_dispatch:

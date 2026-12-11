@@ -51,7 +51,7 @@ IR/LTIR players stay associated with their NHL team when present or explicitly s
 - NHL only. AHL is phase 2; `league` and `nhlAffiliate` already exist in the model.
 - Country-specific HTML titles, descriptions, canonicals and initial roster text generated during builds.
 - A separate alias Worker redirects `finnish`, `suomalaiset` and `suomi` to `finns`, retaining path and query.
-- Daily refresh every day at 10:17 UTC; changed releases publish automatically.
+- Daily refresh at 5:00 a.m. Toronto time (`America/Toronto`), automatically following daylight-saving changes; changed releases publish automatically.
 
 See [deployment](docs/DEPLOYMENT.md), [data and licensing](docs/DATA.md), [architecture](docs/ARCHITECTURE.md) and [verification](docs/VERIFICATION.md).
 

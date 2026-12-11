@@ -66,7 +66,7 @@ The main Worker handles the root, About, demo and journey HTML routes, plus `/ro
 
 ## Conditional releases and failure handling
 
-The daily workflow runs every day at 10:17 UTC, away from the busiest hour boundary, and also on pushes to `main` or manual request. GitHub schedules can be delayed; public repository schedules can be disabled after prolonged inactivity. This is a daily target, not a real-time SLA.
+The daily workflow uses `0 5 * * *` with `timezone: America/Toronto` to run every day at 5:00 a.m. Toronto time, following daylight-saving changes automatically. It also runs on pushes to `main` or manual request. GitHub schedules can be delayed; public repository schedules can be disabled after prolonged inactivity. This is a daily target, not a real-time SLA.
 
 Preparation checks code and data, fetches all feeds, enriches cached locations, builds HTML/assets, validates both production Worker bundles, then commits only changed validated data and uploads a release artifact. Concurrent release runs queue instead of canceling one another. A non-fast-forward data push fails rather than overwriting work; rerun against the latest branch.
 
