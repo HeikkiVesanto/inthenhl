@@ -52,7 +52,7 @@ test('rejects conflicting manual coordinates for the same normalized club and le
 test('preserves edits to the club list after mapping, disappearance, and repeated refreshes', () => {
   const edited = {schemaVersion: 1, clubs: [{name: 'Unknown', league: 'AHL', coordinates: [24.5, 65], city: 'Verified town', source: 'https://example.com/evidence', note: 'My research', players: []}]};
   const result = collectUnmapped(dataset(), registry(), edited);
-  assert.equal(result.unmappedCount, 1);
+  assert.equal(result.unmappedCount, 2);
   assert.deepEqual(result.clubs.find(c => c.name === 'Unknown').coordinates, [24.5, 65]);
   assert.equal(result.clubs.find(c => c.name === 'Unknown').note, 'My research');
   assert.equal(result.clubs.find(c => c.name === 'Unknown').playerCount, 2);
@@ -77,7 +77,7 @@ test('invalid edits fail before either file is rewritten', async () => {
   } finally { await rm(root, {recursive: true, force: true}); }
 });
 
-test('reads saved coordinate edits from unmapped_clubs.json on the next build', async () => {
+test('preserves saved report edits while the registry remains authoritative', async () => {
   const root = await mkdtemp(join(tmpdir(), 'clubs-saved-'));
   try {
     await mkdir(join(root, 'data')); await mkdir(join(root, 'public/data'), {recursive: true});
@@ -88,7 +88,7 @@ test('reads saved coordinate edits from unmapped_clubs.json on the next build', 
     const saved = JSON.parse(await readFile(path, 'utf8'));
     Object.assign(saved.clubs.find(c => c.name === 'Unknown'), {coordinates: [25, 65], city: 'Manual city', source: 'https://example.com/manual', note: 'Keep my note'});
     await writeFile(path, JSON.stringify(saved));
-    assert.equal(await generate(root), 1);
+    assert.equal(await generate(root), 2);
     const after = await readFile(path, 'utf8');
     const club = JSON.parse(after).clubs.find(c => c.name === 'Unknown');
     assert.deepEqual(club.coordinates, [25, 65]);

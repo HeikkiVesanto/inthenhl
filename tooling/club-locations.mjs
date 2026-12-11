@@ -29,11 +29,15 @@ export function collectUnmapped(dataset, registry, previous = { clubs: [] }) {
   validateRegistry(registry);
   if (!Array.isArray(previous.clubs)) throw new Error('Invalid editable clubs list');
   const manualLocations = previous.clubs.map(club => ({ names: [club.name], leagues: [club.league], city: club.city, coordinates: club.coordinates, source: club.source }));
-  // Validate manual edits before writing either file. They take precedence over
-  // the seed registry, so a deliberate correction is not a registry conflict.
-  validateRegistry({ schemaVersion: 1, locations: manualLocations });
+  // Preserve earlier edits in the report, including incomplete source notes.
+  // club_locations.json is the authoritative source used by the maps.
+  validateRegistry({ schemaVersion: 1, locations: manualLocations.map(entry => ({...entry, coordinates: null})) });
+  for (const entry of manualLocations) {
+    const c = entry.coordinates;
+    if (c != null && (!Array.isArray(c) || c.length !== 2 || !c.every(Number.isFinite) || Math.abs(c[0]) > 180 || Math.abs(c[1]) > 90)) throw new Error('Invalid saved report coordinates');
+  }
   const represented = new Set(), located = new Set();
-  for (const entry of [...registry.locations, ...manualLocations]) for (const name of entry.names) for (const league of entry.leagues) {
+  for (const entry of registry.locations) for (const name of entry.names) for (const league of entry.leagues) {
     const key = pairKey(name, league);
     represented.add(key);
     if (hasLocation(entry)) located.add(key);
@@ -74,7 +78,7 @@ export function collectUnmapped(dataset, registry, previous = { clubs: [] }) {
     return players ? { ...club, playerCount: players.size, players: [...players.values()].sort((a, b) => a.name.localeCompare(b.name) || a.id - b.id) } : club;
   });
   clubs.sort((a, b) => (b.playerCount ?? b.players?.length ?? 0) - (a.playerCount ?? a.players?.length ?? 0) || a.name.localeCompare(b.name) || a.league.localeCompare(b.league));
-  return { ...previous, schemaVersion: 1, instructions: 'Editable club locations: fill city, coordinates as [longitude, latitude], and an HTTPS source here. Your entries, including resolved clubs and notes, are preserved. New missing clubs are appended automatically. These edits take priority over club_locations.json.', count: clubs.length, unmappedCount: pending.size, clubs };
+  return { ...previous, schemaVersion: 1, instructions: 'Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.', count: clubs.length, unmappedCount: pending.size, clubs };
 }
 
 async function writeIfChanged(path, value) {
