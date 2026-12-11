@@ -3,6 +3,7 @@ import * as maplibregl from "maplibre-gl";
 import type { Feature } from "geojson";
 import type { JourneyStop } from "./journey";
 import { connectionPath } from "./routes";
+import { journeyLabelPositions } from "./journeyLabels";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import "maplibre-gl/dist/maplibre-gl.css";
 
@@ -70,10 +71,6 @@ export default function JourneyMap({ stops, step, onStep }: Props) {
           "circle-stroke-width": ["case", ["get", "active"], 3, 1],
         },
       });
-      m.addLayer({ id: "journey-numbers", type: "symbol", source: "journey", filter: ["==", ["get", "kind"], "point"],
-        layout: { "text-field": ["to-string", ["get", "index"]], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-allow-overlap": true, "text-ignore-placement": true, "symbol-sort-key": ["case", ["get", "active"], 1, 0] },
-        paint: { "text-color": "#ffffff" },
-      });
       m.on("click", e => {
         const radius = window.matchMedia("(pointer: coarse), (max-width: 650px)").matches ? 24 : 12;
         const nearest = m.queryRenderedFeatures([[e.point.x - radius, e.point.y - radius], [e.point.x + radius, e.point.y + radius]], { layers: ["journey-points"] })
@@ -140,6 +137,53 @@ export default function JourneyMap({ stops, step, onStep }: Props) {
       points.forEach(point => bounds.extend([point[0], point[1]]));
       m.fitBounds(bounds, { padding: 45, maxZoom: active ? 7 : 5, duration: 500 });
     }
+  }, [stops, step, ready]);
+
+  useEffect(() => {
+    const m = map.current;
+    if (!m || !ready) return;
+    const labels = stops.flatMap((stop, index) => {
+      if (!stop.coordinates) return [];
+      const element = document.createElement("div");
+      element.className = "journey-label-anchor";
+      const line = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      line.setAttribute("class", "journey-label-leader");
+      const segment = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.append(segment);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "journey-label";
+      button.textContent = String(index);
+      button.title = `${index}: ${stop.name}${stop.city ? " · " + stop.city : ""}`;
+      button.setAttribute("aria-label", button.title);
+      button.setAttribute("aria-pressed", String(index === step));
+      button.dataset.active = String(index === step);
+      button.style.backgroundColor = index > step ? "#59656d" : stop.league === "Birthplace" ? "#b93440" : stop.league === "NHL" ? "#416e19" : "#236f7a";
+      button.addEventListener("click", event => { event.stopPropagation(); callback.current(index); });
+      element.append(line, button);
+      const marker = new maplibregl.Marker({ element, anchor: "center" }).setLngLat(stop.coordinates).addTo(m);
+      return [{ index, stop, marker, button, segment }];
+    });
+    const update = () => {
+      const points = labels.map(({ index, stop }) => {
+        const point = m.project(stop.coordinates!);
+        return { index, x: point.x, y: point.y };
+      });
+      const positions = new Map(journeyLabelPositions(points, step).map(point => [point.index, point]));
+      labels.forEach(({ index, button, segment }) => {
+        const origin = points.find(point => point.index === index)!;
+        const position = positions.get(index)!;
+        const dx = position.x - origin.x, dy = position.y - origin.y;
+        button.style.left = `${dx}px`;
+        button.style.top = `${dy}px`;
+        segment.setAttribute("x2", String(dx));
+        segment.setAttribute("y2", String(dy));
+      });
+    };
+    update();
+    m.on("move", update);
+    m.on("resize", update);
+    return () => { m.off("move", update); m.off("resize", update); labels.forEach(({ marker }) => marker.remove()); };
   }, [stops, step, ready]);
 
   return <>

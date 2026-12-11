@@ -953,3 +953,11 @@ body {
     max-height: none; overflow: visible; box-shadow: none;
   }
 }
+
+/* Journey labels separate in screen space; leaders retain the true location. */
+.journey-label-anchor { width: 0; height: 0; }
+.journey-label-leader { position: absolute; width: 1px; height: 1px; overflow: visible; pointer-events: none; }
+.journey-label-leader line { stroke: #e6eeee; stroke-width: 1.5; stroke-opacity: .8; }
+.journey-label { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; width: 28px; height: 28px; min-height: 0; padding: 0; border: 1px solid #101c25; border-radius: 50%; color: white; font: 600 12px Inter, sans-serif; cursor: pointer; }
+.journey-label[data-active="true"] { border: 3px solid white; box-shadow: 0 0 0 2px #101c25; z-index: 1; }
+.journey-label:focus-visible { outline: 3px solid #f6d85b; outline-offset: 3px; }
