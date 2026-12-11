@@ -35,7 +35,7 @@ test('preserves manual entries and generates idempotently', async () => {
     assert.equal(await generate(root), 2);
     const path = join(root, 'data/club_locations.json');
     const first = await readFile(path, 'utf8');
-    assert.equal(JSON.parse(first).locations[1].note, 'keep this');
+    assert.equal(JSON.parse(first).locations.find(entry => entry.names.includes('Unknown')).note, 'keep this');
     const pending = await readFile(join(root, 'data/unmapped_clubs.json'), 'utf8');
     await generate(root);
     assert.equal(await readFile(path, 'utf8'), first);
