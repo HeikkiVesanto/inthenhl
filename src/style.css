@@ -873,18 +873,18 @@ body {
 .map-tooltip strong { font-weight: 750; }
 
 @media (max-width: 650px) {
+  /* Keep the scroll gutter outside the whole mobile atlas, so filters,
+     map bars, player cards and data cards share the same content width. */
+  .workspace { margin-right: calc(3% + 28px); }
   .map-panel {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 28px;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto 470px auto;
     height: auto;
     background: #edf1ed;
   }
   .map-panel::after {
-    content: "";
-    grid-area: 2 / 2;
-    background: #edf1ed;
-    touch-action: pan-y;
+    display: none;
   }
   .map-top {
     grid-area: 1 / 1;
