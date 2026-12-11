@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:32:31Z",
+  "updatedAt": "2026-12-11T15:31:28Z",
   "season": 20262027,
   "players": [
     {
@@ -62068,7 +62068,7 @@
       "id": 8480802,
       "name": "Ryan McLeod",
       "position": "C",
-      "number": null,
+      "number": 71,
       "nationality": "CAN",
       "nationalityBasis": "nhl-nationality",
       "birthCity": "Mississauga",
@@ -62083,7 +62083,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T14:32:31Z",
+      "lastSeen": "2026-12-11T15:31:28Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1999-09-21",
@@ -89927,7 +89927,7 @@
       "id": 8482518,
       "name": "Lucas Mercuri",
       "position": "C",
-      "number": 75,
+      "number": 11,
       "nationality": "CAN",
       "nationalityBasis": "nhl-nationality",
       "birthCity": "Montréal",
@@ -89942,7 +89942,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T09:59:14Z",
+      "lastSeen": "2026-12-11T15:31:28Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "2002-03-07",
@@ -110364,7 +110364,7 @@
       "league": "NHL",
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
-      "rosterSource": "current-roster",
+      "rosterSource": "retained",
       "lastSeen": "2026-12-11T09:59:14Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current",
       "profile": {
@@ -124912,7 +124912,7 @@
   "quality": {
     "unmappedBirthplaces": 75,
     "unverifiedNationalities": 22,
-    "retainedPlayers": 7,
+    "retainedPlayers": 8,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",
       "Roster membership does not establish injury status or availability.",

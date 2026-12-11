@@ -37,9 +37,12 @@
       "leagues": [
         "Champions HL"
       ],
-      "coordinates": [8.517972, 49.464139],
-"city": "Mannheim",
-"source": "https://en.wikipedia.org/wiki/SAP_Arena"
+      "coordinates": [
+        8.517972,
+        49.464139
+      ],
+      "city": "Mannheim",
+      "source": "https://en.wikipedia.org/wiki/SAP_Arena"
     },
     {
       "names": [
@@ -48,9 +51,12 @@
       "leagues": [
         "DEL"
       ],
-      "coordinates": [8.517972, 49.464139],
-"city": "Mannheim",
-"source": "https://en.wikipedia.org/wiki/SAP_Arena"
+      "coordinates": [
+        8.517972,
+        49.464139
+      ],
+      "city": "Mannheim",
+      "source": "https://en.wikipedia.org/wiki/SAP_Arena"
     },
     {
       "names": [
@@ -317,9 +323,12 @@
       "leagues": [
         "U16 Div.2"
       ],
-      "coordinates": [17.108045, 59.255230],
-"city": "Åkers Styckebruk",
-"source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
+      "coordinates": [
+        17.108045,
+        59.25523
+      ],
+      "city": "Åkers Styckebruk",
+      "source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
     },
     {
       "names": [
@@ -328,9 +337,12 @@
       "leagues": [
         "AHL"
       ],
-      "coordinates": [17.108045, 59.255230],
-"city": "Åkers Styckebruk",
-"source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
+      "coordinates": [
+        17.108045,
+        59.25523
+      ],
+      "city": "Åkers Styckebruk",
+      "source": "https://www.naturkartan.se/sv/sodermanlands-lan/bruksvallens-ishall"
     },
     {
       "names": [
@@ -339,9 +351,12 @@
       "leagues": [
         "ECHL"
       ],
-      "coordinates": [-96.657629, 33.127344],
-"city": "Allen",
-"source": "https://www.thesportsdb.com/venue/34337-credit-union-of-texas-event-center"
+      "coordinates": [
+        -96.657629,
+        33.127344
+      ],
+      "city": "Allen",
+      "source": "https://www.thesportsdb.com/venue/34337-credit-union-of-texas-event-center"
     },
     {
       "names": [
@@ -350,9 +365,12 @@
       "leagues": [
         "MHL"
       ],
-      "coordinates": [37.919722, 59.088333],
-"city": "Cherepovets",
-"source": "https://www.eurohockey.com/arena/723-ice-palace-cherepovets.html"
+      "coordinates": [
+        37.919722,
+        59.088333
+      ],
+      "city": "Cherepovets",
+      "source": "https://www.eurohockey.com/arena/723-ice-palace-cherepovets.html"
     },
     {
       "names": [
@@ -361,9 +379,12 @@
       "leagues": [
         "J18 Allsvenskan"
       ],
-      "coordinates": [17.657260, 59.880230],
-"city": "Uppsala",
-"source": "https://mapcarta.com/W98822088"
+      "coordinates": [
+        17.65726,
+        59.88023
+      ],
+      "city": "Uppsala",
+      "source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -372,9 +393,12 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "coordinates": [17.657260, 59.880230],
-"city": "Uppsala",
-"source": "https://mapcarta.com/W98822088"
+      "coordinates": [
+        17.65726,
+        59.88023
+      ],
+      "city": "Uppsala",
+      "source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -383,9 +407,12 @@
       "leagues": [
         "U16 Div.1"
       ],
-      "coordinates": [17.657260, 59.880230],
-"city": "Uppsala",
-"source": "https://mapcarta.com/W98822088"
+      "coordinates": [
+        17.65726,
+        59.88023
+      ],
+      "city": "Uppsala",
+      "source": "https://mapcarta.com/W98822088"
     },
     {
       "names": [
@@ -409,9 +436,12 @@
       "leagues": [
         "MHL"
       ],
-      "coordinates": [135.086253, 48.484292],
-"city": "Khabarovsk",
-"source": "https://en.wikipedia.org/wiki/Platinum_Arena"
+      "coordinates": [
+        135.086253,
+        48.484292
+      ],
+      "city": "Khabarovsk",
+      "source": "https://en.wikipedia.org/wiki/Platinum_Arena"
     },
     {
       "names": [
@@ -420,9 +450,12 @@
       "leagues": [
         "TV-Pucken"
       ],
-      "coordinates": [18.715000, 63.290000],
-"city": "Örnsköldsvik",
-"source": "https://www.swehockey.se/distrikt/angermanlandsishockeyforbund/"
+      "coordinates": [
+        18.715,
+        63.29
+      ],
+      "city": "Örnsköldsvik",
+      "source": "https://www.swehockey.se/distrikt/angermanlandsishockeyforbund/"
     },
     {
       "names": [
@@ -447,9 +480,12 @@
       "leagues": [
         "Swe-U18"
       ],
-      "coordinates": [17.858140, 59.617180],
-"city": "Märsta",
-"source": "https://commons.wikimedia.org/wiki/File:Pinbackshallen_Marsta.jpg"
+      "coordinates": [
+        17.85814,
+        59.61718
+      ],
+      "city": "Märsta",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinbackshallen_Marsta.jpg"
     },
     {
       "names": [
@@ -458,9 +494,12 @@
       "leagues": [
         "Norway"
       ],
-      "coordinates": [10.446700, 59.825600],
-"city": "Asker",
-"source": "https://en.wikipedia.org/wiki/Varner_Arena"
+      "coordinates": [
+        10.4467,
+        59.8256
+      ],
+      "city": "Asker",
+      "source": "https://en.wikipedia.org/wiki/Varner_Arena"
     },
     {
       "names": [
@@ -469,9 +508,12 @@
       "leagues": [
         "Norway-Jr."
       ],
-      "coordinates": [10.446700, 59.825600],
-"city": "Asker",
-"source": "https://en.wikipedia.org/wiki/Varner_Arena"
+      "coordinates": [
+        10.4467,
+        59.8256
+      ],
+      "city": "Asker",
+      "source": "https://en.wikipedia.org/wiki/Varner_Arena"
     },
     {
       "names": [
@@ -512,9 +554,12 @@
       "leagues": [
         "KHL"
       ],
-      "coordinates": [71.394630, 51.109250],
-"city": "Astana",
-"source": "https://mapcarta.com/W663143306"
+      "coordinates": [
+        71.39463,
+        51.10925
+      ],
+      "city": "Astana",
+      "source": "https://mapcarta.com/W663143306"
     },
     {
       "names": [
@@ -523,9 +568,12 @@
       "leagues": [
         "ECHL"
       ],
-      "coordinates": [-84.094167, 33.991389],
-"city": "Duluth",
-"source": "https://en.wikipedia.org/wiki/Gas_South_Arena"
+      "coordinates": [
+        -84.094167,
+        33.991389
+      ],
+      "city": "Duluth",
+      "source": "https://en.wikipedia.org/wiki/Gas_South_Arena"
     },
     {
       "names": [
@@ -534,9 +582,12 @@
       "leagues": [
         "Schüler-BL"
       ],
-      "coordinates": [10.886550, 48.374250],
-"city": "Augsburg",
-"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
+      "coordinates": [
+        10.88655,
+        48.37425
+      ],
+      "city": "Augsburg",
+      "source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -545,9 +596,12 @@
       "leagues": [
         "Jugend-BL"
       ],
-      "coordinates": [10.886550, 48.374250],
-"city": "Augsburg",
-"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
+      "coordinates": [
+        10.88655,
+        48.37425
+      ],
+      "city": "Augsburg",
+      "source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -556,9 +610,12 @@
       "leagues": [
         "DNL2"
       ],
-      "coordinates": [10.886550, 48.374250],
-"city": "Augsburg",
-"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
+      "coordinates": [
+        10.88655,
+        48.37425
+      ],
+      "city": "Augsburg",
+      "source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -567,9 +624,12 @@
       "leagues": [
         "Junioren-BL"
       ],
-      "coordinates": [10.886550, 48.374250],
-"city": "Augsburg",
-"source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
+      "coordinates": [
+        10.88655,
+        48.37425
+      ],
+      "city": "Augsburg",
+      "source": "https://www.eurohockey.com/arena/835-curt-frenzel-stadion-augsburg.html"
     },
     {
       "names": [
@@ -578,9 +638,12 @@
       "leagues": [
         "NAHL"
       ],
-      "coordinates": [-92.969785, 43.668310],
-"city": "Austin",
-"source": "https://www.eurohockey.com/arena/1915-riverside-arena-austin-mn.html"
+      "coordinates": [
+        -92.969785,
+        43.66831
+      ],
+      "city": "Austin",
+      "source": "https://www.eurohockey.com/arena/1915-riverside-arena-austin-mn.html"
     },
     {
       "names": [
@@ -609,9 +672,12 @@
       "leagues": [
         "Czechia2"
       ],
-      "coordinates": [18.445373, 49.769818],
-"city": "Havířov",
-"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
+      "coordinates": [
+        18.445373,
+        49.769818
+      ],
+      "city": "Havířov",
+      "source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -620,9 +686,12 @@
       "leagues": [
         "CzRep-3"
       ],
-      "coordinates": [18.445373, 49.769818],
-"city": "Havířov",
-"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
+      "coordinates": [
+        18.445373,
+        49.769818
+      ],
+      "city": "Havířov",
+      "source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -631,9 +700,12 @@
       "leagues": [
         "CzRep-Jr."
       ],
-      "coordinates": [18.445373, 49.769818],
-"city": "Havířov",
-"source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
+      "coordinates": [
+        18.445373,
+        49.769818
+      ],
+      "city": "Havířov",
+      "source": "https://en.wikipedia.org/wiki/Zimní_stadion_Havířov"
     },
     {
       "names": [
@@ -671,9 +743,12 @@
       "leagues": [
         "Latvia U17"
       ],
-      "coordinates": [24.159370, 56.953420],
-"city": "Riga",
-"source": "https://mapcarta.com/W823756301"
+      "coordinates": [
+        24.15937,
+        56.95342
+      ],
+      "city": "Riga",
+      "source": "https://mapcarta.com/W823756301"
     },
     {
       "names": [
