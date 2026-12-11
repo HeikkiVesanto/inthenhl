@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import HockeyMap from "./Map";
 import PlayerDetails from "./PlayerDetails";
@@ -488,4 +488,6 @@ function App() {
     </div>
   );
 }
-createRoot(document.getElementById("root")!).render(<App />);
+const JourneyApp = lazy(() => import("./JourneyApp"));
+const isJourney = /^\/journey(?:\/|\/index\.html)?$/.test(location.pathname);
+createRoot(document.getElementById("root")!).render(isJourney ? <Suspense fallback={<main className="state">Loading the journey…</main>}><JourneyApp /></Suspense> : <App />);

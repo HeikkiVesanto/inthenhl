@@ -70,3 +70,7 @@ Branding uses self-hosted Cal Sans (`@fontsource/cal-sans`); its SIL Open Font L
 Arctic uses local Natural Earth country polygons and labels (public domain; provenance at `/licenses/natural-earth.txt`). Its proj4 helper is compiled directly into a separate MapLibre worker (`src/arctic-worker.ts`). It does not call `importScriptInWorkers`, use `eval`, or require relaxing CSP. The demo is public and marked noindex, nofollow to keep a development page out of search indexes. The original security headers still apply. Verify with `wrangler dev --local` as well as a live browser check; a plain Vite preview does not exercise Cloudflare asset security headers.
 
 Player rows show GP, G, A and P for the dataset season's NHL regular season (missing values appear as dashes). Selecting a row fits the map to that player's team, birthplace or full connection according to the active view. On the flat map, near-polar and date-line links use bounded illustrative curves to avoid Mercator's polar stretch; the Arctic demo retains geodesic links. Lines show player-to-team associations, not actual travel routes.
+
+## Player career journey
+
+`/journey/?player=ID` opens the separate player career journey on the main or nationality sites. The player ID remains in the URL when `/journey` redirects to `/journey/`. This client-rendered page is marked noindex.

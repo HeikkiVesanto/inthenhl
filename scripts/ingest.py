@@ -1,6 +1,6 @@
 """Build the NHL dataset from complete NHL feeds. Python 3.12 stdlib only."""
 
-import argparse, concurrent.futures, datetime, json, math, os, pathlib, re, subprocess, tempfile, unicodedata, zipfile
+import argparse, concurrent.futures, datetime, hashlib, json, math, os, pathlib, re, subprocess, tempfile, unicodedata, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -639,6 +639,54 @@ def fetch_stats(kind, season):
 
 
 
+def journey_from_rows(rows):
+    """Build season-based stints without claiming intra-season transfer order."""
+    fields = ("gamesPlayed", "goals", "assists", "points", "wins", "shutouts", "savePct", "goalsAgainstAverage")
+    aliases = {"savePct": "savePctg", "goalsAgainstAverage": "goalsAgainstAvg"}
+    national_leagues = re.compile(r"^(WC|WJC|WJ18|OG|Olympic|EHT|4 Nations|World Cup)", re.I)
+    national_names = {x[0].casefold() for x in COUNTRIES.values()} | {"czech republic", "russia", "soviet union"}
+    grouped = {}
+    for index, row in enumerate(rows):
+        season, league, name = row["season"], row["leagueAbbrev"], text(row["teamName"])
+        kind = row.get("gameTypeId")
+        national_name = re.sub(r"\s+(?:Selects\s*)?U\d+.*$", "", name, flags=re.I).casefold()
+        if kind not in (2, 3) or (league != "NHL" and (national_leagues.match(league) or league.casefold() in {"tv-pucken", "mmcr", "odm"} or national_name in national_names)):
+            continue
+        values = {field: row.get(aliases.get(field, field)) for field in fields}
+        if any(v is not None and (type(v) not in (int, float) or not math.isfinite(v) or v < 0 or (k not in ("savePct", "goalsAgainstAverage") and type(v) is not int)) for k, v in values.items()):
+            raise ValueError("Invalid journey statistics")
+        record = grouped.setdefault((name, league, season), {"index": index, 2: [], 3: []})
+        if values not in record[kind]:
+            record[kind].append(values)
+    seasons = {}
+    for name, league, season in grouped:
+        seasons.setdefault(season, set()).add((name, league))
+    by_club = {}
+    for (name, league, season), record in grouped.items():
+        selected = record[2]
+        # Conflicting duplicate rows cannot safely be added or selected.
+        values = {field: selected[0][field] if selected and all(r[field] == selected[0][field] for r in selected) else None for field in fields}
+        by_club.setdefault((name, league), []).append((season, record["index"], values))
+    stints = []
+    for (name, league), entries in by_club.items():
+        entries.sort()
+        runs = []
+        for entry in entries:
+            if not runs or entry[0] != runs[-1][-1][0] + 10001:
+                runs.append([])
+            runs[-1].append(entry)
+        for run in runs:
+            years = [r[0] for r in run]
+            identity = hashlib.sha256(json.dumps([name, league, years[0]], ensure_ascii=False).encode()).hexdigest()[:16]
+            stop = {"id": identity, "name": name, "league": league, "firstSeason": years[0], "lastSeason": years[-1], "seasons": years}
+            for field in fields:
+                values = [r[2][field] for r in run]
+                stop[field] = (values[0] if len(values) == 1 else None) if field in ("savePct", "goalsAgainstAverage") else (sum(values) if all(v is not None for v in values) else None)
+            stop["orderUncertain"] = any(len(seasons[y]) > 1 for y in years)
+            stints.append((years[0], run[0][1], stop))
+    return [stop for _, _, stop in sorted(stints, key=lambda x: (x[0], x[1]))]
+
+
 def career_from_landing(data, pid):
     if not isinstance(data, dict) or data.get("playerId") != pid or not isinstance(data.get("seasonTotals"), list) or not isinstance(data.get("careerTotals"), dict):
         raise ValueError("Invalid player landing")
@@ -679,7 +727,8 @@ def career_from_landing(data, pid):
             target[key] = [min(target[key][0], season), max(target[key][1], season)]
     return {"nhlSeasons": len(seasons), "firstNhlSeason": min(seasons) if seasons else None, "totals": totals,
             "nhlTeams": [{"name": name, "firstSeason": bounds[0], "lastSeason": bounds[1]} for name, bounds in sorted(nhl.items(), key=lambda item: (item[1][0], item[1][1], item[0]))],
-            "otherClubs": [{"name": name, "league": league, "firstSeason": bounds[0], "lastSeason": bounds[1]} for (name, league), bounds in sorted(clubs.items(), key=lambda item: (item[1][0], item[1][1], item[0]))]}
+            "otherClubs": [{"name": name, "league": league, "firstSeason": bounds[0], "lastSeason": bounds[1]} for (name, league), bounds in sorted(clubs.items(), key=lambda item: (item[1][0], item[1][1], item[0]))],
+            "journey": journey_from_rows(data["seasonTotals"])}
 
 
 def enrich_careers(state, old):
@@ -707,6 +756,8 @@ def enrich_careers(state, old):
                     for field in ("year", "round", "overallPick"):
                         if player["profile"]["draft"].get(field) is None:
                             player["profile"]["draft"][field] = fallback["draft"].get(field)
+            if isinstance(career, dict) and "journey" not in career:
+                career = {**career, "journey": []}
             player["career"] = career
             if failed:
                 prior = profile(previous.get(player["id"], {}).get("profile"), player["id"])

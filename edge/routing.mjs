@@ -30,17 +30,22 @@ export function createHandler(countries) {
     if (url.pathname === '/sitemap.xml') {
       return new Response(request.method === 'HEAD' ? null : `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${canonical}</loc></url><url><loc>https://inthenhl.com/about/</loc></url></urlset>`, { headers: { ...headers, 'Content-Type': 'application/xml; charset=utf-8' } });
     }
+    if (url.pathname === '/journey') {
+      url.pathname = '/journey/';
+      return Response.redirect(url.href, 308);
+    }
+    const isJourney = ['/journey/', '/journey/index.html'].includes(url.pathname);
     const isDemo = ["/demo", "/demo/", "/demo/index.html"].includes(url.pathname);
     const isAbout = ['/about', '/about/', '/about/index.html'].includes(url.pathname);
-    if (isDemo || isAbout || url.pathname === '/' || url.pathname === '/index.html') {
-      url.pathname = isDemo ? '/demo/index.html' : isAbout ? '/about/index.html' : country ? `/country-pages/${country.slug}.html` : '/index.html';
+    if (isJourney || isDemo || isAbout || url.pathname === '/' || url.pathname === '/index.html') {
+      url.pathname = isJourney ? '/journey/index.html' : isDemo ? '/demo/index.html' : isAbout ? '/about/index.html' : country ? `/country-pages/${country.slug}.html` : '/index.html';
       url.search = '';
       const asset = await env.ASSETS.fetch(new Request(url, request));
       const response = new Response(asset.body, asset);
       for (const [name, value] of Object.entries(headers)) response.headers.set(name, value);
       if (isProductionHost) response.headers.delete('X-Robots-Tag');
-      if (isDemo) response.headers.set('X-Robots-Tag', 'noindex, nofollow');
-      response.headers.set('Link', `<${isDemo ? "https://inthenhl.com/demo" : isAbout ? "https://inthenhl.com/about/" : canonical}>; rel="canonical"`);
+      if (isJourney || isDemo) response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+      response.headers.set('Link', `<${isJourney ? "https://inthenhl.com/journey/" : isDemo ? "https://inthenhl.com/demo" : isAbout ? "https://inthenhl.com/about/" : canonical}>; rel="canonical"`);
       return response;
     }
     return env.ASSETS.fetch(request);

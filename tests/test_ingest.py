@@ -314,6 +314,39 @@ class ProfileTests(unittest.TestCase):
 
 
 class CareerTests(unittest.TestCase):
+    def test_journey_returns_overlaps_duplicates_and_missing_stats(self):
+        def row(team, season, kind=2, **stats):
+            return {"teamName": {"default": team}, "leagueAbbrev": "NHL", "season": season, "gameTypeId": kind, **stats}
+        rows = [row("A", 20192020, gamesPlayed=5, goals=0), row("A", 20192020, gamesPlayed=5, goals=0),
+                row("A", 20192020, 3, gamesPlayed=99, goals=9), row("B", 20202021, gamesPlayed=4),
+                row("C", 20202021, gamesPlayed=3), row("A", 20212022, gamesPlayed=6),
+                row("A", 20222023, gamesPlayed=7), row("D", 20232024, 3, gamesPlayed=2)]
+        stops = m.career_from_landing({"playerId": 1, "seasonTotals": rows, "careerTotals": {}}, 1)["journey"]
+        self.assertEqual([x["name"] for x in stops], ["A", "B", "C", "A", "D"])
+        self.assertEqual(stops[0]["gamesPlayed"], 5)
+        self.assertEqual(stops[0]["goals"], 0)
+        self.assertIsNone(stops[0]["assists"])
+        self.assertTrue(stops[1]["orderUncertain"] and stops[2]["orderUncertain"])
+        self.assertEqual(stops[3]["seasons"], [20212022, 20222023])
+        self.assertEqual(stops[3]["gamesPlayed"], 13)
+        self.assertIsNone(stops[3]["savePct"])
+        self.assertIsNone(stops[4]["gamesPlayed"])
+        self.assertNotEqual(stops[0]["id"], stops[3]["id"])
+
+    def test_journey_playoff_only_and_representative_teams(self):
+        def row(team, league, season, kind, games):
+            return {"teamName": {"default": team}, "leagueAbbrev": league, "season": season, "gameTypeId": kind, "gamesPlayed": games}
+        rows = [row("Club", "NHL", 20192020, 2, 10), row("Club", "NHL", 20202021, 3, 5),
+                row("Other", "NHL", 20212022, 3, 8), row("Sweden Selects U13", "Youth", 20162017, 2, 3),
+                row("Finland Selects U13", "Youth", 20162017, 2, 3), row("Regional", "TV-Pucken", 20172018, 2, 3),
+                row("Regional", "MMCR", 20172018, 2, 3), row("Regional", "ODM", 20172018, 2, 3),
+                row("Club Selects U13", "Youth", 20182019, 2, 3)]
+        stops = m.career_from_landing({"playerId": 1, "seasonTotals": rows, "careerTotals": {}}, 1)["journey"]
+        self.assertEqual([x["name"] for x in stops], ["Club Selects U13", "Club", "Other"])
+        self.assertEqual(stops[1]["seasons"], [20192020, 20202021])
+        self.assertIsNone(stops[1]["gamesPlayed"])
+        self.assertIsNone(stops[2]["gamesPlayed"])
+
     def test_history_deduplicates_and_counts_distinct_nhl_seasons(self):
         def row(team, league, season, kind=2, games=5):
             return {"teamName": {"default": team}, "leagueAbbrev": league, "season": season, "gameTypeId": kind, "gamesPlayed": games}
@@ -349,7 +382,7 @@ class CareerTests(unittest.TestCase):
         state = {"players": [player], "quality": {"warnings": []}}
         with patch.object(m, "fetch", side_effect=ValueError("bad response")):
             m.enrich_careers(state, old)
-        self.assertEqual(player["career"], old["players"][0]["career"])
+        self.assertEqual(player["career"], {**old["players"][0]["career"], "journey": []})
         self.assertEqual(len(state["quality"]["warnings"]), 1)
 
     def test_failure_preserves_validated_profile_without_overwriting_current_values(self):

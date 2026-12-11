@@ -393,6 +393,51 @@ a:focus-visible {
 .career-clubs li { padding: 9px 0; border-bottom: 1px solid #e2e8df; }
 .career-clubs strong { font-size: 12px; }
 .career-clubs small { display: block; font-size: 11px; color: #687b70; margin-top: 4px; line-height: 1.4; }
+.detail .journey-link { display: block; margin-top: 18px; padding: 12px; background: #e3edcc; border: 1px solid #c1d194; color: #294b22; text-decoration: none; letter-spacing: 0; text-align: center; border-radius: 3px; }
+.journey-content { max-width: 1440px; margin: auto; padding: 34px 3% 60px; }
+.journey-content h1 { font-size: clamp(30px, 4vw, 46px); margin: 12px 0; font-weight: 600; }
+.journey-content select { display: block; max-width: 100%; margin-top: 12px; padding: 12px; }
+.journey-intro { color: #536460; line-height: 1.6; }
+.journey-navigation { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0 16px; }
+.journey-navigation button { border: 1px solid #b5c3b4; background: #e2edca; color: #263d28; padding: 12px 18px; min-height: 46px; border-radius: 3px; }
+.journey-navigation button:disabled { opacity: .45; cursor: default; }
+.journey-navigation div { min-width: 0; text-align: center; }
+.journey-navigation small { display: block; font-size: 12px; color: #536460; margin-bottom: 5px; }
+.journey-navigation strong { display: block; font-size: 16px; }
+.journey-location-state { display: block; margin-top: 5px; font-size: 11px; color: #806b26; }
+.journey-workspace { display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 22px; align-items: start; }
+.journey-map-wrap { position: relative; display: grid; min-width: 0; background: #14242c; }
+.journey-map { height: 580px; min-width: 0; grid-area: 1 / 1; }
+.journey-solidarity { grid-area: 1 / 1; align-self: start; justify-self: start; position: relative; z-index: 2; margin: 12px; pointer-events: none; }
+.journey-map-error { grid-area: 1 / 1; align-self: end; padding: 18px; z-index: 1; background: #f7faf4; color: #294b22; }
+.journey-map .maplibregl-ctrl-group button { width: 30px; height: 30px; }
+.journey-stop { padding: 24px; background: #f7faf4; border: 1px solid #d5ddd7; min-width: 0; }
+.journey-stop h2 { font-size: 25px; line-height: 1.25; margin: 10px 0 16px; }
+.journey-stop p { line-height: 1.6; }
+.journey-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 22px 0; }
+.journey-stats dt { font-size: 12px; color: #687b70; }
+.journey-stats dd { margin: 4px 0 0; font-size: 24px; font-weight: 650; }
+.journey-note { font-size: 13px; line-height: 1.6; color: #62736b; }
+.journey-warning { font-size: 13px; padding: 12px; background: #f4edcc; color: #675a27; }
+.journey-timeline { margin-top: 26px; border-top: 1px solid #cbd4ce; }
+.journey-timeline summary { padding: 18px 0; cursor: pointer; font-weight: 600; }
+.journey-timeline ol { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.journey-timeline button { width: 100%; height: 100%; display: flex; gap: 12px; align-items: start; text-align: left; padding: 16px; border: 1px solid #cbd4ce; background: #f7faf4; color: #20332e; }
+.journey-timeline button[aria-current] { border: 2px solid #497238; background: #e3edcc; padding: 15px; }
+.journey-timeline button>span { border-radius: 50%; min-width: 28px; height: 28px; padding: 5px; text-align: center; background: #dce5d8; font-size: 13px; }
+.journey-timeline small { display: block; margin-top: 7px; color: #62736b; font-size: 12px; line-height: 1.5; }
+@media (max-width: 650px) {
+  .journey-page .header { padding: 18px 4%; }
+  .journey-page .about-link { max-width: 125px; font-size: 12px; line-height: 1.5; text-align: right; }
+  .journey-workspace { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .journey-navigation { gap: 7px; }
+  .journey-navigation button { padding: 10px; font-size: 13px; flex-shrink: 0; }
+  .journey-navigation strong { font-size: 13px; overflow-wrap: anywhere; }
+  .journey-map-wrap { grid-template-columns: minmax(0, 1fr) 28px; }
+  .journey-map-wrap::after { content: ""; grid-area: 1 / 2; background: #edf1ed; touch-action: pan-y; }
+  .journey-map { height: 460px; }
+  .journey-timeline ol { grid-template-columns: minmax(0, 1fr); }
+}
 .detail h3 {
   font-family: "Inter Variable", "Segoe UI", sans-serif;
   font-size: 27px;

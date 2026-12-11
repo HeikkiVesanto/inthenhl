@@ -62,7 +62,7 @@ Do not set a paid Cloudflare plan just for this project. Check existing account 
 
 Before enabling production, inspect all five hostnames in the Cloudflare dashboard. Custom Domains create DNS records and certificates; existing CNAMEs or another application on the hostname need deliberate resolution. No wildcard route or RiskReport zone is declared. Do not delete existing records blindly. See [Custom Domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/).
 
-The main Worker runs only for `/`, `/index.html`, `/robots.txt` and `/sitemap.xml`. JS, CSS and JSON are served directly as assets. Country-specific build output is selected from the hostname before serving HTML. Canonical and robots metadata point to production hosts; preview HTML is noindex. Aliases use a separate Worker because [_redirects does not support domain-level redirects](https://developers.cloudflare.com/workers/static-assets/redirects/). Zone-level Redirect Rules are an alternative if later consolidating the alias Worker.
+The main Worker handles the root, About, demo and journey HTML routes, plus `/robots.txt` and `/sitemap.xml`. JS, CSS and JSON are served directly as assets. Country-specific build output is selected from the hostname before serving HTML. Canonical and robots metadata point to production hosts; preview HTML is noindex. Aliases use a separate Worker because [_redirects does not support domain-level redirects](https://developers.cloudflare.com/workers/static-assets/redirects/). Zone-level Redirect Rules are an alternative if later consolidating the alias Worker.
 
 ## Conditional releases and failure handling
 
@@ -93,3 +93,7 @@ For rollback, redeploy a previously reviewed source commit and its matching data
 ## Nationality subdomains
 
 Explicit production custom domains are configured for every nationality currently represented in the roster: `finns.inthenhl.com`, `austrians.inthenhl.com`, `belarusians.inthenhl.com`, `swiss.inthenhl.com`, `czechs.inthenhl.com`, `germans.inthenhl.com`, `danes.inthenhl.com`, `french.inthenhl.com`, `latvians.inthenhl.com`, `norwegians.inthenhl.com`, `russians.inthenhl.com`, `slovaks.inthenhl.com`, `swedes.inthenhl.com`. No wildcard domain is used. Each subdomain selects its nationality on initial load, including when a saved URL contains `country=all`; search, position, team and map view are preserved. The main domain continues to accept country query filters. New nationalities require adding an explicit custom domain route.
+
+## Player career journey
+
+The build produces `dist/journey/index.html` from the React entry shell. The main Worker handles `/journey`, `/journey/` and `/journey/index.html` on every configured host; `/journey` redirects to the trailing-slash URL with its query intact. The journey shell uses a shared canonical URL and is noindex because player-specific content is rendered from the query in the browser. Finnish aliases preserve the path and query before reaching the main Worker.

@@ -13,12 +13,19 @@ export interface PlayerStats {
   ppGoals?: number | null; ppPoints?: number | null; faceoffWinPct?: number | null;
 }
 export interface CareerClub { name: string; firstSeason: number; lastSeason: number; league?: string; }
+export interface JourneyRecord {
+  id: string; name: string; league: string; firstSeason: number; lastSeason: number;
+  seasons: number[]; orderUncertain: boolean;
+  gamesPlayed: number | null; goals: number | null; assists: number | null; points: number | null;
+  wins: number | null; shutouts: number | null; savePct: number | null; goalsAgainstAverage: number | null;
+}
 export interface PlayerCareer {
   nhlSeasons: number;
   firstNhlSeason: number | null;
   totals: {gamesPlayed: number | null; goals: number | null; assists: number | null; points: number | null; wins: number | null; shutouts: number | null; savePct: number | null; goalsAgainstAverage: number | null} | null;
   nhlTeams: CareerClub[];
   otherClubs: CareerClub[];
+  journey?: JourneyRecord[];
 }
 export interface Player {
   id: number;

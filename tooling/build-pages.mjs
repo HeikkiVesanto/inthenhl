@@ -46,3 +46,12 @@ const demo = template
   .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?\s*>/, '<link rel="canonical" href="https://inthenhl.com/demo"/>');
 await mkdir('dist/demo', {recursive:true});
 await writeFile('dist/demo/index.html', demo);
+
+// The journey is client-rendered from the player query, so keep it out of search indexes.
+const journey = template
+  .replace(/<title>.*?<\/title>/s, '<title>Player career journey | InTheNHL</title>')
+  .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?\s*>/, '<meta name="description" content="Explore a player career journey."/><meta name="robots" content="noindex, nofollow"/>')
+  .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?\s*>/, '<link rel="canonical" href="https://inthenhl.com/journey/"/>');
+if (!journey.includes('<title>Player career journey | InTheNHL</title>') || !journey.includes('name="robots" content="noindex, nofollow"') || !journey.includes('href="https://inthenhl.com/journey/"')) throw new Error('Journey template slots were not replaced.');
+await mkdir('dist/journey', {recursive:true});
+await writeFile('dist/journey/index.html', journey);

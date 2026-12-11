@@ -58,3 +58,23 @@ test('public demo routes to its own shell without changing root or country pages
   assert.equal(await (await fetch(new Request('https://inthenhl.com/?projection=arctic'), env)).text(), '/index.html');
   assert.equal(await (await fetch(new Request('https://finns.inthenhl.com/'), env)).text(), '/country-pages/finns.html');
 });
+
+
+test('journey routes preserve player on redirects and serve a noindex shell on every host', async () => {
+  const fetch = createHandler(countries);
+  const paths = [];
+  const env = {ASSETS: {fetch: async request => { paths.push(new URL(request.url).pathname); return new Response('journey'); }}};
+  for (const host of ['inthenhl.com', 'finns.inthenhl.com', 'swedes.inthenhl.com', 'preview.workers.dev']) {
+    const redirect = await fetch(new Request('https://' + host + '/journey?player=123'), env);
+    assert.equal(redirect.status, 308);
+    assert.equal(redirect.headers.get('Location'), 'https://' + host + '/journey/?player=123');
+    for (const path of ['/journey/', '/journey/index.html']) {
+      const response = await fetch(new Request('https://' + host + path + '?player=123'), env);
+      assert.equal(paths.at(-1), '/journey/index.html');
+      assert.equal(response.headers.get('X-Robots-Tag'), 'noindex, nofollow');
+      assert.equal(response.headers.get('Link'), '<https://inthenhl.com/journey/>; rel="canonical"');
+    }
+  }
+  const alias = await fetch(new Request('https://suomi.inthenhl.com/journey?player=123'), env);
+  assert.equal(alias.headers.get('Location'), 'https://finns.inthenhl.com/journey?player=123');
+});

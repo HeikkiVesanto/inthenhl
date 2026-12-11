@@ -1,0 +1,11028 @@
+{
+  "schemaVersion": 1,
+  "description": "Verified club city reference points, not historical arena locations. Add exact NHL-feed name and league aliases with a source; leave unknown clubs unmapped.",
+  "locations": [
+    {
+      "names": [
+        "Karpat",
+        "Karpat Jr.",
+        "Karpat U18",
+        "Kärpät",
+        "Kärpät U16",
+        "Kärpät U17 Etelä",
+        "Kärpät U18",
+        "Kärpät U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "JCWC",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "U16 SM-sarja",
+        "U17 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Oulu",
+      "coordinates": [
+        25.46816,
+        65.01236
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/643492"
+    },
+    {
+      "names": [
+        "TPS",
+        "TPS Jr.",
+        "TPS U16",
+        "TPS U18",
+        "TPS U20",
+        "Tps Jr."
+      ],
+      "leagues": [
+        "Champions HL",
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. C SM-sarja",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "Spengler Cup",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Turku",
+      "coordinates": [
+        22.26869,
+        60.45148
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/633679"
+    },
+    {
+      "names": [
+        "HIFK",
+        "HIFK Jr.",
+        "HIFK U16",
+        "HIFK U18",
+        "HIFK U20",
+        "Hifk"
+      ],
+      "leagues": [
+        "Champions HL",
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. B SM-sarja",
+        "Jr. C SM-sarja",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Helsinki",
+      "coordinates": [
+        24.93545,
+        60.16952
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/658225"
+    },
+    {
+      "names": [
+        "Jokerit",
+        "Jokerit Jr.",
+        "Jokerit U16",
+        "Jokerit U18",
+        "Jokerit U20"
+      ],
+      "leagues": [
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. A SM-liiga",
+        "Jr. B SM-sarja",
+        "Jr. C SM-sarja",
+        "Jr. C SM-sarja Q",
+        "KHL",
+        "Liiga",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Helsinki",
+      "coordinates": [
+        24.93545,
+        60.16952
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/658225"
+    },
+    {
+      "names": [
+        "Ilves",
+        "Ilves Jr.",
+        "Ilves U16",
+        "Ilves U18",
+        "Ilves U20",
+        "Tappara",
+        "Tappara Jr.",
+        "Tappara U16",
+        "Tappara U18",
+        "Tappara U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. B SM-sarja",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-sarja"
+      ],
+      "city": "Tampere",
+      "coordinates": [
+        23.78712,
+        61.49911
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/634963"
+    },
+    {
+      "names": [
+        "KalPa",
+        "KalPa Jr.",
+        "KalPa U16",
+        "KalPa U17",
+        "KalPa U18",
+        "KalPa U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. B SM-sarja",
+        "Jr. B2 SM-sarja",
+        "Jr. C SM-sarja",
+        "Liiga",
+        "Spengler Cup",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Kuopio",
+      "coordinates": [
+        27.67703,
+        62.89238
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/650224"
+    },
+    {
+      "names": [
+        "Assat",
+        "Assat Jr.",
+        "Assat U18",
+        "Ässät",
+        "Ässät U16",
+        "Ässät U18",
+        "Ässät U20"
+      ],
+      "leagues": [
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. C I-divisioona Q",
+        "Jr. C SM-sarja",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "U16 SM-sarja",
+        "U18 Mestis",
+        "U18 SM-sarja",
+        "U20 SM-liiga",
+        "U20 SM-sarja"
+      ],
+      "city": "Pori",
+      "coordinates": [
+        21.78518,
+        61.48072
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/640999"
+    },
+    {
+      "names": [
+        "JYP",
+        "JYP U16",
+        "JYP U20",
+        "JyP Jr.",
+        "JyP U18"
+      ],
+      "leagues": [
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. C SM-sarja",
+        "Liiga",
+        "U16 SM-sarja",
+        "U20 SM-sarja"
+      ],
+      "city": "Jyväskylä",
+      "coordinates": [
+        25.72088,
+        62.24147
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/655194"
+    },
+    {
+      "names": [
+        "HPK",
+        "HPK Jr.",
+        "HPK U16",
+        "HPK U18",
+        "HPK U20"
+      ],
+      "leagues": [
+        "Fin-Jr.",
+        "Fin-U18",
+        "Finland",
+        "Jr. C SM-sarja Q",
+        "Liiga",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 SM-sarja"
+      ],
+      "city": "Hämeenlinna",
+      "coordinates": [
+        24.46434,
+        60.99596
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/659180"
+    },
+    {
+      "names": [
+        "Kiekko-Espoo U16",
+        "Kiekko-Espoo U18 Akatemia",
+        "Kiekko-Espoo U20",
+        "Kiekko-Espoo U20 Ch"
+      ],
+      "leagues": [
+        "Jr. A SM-liiga",
+        "U16 SM-sarja",
+        "U18 SM-sarja",
+        "U20 Mestis",
+        "U20 SM-liiga"
+      ],
+      "city": "Espoo",
+      "coordinates": [
+        24.6522,
+        60.2052
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Liiga_season",
+      "coordinateSource": "https://www.geonames.org/660158"
+    },
+    {
+      "names": [
+        "Hermes"
+      ],
+      "leagues": [
+        "Mestis",
+        "Suomen Cup"
+      ],
+      "city": "Kokkola",
+      "coordinates": [
+        23.13066,
+        63.83847
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hermes_(ice_hockey)",
+      "coordinateSource": "https://www.geonames.org/651943"
+    },
+    {
+      "names": [
+        "K-Vantaa",
+        "Kiekko-Vantaa",
+        "Kiekko-Vantaa U16",
+        "Kiekko-Vantaa U18",
+        "Kiekko-Vantaa U20"
+      ],
+      "leagues": [
+        "Finland-2",
+        "Jr. C SM-sarja",
+        "Mestis",
+        "U18 SM-sarja",
+        "U20 SM-liiga"
+      ],
+      "city": "Vantaa",
+      "coordinates": [
+        25.04099,
+        60.29414
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Mestis_season",
+      "coordinateSource": "https://www.geonames.org/632453"
+    },
+    {
+      "names": [
+        "Djurgarden",
+        "Djurgarden Jr.",
+        "Djurgarden U18",
+        "Djurgårdens IF",
+        "Djurgårdens IF J18",
+        "Djurgårdens IF J20",
+        "Djurgårdens IF U16",
+        "Djurgårdens IF U18",
+        "Djurgårdens IF U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "HockeyAllsvenskan",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "Sweden-2",
+        "Sweden-Q",
+        "U16 Div.1",
+        "U16 SM",
+        "U20 Nationell"
+      ],
+      "city": "Stockholm",
+      "coordinates": [
+        18.06871,
+        59.32938
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2673730"
+    },
+    {
+      "names": [
+        "Frolunda",
+        "Frolunda Jr.",
+        "Frolunda U18",
+        "Frölunda HC",
+        "Frölunda HC J18",
+        "Frölunda HC J18 2",
+        "Frölunda HC J20",
+        "Frölunda HC U16",
+        "Frölunda HC U16 2",
+        "Frölunda HC U16 3",
+        "Frölunda HC U18",
+        "Frölunda HC U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "ET",
+        "J18 Allsvenskan",
+        "J18 Div.1",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "SuperElit",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "U16 Div.1",
+        "U16 Div.2",
+        "U16 Elit",
+        "U16 Region",
+        "U16 SM"
+      ],
+      "city": "Gothenburg",
+      "coordinates": [
+        11.96679,
+        57.70716
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2711537"
+    },
+    {
+      "names": [
+        "Farjestad",
+        "Farjestad Jr.",
+        "Farjestad U18",
+        "Färjestad BK",
+        "Färjestad BK J18",
+        "Färjestad BK J20",
+        "Färjestad BK U16",
+        "Färjestad BK U16 2",
+        "Färjestad BK U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "U16 Div.1",
+        "U16 Elit",
+        "U16 SM"
+      ],
+      "city": "Karlstad",
+      "coordinates": [
+        13.50357,
+        59.3793
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2701680"
+    },
+    {
+      "names": [
+        "Brynas",
+        "Brynas Jr.",
+        "Brynas U18",
+        "Brynäs IF",
+        "Brynäs IF J18",
+        "Brynäs IF J20",
+        "Brynäs IF U16"
+      ],
+      "leagues": [
+        "Champions HL",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "SuperElit",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "Sweden-Q",
+        "U16 SM"
+      ],
+      "city": "Gävle",
+      "coordinates": [
+        17.14174,
+        60.67452
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2712414"
+    },
+    {
+      "names": [
+        "Skelleftea",
+        "Skelleftea Jr.",
+        "Skelleftea U18",
+        "Skellefteå AIK",
+        "Skellefteå AIK J18",
+        "Skellefteå AIK J20",
+        "Skellefteå AIK U16",
+        "Skellefteå AIK U16 2",
+        "Skellefteå AIK U18",
+        "Skellefteå AIK U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "U16 Div.1",
+        "U16 Elit",
+        "U16 SM"
+      ],
+      "city": "Skellefteå",
+      "coordinates": [
+        20.95279,
+        64.75067
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/602913"
+    },
+    {
+      "names": [
+        "Växjö Lakers HC",
+        "Växjö Lakers HC J18",
+        "Växjö Lakers HC J20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "J18 Elit",
+        "J20 Elit",
+        "SHL"
+      ],
+      "city": "Växjö",
+      "coordinates": [
+        14.80906,
+        56.87767
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2663536"
+    },
+    {
+      "names": [
+        "Malmo",
+        "Malmo Jr.",
+        "Malmo U18",
+        "Malmö Redhawks",
+        "Malmö Redhawks J18",
+        "Malmö Redhawks J20",
+        "Malmö Redhawks U16",
+        "Malmö Redhawks U16 2",
+        "Malmö Redhawks U18",
+        "Malmö Redhawks U20"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden-2",
+        "U16 Div.1",
+        "U16 Elit",
+        "U16 Region",
+        "U16 SM"
+      ],
+      "city": "Malmö",
+      "coordinates": [
+        13.00073,
+        55.60587
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2692969"
+    },
+    {
+      "names": [
+        "Linkoping",
+        "Linkoping Jr.",
+        "Linkoping U18",
+        "Linköping HC",
+        "Linköping HC U16"
+      ],
+      "leagues": [
+        "Champions HL",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden",
+        "U16 SM"
+      ],
+      "city": "Linköping",
+      "coordinates": [
+        15.62157,
+        58.41086
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2694762"
+    },
+    {
+      "names": [
+        "Örebro HK",
+        "Örebro HK J18",
+        "Örebro HK J20",
+        "Örebro HK U16"
+      ],
+      "leagues": [
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "U16 Elit",
+        "U16 SM"
+      ],
+      "city": "Örebro",
+      "coordinates": [
+        15.2066,
+        59.27412
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2686657"
+    },
+    {
+      "names": [
+        "Leksand",
+        "Leksand Jr.",
+        "Leksand U18",
+        "Leksand U18 2",
+        "Leksands IF",
+        "Leksands IF J18",
+        "Leksands IF J20",
+        "Leksands IF U16",
+        "Leksands IF U16 2"
+      ],
+      "leagues": [
+        "Champions HL",
+        "HockeyAllsvenskan",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "Swe-Jr.",
+        "Swe-U18",
+        "Sweden-2",
+        "U16 Div.1",
+        "U16 Elit",
+        "U16 SM"
+      ],
+      "city": "Leksand",
+      "coordinates": [
+        14.99994,
+        60.7303
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2696650"
+    },
+    {
+      "names": [
+        "Timra",
+        "Timrå IK",
+        "Timrå IK J18",
+        "Timrå IK J20",
+        "Timrå IK U16",
+        "Timrå IK U18",
+        "Timrå IK U20"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan",
+        "J18 Allsvenskan",
+        "J18 Elit",
+        "J18 Nationell",
+        "J18 Region",
+        "J20 Nationell",
+        "J20 SuperElit",
+        "SHL",
+        "SuperElit",
+        "Sweden-2",
+        "U16 Elit",
+        "U16 SM"
+      ],
+      "city": "Timrå",
+      "coordinates": [
+        17.32613,
+        62.48654
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
+      "coordinateSource": "https://www.geonames.org/2669047"
+    },
+    {
+      "names": [
+        "Brno",
+        "HC Kometa Brno",
+        "HC Kometa Brno U16",
+        "HC Kometa Brno U18",
+        "HC Kometa Brno U20"
+      ],
+      "leagues": [
+        "Champions HL",
+        "CzRep",
+        "Czech",
+        "Czech U16",
+        "Czech U18",
+        "Czech U20",
+        "Czechia",
+        "Czechia U16",
+        "Czechia U18",
+        "Czechia U19",
+        "Czechia U20"
+      ],
+      "city": "Brno",
+      "coordinates": [
+        16.60796,
+        49.19522
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+      "coordinateSource": "https://www.geonames.org/3078610"
+    },
+    {
+      "names": [
+        "HC Sparta Praha U16"
+      ],
+      "leagues": [
+        "Czech U16"
+      ],
+      "city": "Prague",
+      "coordinates": [
+        14.42076,
+        50.08804
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+      "coordinateSource": "https://www.geonames.org/3067696"
+    },
+    {
+      "names": [
+        "HC Vitkovice U16",
+        "HC Vitkovice U18",
+        "HC Vitkovice U20",
+        "Vitkovice Jr.",
+        "Vitkovice U17"
+      ],
+      "leagues": [
+        "CzR-U17",
+        "CzRep-Jr.",
+        "Czechia U16",
+        "Czechia U18",
+        "Czechia U19"
+      ],
+      "city": "Ostrava",
+      "coordinates": [
+        18.28204,
+        49.83465
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+      "coordinateSource": "https://www.geonames.org/3068799"
+    },
+    {
+      "names": [
+        "HC Hradec Kralove U16",
+        "Hr. Kralove",
+        "Hr. Kralove Jr.",
+        "Hr. Kralove U18",
+        "Mountfield HK",
+        "Mountfield HK U16",
+        "Mountfield HK U19",
+        "Mountfield HK U20"
+      ],
+      "leagues": [
+        "CzR-U18",
+        "CzRep",
+        "CzRep-Jr.",
+        "Czech U16",
+        "Czechia",
+        "Czechia U16",
+        "Czechia U19",
+        "Czechia U20"
+      ],
+      "city": "Hradec Králové",
+      "coordinates": [
+        15.83277,
+        50.20923
+      ],
+      "source": "https://en.wikipedia.org/wiki/Czech_Extraliga",
+      "coordinateSource": "https://www.geonames.org/3074967"
+    },
+    {
+      "names": [
+        "CSKA",
+        "CSKA Jr.",
+        "CSKA Moskva",
+        "CSKA Moskva U16",
+        "CSKA Moskva U17",
+        "CSKA Moskva U18",
+        "Dynamo Moscow",
+        "Dynamo Moskva",
+        "Dynamo Moskva U16",
+        "Dynamo Moskva U17",
+        "Dynamo Moskva U18",
+        "Spartak Moskva",
+        "Spartak Moskva U17",
+        "Spartak Moskva U18"
+      ],
+      "leagues": [
+        "KHL",
+        "Rus-KHL",
+        "Russia",
+        "Russia U16",
+        "Russia U16 Finals",
+        "Russia U17",
+        "Russia U18",
+        "Russia-Jr."
+      ],
+      "city": "Moscow",
+      "coordinates": [
+        37.61781,
+        55.75204
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/524901"
+    },
+    {
+      "names": [
+        "SKA St. Petersburg",
+        "SKA St. Petersburg U17",
+        "St. Petersburg"
+      ],
+      "leagues": [
+        "KHL",
+        "Russia U17"
+      ],
+      "city": "Saint Petersburg",
+      "coordinates": [
+        30.31413,
+        59.93863
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/498817"
+    },
+    {
+      "names": [
+        "Chelyabinsk",
+        "Chelyabinsk Jr.",
+        "Traktor Chelyabinsk",
+        "Traktor Chelyabinsk U16",
+        "Traktor Chelyabinsk U18"
+      ],
+      "leagues": [
+        "KHL",
+        "Russia U16",
+        "Russia U18",
+        "Russia-Jr."
+      ],
+      "city": "Chelyabinsk",
+      "coordinates": [
+        61.42877,
+        55.1611
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/1508291"
+    },
+    {
+      "names": [
+        "Avangard Omsk",
+        "Avangard Omsk U16",
+        "Avangard Omsk U17"
+      ],
+      "leagues": [
+        "KHL",
+        "Nadezhda Cup",
+        "Russia U16",
+        "Russia U17"
+      ],
+      "city": "Omsk",
+      "coordinates": [
+        73.36859,
+        54.99244
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/1496153"
+    },
+    {
+      "names": [
+        "Lokomotiv Yaroslavl",
+        "Lokomotiv Yaroslavl U16",
+        "Lokomotiv Yaroslavl U17",
+        "Yaroslavl",
+        "Yaroslavl Jr."
+      ],
+      "leagues": [
+        "KHL",
+        "Russia",
+        "Russia U16",
+        "Russia U16 Finals",
+        "Russia U17",
+        "Russia-Jr."
+      ],
+      "city": "Yaroslavl",
+      "coordinates": [
+        39.87368,
+        57.62987
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/468902"
+    },
+    {
+      "names": [
+        "Magnitogorsk",
+        "Metallurg Magnitogorsk",
+        "Metallurg Magnitogorsk U16",
+        "Metallurg Magnitogorsk U17",
+        "Metallurg Magnitogorsk U18"
+      ],
+      "leagues": [
+        "KHL",
+        "Russia",
+        "Russia U16",
+        "Russia U17",
+        "Russia U18",
+        "Spengler Cup"
+      ],
+      "city": "Magnitogorsk",
+      "coordinates": [
+        59.0066,
+        53.39808
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/532288"
+    },
+    {
+      "names": [
+        "Salavat Yulaev Ufa",
+        "Salavat Yulaev Ufa U16",
+        "Salavat Yulaev Ufa U17",
+        "Salavat Yulaev Ufa U18",
+        "Ufa",
+        "Ufa Jr."
+      ],
+      "leagues": [
+        "KHL",
+        "Russia U16",
+        "Russia U17",
+        "Russia U18",
+        "Russia-Jr.",
+        "Spengler Cup"
+      ],
+      "city": "Ufa",
+      "coordinates": [
+        55.96779,
+        54.74306
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/479561"
+    },
+    {
+      "names": [
+        "Ak Bars Kazan",
+        "Ak Bars Kazan U16",
+        "Ak Bars Kazan U18",
+        "Kazan"
+      ],
+      "leagues": [
+        "KHL",
+        "Russia U16",
+        "Russia U18"
+      ],
+      "city": "Kazan",
+      "coordinates": [
+        49.12214,
+        55.78874
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/551487"
+    },
+    {
+      "names": [
+        "Cherepovets",
+        "Cherepovets Jr.",
+        "Severstal Cherepovets"
+      ],
+      "leagues": [
+        "KHL",
+        "Russia-Jr."
+      ],
+      "city": "Cherepovets",
+      "coordinates": [
+        37.9,
+        59.13333
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/569223"
+    },
+    {
+      "names": [
+        "Amur Khabarovsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": "Khabarovsk",
+      "coordinates": [
+        135.0971,
+        48.46204
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/2022890"
+    },
+    {
+      "names": [
+        "Lada Togliatti",
+        "Lada Togliatti U16",
+        "Lada Togliatti U18"
+      ],
+      "leagues": [
+        "Russia U16",
+        "Russia U18",
+        "VHL"
+      ],
+      "city": "Tolyatti",
+      "coordinates": [
+        49.3461,
+        53.5303
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/482283"
+    },
+    {
+      "names": [
+        "Dinamo Minsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": "Minsk",
+      "coordinates": [
+        27.56653,
+        53.90019
+      ],
+      "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_KHL_season",
+      "coordinateSource": "https://www.geonames.org/625144"
+    },
+    {
+      "names": [
+        "Texas Stars"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Cedar Park",
+      "coordinates": [
+        -97.82029,
+        30.5052
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4679867"
+    },
+    {
+      "names": [
+        "Bakersfield Condors"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Bakersfield",
+      "coordinates": [
+        -119.01871,
+        35.37329
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5325738"
+    },
+    {
+      "names": [
+        "Belleville Senators"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Belleville",
+      "coordinates": [
+        -77.38277,
+        44.16682
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5897884"
+    },
+    {
+      "names": [
+        "Charlotte Checkers"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Charlotte",
+      "coordinates": [
+        -80.84313,
+        35.22709
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4460243"
+    },
+    {
+      "names": [
+        "Chicago",
+        "Chicago Wolves"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Rosemont",
+      "coordinates": [
+        -87.88451,
+        41.99531
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4908179"
+    },
+    {
+      "names": [
+        "Cleveland Monsters"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Cleveland",
+      "coordinates": [
+        -81.69541,
+        41.4995
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5150529"
+    },
+    {
+      "names": [
+        "Colorado Eagles"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Loveland",
+      "coordinates": [
+        -105.07498,
+        40.39776
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5579368"
+    },
+    {
+      "names": [
+        "Grand Rapids Griffins"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Grand Rapids",
+      "coordinates": [
+        -85.66809,
+        42.96336
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4994358"
+    },
+    {
+      "names": [
+        "Hartford Wolf Pack"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Hartford",
+      "coordinates": [
+        -72.68509,
+        41.76371
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4835797"
+    },
+    {
+      "names": [
+        "Iowa",
+        "Iowa Wild"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Des Moines",
+      "coordinates": [
+        -93.60911,
+        41.60054
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4853828"
+    },
+    {
+      "names": [
+        "Laval Rocket"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Laval",
+      "coordinates": [
+        -73.692,
+        45.56995
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/6050610"
+    },
+    {
+      "names": [
+        "Lehigh Valley Phantoms"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Allentown",
+      "coordinates": [
+        -75.49018,
+        40.60843
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5178127"
+    },
+    {
+      "names": [
+        "Manitoba",
+        "Manitoba Moose"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Winnipeg",
+      "coordinates": [
+        -97.14704,
+        49.8844
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/6183235"
+    },
+    {
+      "names": [
+        "Milwaukee Admirals"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Milwaukee",
+      "coordinates": [
+        -87.90647,
+        43.0389
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5263045"
+    },
+    {
+      "names": [
+        "Ontario Reign"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Ontario",
+      "coordinates": [
+        -117.65089,
+        34.06334
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5379439"
+    },
+    {
+      "names": [
+        "Providence Bruins"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Providence",
+      "coordinates": [
+        -71.41283,
+        41.82399
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5224151"
+    },
+    {
+      "names": [
+        "Rochester",
+        "Rochester Americans"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Rochester",
+      "coordinates": [
+        -77.61556,
+        43.15478
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5134086"
+    },
+    {
+      "names": [
+        "Rockford IceHogs"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Rockford",
+      "coordinates": [
+        -89.094,
+        42.27113
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4907959"
+    },
+    {
+      "names": [
+        "San Diego Gulls"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "San Diego",
+      "coordinates": [
+        -117.16472,
+        32.71571
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5391811"
+    },
+    {
+      "names": [
+        "San Jose Barracuda"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "San Jose",
+      "coordinates": [
+        -121.89496,
+        37.33939
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5392171"
+    },
+    {
+      "names": [
+        "Springfield Thunderbirds"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Springfield",
+      "coordinates": [
+        -72.58981,
+        42.10148
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/4951788"
+    },
+    {
+      "names": [
+        "Syracuse Crunch"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Syracuse",
+      "coordinates": [
+        -76.14742,
+        43.04812
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5140405"
+    },
+    {
+      "names": [
+        "Toronto",
+        "Toronto Marlies"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Toronto",
+      "coordinates": [
+        -79.38389,
+        43.65333
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/6167865"
+    },
+    {
+      "names": [
+        "Tucson Roadrunners"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Tucson",
+      "coordinates": [
+        -110.92648,
+        32.22174
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5318313"
+    },
+    {
+      "names": [
+        "Utica Comets"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Utica",
+      "coordinates": [
+        -75.23266,
+        43.1009
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5142056"
+    },
+    {
+      "names": [
+        "Hershey",
+        "Hershey Bears"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Hershey",
+      "coordinates": [
+        -76.65025,
+        40.28592
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5193342"
+    },
+    {
+      "names": [
+        "Henderson Silver Knights"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "Henderson",
+      "coordinates": [
+        -114.98194,
+        36.0397
+      ],
+      "source": "https://theahl.com/team-map-directory",
+      "coordinateSource": "https://www.geonames.org/5505411"
+    },
+    {
+      "names": [
+        "San Antonio",
+        "San Antonio Rampage"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": "San Antonio",
+      "coordinates": [
+        -98.49363,
+        29.42412
+      ],
+      "source": "https://en.wikipedia.org/wiki/San_Antonio_Rampage",
+      "coordinateSource": "https://www.geonames.org/4726206"
+    },
+    {
+      "names": [
+        "Arizona Coyotes",
+        "Phoenix Coyotes"
+      ],
+      "leagues": [
+        "NHL"
+      ],
+      "city": "Phoenix",
+      "coordinates": [
+        -112.07404,
+        33.44838
+      ],
+      "source": "https://www.nhl.com/news/arizona-coyotes-excited-for-opener-at-mullett-arena-336879718",
+      "coordinateSource": "https://www.geonames.org/5308655"
+    },
+    {
+      "names": [
+        "Utah Hockey Club"
+      ],
+      "leagues": [
+        "NHL"
+      ],
+      "city": "Salt Lake City",
+      "coordinates": [
+        -111.89105,
+        40.76078
+      ],
+      "source": "https://www.nhl.com/utah",
+      "coordinateSource": "https://www.geonames.org/5780993"
+    },
+    {
+      "names": [
+        "Dyn'o Moscow 2"
+      ],
+      "leagues": [
+        "Russia-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Magnitogorsk 2"
+      ],
+      "leagues": [
+        "Russia-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yaroslavl 2"
+      ],
+      "leagues": [
+        "Russia-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bridgeport Islanders"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västmanland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vasteras U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vasteras Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vasteras"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kelowna"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kelowna"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Abbotsford Heat"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rodovre Jr."
+      ],
+      "leagues": [
+        "Den-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rodovre"
+      ],
+      "leagues": [
+        "Denmark"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boras"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Peoria"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda J20"
+      ],
+      "leagues": [
+        "J20 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sodertalje U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sodertalje Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Binghamton"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bern Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Swiss U20"
+      ],
+      "leagues": [
+        "Swiss-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bern"
+      ],
+      "leagues": [
+        "Swiss"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Neuchatel"
+      ],
+      "leagues": [
+        "Swiss-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Milwaukee"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO Hockey U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Modo Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Modo"
+      ],
+      "leagues": [
+        "Sweden"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Astana"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tingsryd Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tingsryd U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tingsryd"
+      ],
+      "leagues": [
+        "Sweden-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Portland"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Drummondville"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Drummondville"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novokuznetsk"
+      ],
+      "leagues": [
+        "Russia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novokuznetsk"
+      ],
+      "leagues": [
+        "Rus-KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novokuznetsk Jr."
+      ],
+      "leagues": [
+        "Russia-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora"
+      ],
+      "leagues": [
+        "Sweden"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora"
+      ],
+      "leagues": [
+        "Sweden-Q"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Shat.-St. Mary's"
+      ],
+      "leagues": [
+        "High-MN"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Omaha"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Houston"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kladno U17"
+      ],
+      "leagues": [
+        "CzR-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kladno Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Beroun"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kladno"
+      ],
+      "leagues": [
+        "CzRep"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rytiri Kladno"
+      ],
+      "leagues": [
+        "Czech"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Berounsti Medvedi"
+      ],
+      "leagues": [
+        "Czech2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Everett"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Norfolk"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Syracuse"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Novokuznetsk-2"
+      ],
+      "leagues": [
+        "Russia3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Novokuznetsk"
+      ],
+      "leagues": [
+        "Russia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kuznetskie Medvedi"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frisk U18"
+      ],
+      "leagues": [
+        "Nor-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frisk Jr."
+      ],
+      "leagues": [
+        "Norway-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frisk-Asker"
+      ],
+      "leagues": [
+        "Norway"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Asker Jr."
+      ],
+      "leagues": [
+        "Norway-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Asker"
+      ],
+      "leagues": [
+        "Norway"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frisk"
+      ],
+      "leagues": [
+        "Norway"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Connecticut"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novosibirsk 2"
+      ],
+      "leagues": [
+        "Russia-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novosibirsk"
+      ],
+      "leagues": [
+        "Rus-KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novosibirsk Jr."
+      ],
+      "leagues": [
+        "Russia-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novosibirsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Laser HT U16"
+      ],
+      "leagues": [
+        "Jr. C SM-sarja Q"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Suomi U20"
+      ],
+      "leagues": [
+        "Finland-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Davos U18"
+      ],
+      "leagues": [
+        "Swiss-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Davos Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Davos"
+      ],
+      "leagues": [
+        "Swiss"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Portland"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bridgeport"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Starbulls Rosenheim U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rosenheim Jr."
+      ],
+      "leagues": [
+        "Ger-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rosenheim"
+      ],
+      "leagues": [
+        "German-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Belleville"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Windsor"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kingston"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "South Carolina"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Reading"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Coachella Valley Firebirds"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herning Jr."
+      ],
+      "leagues": [
+        "Den-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herning IK II"
+      ],
+      "leagues": [
+        "Den-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herning"
+      ],
+      "leagues": [
+        "Denmark"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frederikshavn"
+      ],
+      "leagues": [
+        "Denmark"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Harnosand Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Harnosand"
+      ],
+      "leagues": [
+        "Sweden-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sodertalje"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södertälje SK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Springfield"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Springfield Falcons"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Arlanda U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV 71"
+      ],
+      "leagues": [
+        "Sweden"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV 71 Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rouyn-Noranda"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Quebec"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kitchener"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Albany"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Skare Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Skare"
+      ],
+      "leagues": [
+        "Sweden-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "St. John's"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Khimik Voskresensk-2"
+      ],
+      "leagues": [
+        "Russia3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Khimik"
+      ],
+      "leagues": [
+        "Russia-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "London"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "London"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Spanga"
+      ],
+      "leagues": [
+        "Sweden-4"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Plymouth"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jonstorp U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jonstorp Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rogle U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rogle Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rogle"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "D Team"
+      ],
+      "leagues": [
+        "Finland-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wilkes-Barre"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Green Mountain"
+      ],
+      "leagues": [
+        "EmJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Green Mountain"
+      ],
+      "leagues": [
+        "EJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dubuque"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slavia U17"
+      ],
+      "leagues": [
+        "CzR-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slavia U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slavia Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slavia"
+      ],
+      "leagues": [
+        "CzRep"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Usti nad Labem"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Worcester"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rockford"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trinec U17"
+      ],
+      "leagues": [
+        "CzR-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trinec U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trinec Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Texas"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sudbury"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U16"
+      ],
+      "leagues": [
+        "Jr. C I-divisioona"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "LeKi"
+      ],
+      "leagues": [
+        "Finland-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Shattuck Midget"
+      ],
+      "leagues": [
+        "High-MN"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Shattuck"
+      ],
+      "leagues": [
+        "High-MN"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Minnesota State Univ. (Mankato)"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wilkes-Barre/Scranton Penguins"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Huddinge IK U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kramfors U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MoDo Hockey"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karlskrona"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Providence"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Almaz Cherepovets"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SDE HF J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SDE U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J20"
+      ],
+      "leagues": [
+        "SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK"
+      ],
+      "leagues": [
+        "Sweden"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK"
+      ],
+      "leagues": [
+        "Sweden-Q"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herning U17"
+      ],
+      "leagues": [
+        "Den-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herning II"
+      ],
+      "leagues": [
+        "Den-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Portland"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lake Erie"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Erie"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Gästrikland"
+      ],
+      "leagues": [
+        "Rikspucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chelmet"
+      ],
+      "leagues": [
+        "Russia-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kölner EC U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mannheimer ERC U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Heil./Mann. Jr."
+      ],
+      "leagues": [
+        "Ger-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Prince Albert"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bakersfield"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Maryland Bantam Minor"
+      ],
+      "leagues": [
+        "AYMBHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chicago Mission Bantam Major AAA"
+      ],
+      "leagues": [
+        "T1EBHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne II U15"
+      ],
+      "leagues": [
+        "Mini B"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U15"
+      ],
+      "leagues": [
+        "Top Mini"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel U17"
+      ],
+      "leagues": [
+        "Swiss-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel"
+      ],
+      "leagues": [
+        "Swiss"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Halifax"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wil U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Uzwil U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rheintal U15"
+      ],
+      "leagues": [
+        "Top Mini"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Uzwil U17"
+      ],
+      "leagues": [
+        "Swiss-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zurich U17"
+      ],
+      "leagues": [
+        "Swiss-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zurich Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GCK Zurich Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Havirov U16"
+      ],
+      "leagues": [
+        "Czech U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Havirov U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AZ Havirov Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AZ Havirov"
+      ],
+      "leagues": [
+        "CzRep-3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Manchester"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO"
+      ],
+      "leagues": [
+        "Sweden-Q"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ontario"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dyn'o Moscow Jr."
+      ],
+      "leagues": [
+        "Russia-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Moncton"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vita Hasten"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Binghamton Senators"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Novokuznetsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Novokuznetsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krasnaya Armiya Moskva"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zvezda Chekhov"
+      ],
+      "leagues": [
+        "Russia-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zvezda Moskva"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HCK"
+      ],
+      "leagues": [
+        "Finland-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kansas City Mavericks"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Spartak Jr."
+      ],
+      "leagues": [
+        "Russia-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Spartak"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SKA-Neva St. Petersburg"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SKA-1946 St. Petersburg"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Östergötland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Troja U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Troja"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Oskarshamn"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hamilton Hammers"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Skåne"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Barrie"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stockton Heat"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC III U15"
+      ],
+      "leagues": [
+        "Mini B"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC U15"
+      ],
+      "leagues": [
+        "Top Mini"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC U17"
+      ],
+      "leagues": [
+        "Elite Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GCK Zurich"
+      ],
+      "leagues": [
+        "Swiss-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zurich"
+      ],
+      "leagues": [
+        "Swiss"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC"
+      ],
+      "leagues": [
+        "NLA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC/Küsnacht U20"
+      ],
+      "leagues": [
+        "Elite Jr. A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pirati Chomutov"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec U16"
+      ],
+      "leagues": [
+        "Czech U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Liberec U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Liberec Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Benatky"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Liberec"
+      ],
+      "leagues": [
+        "CzRep"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sarnia"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Binghamton Devils"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herisau U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Herisau U17"
+      ],
+      "leagues": [
+        "Top Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pikes Oberthurgau U17"
+      ],
+      "leagues": [
+        "Elite Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pikes Oberthurgau U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pikes U17"
+      ],
+      "leagues": [
+        "Swiss-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pikes II"
+      ],
+      "leagues": [
+        "Swiss-6"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rapperswil U17"
+      ],
+      "leagues": [
+        "Swiss-U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rapperswil Jr."
+      ],
+      "leagues": [
+        "Swiss-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rouyn-Noranda Huskies"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slovakia K&B Stars"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Kosice U16"
+      ],
+      "leagues": [
+        "Slovakia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kosice U18"
+      ],
+      "leagues": [
+        "Svk-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bratislava Jr."
+      ],
+      "leagues": [
+        "Slovak-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bratislava U18"
+      ],
+      "leagues": [
+        "Svk-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kosice Jr."
+      ],
+      "leagues": [
+        "Slovak-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kosice"
+      ],
+      "leagues": [
+        "Slovakia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Erie Otters"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Erie Otters"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kladno U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kladno"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rytiri Kladno"
+      ],
+      "leagues": [
+        "Czech2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rytiri Kladno U20"
+      ],
+      "leagues": [
+        "Czech U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chicago Steel"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Atlanta Gladiators"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Dynamo Pardubice"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tampa Bay"
+      ],
+      "leagues": [
+        "EmJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bismarck"
+      ],
+      "leagues": [
+        "NAHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Värmland 2"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "WB/Scranton Knights 13U AAA"
+      ],
+      "leagues": [
+        "AYHL 13U"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wilkes Barre Bant."
+      ],
+      "leagues": [
+        "AYHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wilkes Barre U16"
+      ],
+      "leagues": [
+        "AYHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wilkes Barre U16"
+      ],
+      "leagues": [
+        "Other"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Cedar Rapids"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Brandon"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Brandon Wheat Kings"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Gatineau"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Gatineau Olympiques"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk-2"
+      ],
+      "leagues": [
+        "Russia3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Russkie Vityazi"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chekhov"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Botkyrka U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Botkyrka Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Botkyrka"
+      ],
+      "leagues": [
+        "Sweden-4"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV 71 U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Vita Hästen"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerviks IK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hokki"
+      ],
+      "leagues": [
+        "Finland-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SK Horacka Slavia Trebic U16"
+      ],
+      "leagues": [
+        "Czech U16 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trebic U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trebic Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pardubice U18"
+      ],
+      "leagues": [
+        "CzR-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pardubice Jr."
+      ],
+      "leagues": [
+        "CzRep-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Dynamo Pardubice U20"
+      ],
+      "leagues": [
+        "Czechia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pardubice"
+      ],
+      "leagues": [
+        "CzRep"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trebic"
+      ],
+      "leagues": [
+        "CzRep-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Dynamo Pardubice"
+      ],
+      "leagues": [
+        "Czech"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SK Horacka Slavia Trebic"
+      ],
+      "leagues": [
+        "Czech2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Dynamo Pardubice U20"
+      ],
+      "leagues": [
+        "Czech U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Dukla Jihlava"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SK Horacka Slavia Trebic"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ryazan"
+      ],
+      "leagues": [
+        "Russia-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lulea U18"
+      ],
+      "leagues": [
+        "Swe-U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lulea Jr."
+      ],
+      "leagues": [
+        "Swe-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lulea"
+      ],
+      "leagues": [
+        "Sweden"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Brampton Beast"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trångsunds IF J18 2"
+      ],
+      "leagues": [
+        "J18 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trångsunds IF J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stockholm Syd"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trångsunds IF J20"
+      ],
+      "leagues": [
+        "J20 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trångsunds IF"
+      ],
+      "leagues": [
+        "Division 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK"
+      ],
+      "leagues": [
+        "Sweden-2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Irbis Kazan Jr."
+      ],
+      "leagues": [
+        "Russia-Jr."
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Windsor Spitfires"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Windsor Spitfires"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Stadion Litomerice"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Saginaw Spirit"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tri-City Americans"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Visp II U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Valais-Wallis Future U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Visp U15"
+      ],
+      "leagues": [
+        "U15-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC Lions"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Valais-Wallis Future U17"
+      ],
+      "leagues": [
+        "U17-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Valais-Wallis Future U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bern U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bern U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Visp"
+      ],
+      "leagues": [
+        "NLB"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Bern"
+      ],
+      "leagues": [
+        "NLA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Bern Future U20"
+      ],
+      "leagues": [
+        "Elite Jr. A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Halifax Mooseheads"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hedemora SK J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hedemora SK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dalarna"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hedemora SK"
+      ],
+      "leagues": [
+        "Division 1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hedemora SK J20"
+      ],
+      "leagues": [
+        "J20 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hedemora SK U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Blues U16 Akatemia"
+      ],
+      "leagues": [
+        "Jr. C SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Blues U18"
+      ],
+      "leagues": [
+        "Jr. B SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Blues U16"
+      ],
+      "leagues": [
+        "Jr. C SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sioux City Musketeers"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Medelpad"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Finland Selects U13"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HJK U16"
+      ],
+      "leagues": [
+        "Jr. C Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kraj Vysocina U15"
+      ],
+      "leagues": [
+        "MMCR"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Zdar nad Sazavou U16"
+      ],
+      "leagues": [
+        "Czech U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kraj Vysocina U15"
+      ],
+      "leagues": [
+        "ODM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kristianstad/Osby J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kristianstad/Osby J20"
+      ],
+      "leagues": [
+        "J20 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Newfoundland Growlers"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jää-Ahmat U18"
+      ],
+      "leagues": [
+        "Jr. B Suomi-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "LeKi"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sudbury Wolves"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Cincinnati Cyclones"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Grenoble U18"
+      ],
+      "leagues": [
+        "France U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Grenoble U22"
+      ],
+      "leagues": [
+        "France U22"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Grenoble"
+      ],
+      "leagues": [
+        "Ligue Magnus"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Berani Zlin U16"
+      ],
+      "leagues": [
+        "Czech U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zlinsky kraj U15"
+      ],
+      "leagues": [
+        "MMCR"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zlinsky kraj U15"
+      ],
+      "leagues": [
+        "ODM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Berani Zlin U18"
+      ],
+      "leagues": [
+        "Czech U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Berani Zlin"
+      ],
+      "leagues": [
+        "Czech"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Berani Zlin U20"
+      ],
+      "leagues": [
+        "Czech U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Småland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karlskrona HK"
+      ],
+      "leagues": [
+        "Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karlskrona HK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK"
+      ],
+      "leagues": [
+        "Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Värmland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yugra Khanty-Mansiysk U16"
+      ],
+      "leagues": [
+        "Russia U16 Finals"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tolpar Ufa"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Toros Neftekamsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MHK Dynamo Moskva"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dynamo Krasnogorsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Guelph Storm"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Guelph Storm"
+      ],
+      "leagues": [
+        "Memorial Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kunlun Red Star"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wallisellen U15"
+      ],
+      "leagues": [
+        "Mini B"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dübendorf U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wallisellen U15"
+      ],
+      "leagues": [
+        "U15-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC II U17"
+      ],
+      "leagues": [
+        "U17-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC/Küsnacht U17"
+      ],
+      "leagues": [
+        "U17-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Dübendorf U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC U20"
+      ],
+      "leagues": [
+        "U20-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC/Küsnacht U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC Lions"
+      ],
+      "leagues": [
+        "NLA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC Lions"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GCK Lions U20"
+      ],
+      "leagues": [
+        "Elite Jr. A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC Lions"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Switzerland"
+      ],
+      "leagues": [
+        "Spengler Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC Küsnacht Lions"
+      ],
+      "leagues": [
+        "SL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Bratislava"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Ruzinov 99 Bratislava U18"
+      ],
+      "leagues": [
+        "Slovakia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IK Oskarshamn"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Norrbotten"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J20"
+      ],
+      "leagues": [
+        "SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ak Bars Kazan Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Muskegon Lumberjacks"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Barrie Colts"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sweden Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Lidköping U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Lidköping U16 2"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Lidköping"
+      ],
+      "leagues": [
+        "Division 3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Lidköping J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västergötland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hammarö HC J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "BIK Karlskoga"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KOOVEE"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO Hockey U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO Hockey J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Almtuna IS J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Almtuna IS U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Almtuna IS U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ångermanland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sweden Selects U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Soo Greyhounds"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yugra Khanty-Mansiysk U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yugra Khanty-Mansiysk U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mamonty Yugry"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yugra Khanty-Mansiysk U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yugra Khanty-Mansiysk"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SKA-Varyagi St. Petersburg"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KooKoo"
+      ],
+      "leagues": [
+        "Liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ketterä"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Indy Fuel"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK Ungdom J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK"
+      ],
+      "leagues": [
+        "HockeyEttan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Enköpings SK J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Enköpings SK U16"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Enköpings SK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Uppland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krylia Sovetov Moskva U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krylia Sovetov Moskva U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MHK Krylia Sovetov Moskva"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krylia Sovetov Moskva U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krasnaya Armiya Moskva"
+      ],
+      "leagues": [
+        "JCWC"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kiekko-Laser U18"
+      ],
+      "leagues": [
+        "Jr. B Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kiekko-Laser U18"
+      ],
+      "leagues": [
+        "U18 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kiekko-Laser U18"
+      ],
+      "leagues": [
+        "U18 SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda U16"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda J20"
+      ],
+      "leagues": [
+        "J20 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Småland 2"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda HC J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda HC J20"
+      ],
+      "leagues": [
+        "J20 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boro/Vetlanda HC"
+      ],
+      "leagues": [
+        "Division 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karlskrona HK J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karlskrona HK"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Abbotsford Canucks"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RB Hockey Academy U18"
+      ],
+      "leagues": [
+        "EBJL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RB Hockey Juniors"
+      ],
+      "leagues": [
+        "U20 SM-liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Kosice"
+      ],
+      "leagues": [
+        "Slovakia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Calgary Wranglers"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Schallenberg U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Langnau U15"
+      ],
+      "leagues": [
+        "Top Mini"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Langnau U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Langnau U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Langnau U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SCL Young Tigers U20"
+      ],
+      "leagues": [
+        "Elite Jr. A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Thun"
+      ],
+      "leagues": [
+        "MyHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Langnau"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lethbridge Hurricanes"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Omaha Lancers"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Corpus Christi IceRays"
+      ],
+      "leagues": [
+        "NAHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Falu IF J18 2"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Falu IF"
+      ],
+      "leagues": [
+        "Division 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Falu IF U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RCOP Raubichi"
+      ],
+      "leagues": [
+        "Belarus2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dinamo-Raubichi"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RCOP Raubichi"
+      ],
+      "leagues": [
+        "Belarus Vysshaya"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Belarus U20"
+      ],
+      "leagues": [
+        "Belarus"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Augsburger EV U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ESV Kaufbeuren U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ESV Kaufbeuren U18"
+      ],
+      "leagues": [
+        "Jugend-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ESV Kaufbeuren U18"
+      ],
+      "leagues": [
+        "DNL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Landsberg U18"
+      ],
+      "leagues": [
+        "Jugend-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Austin Bruins"
+      ],
+      "leagues": [
+        "NAHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tri-City Storm"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Clarkson Univ."
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Clemensnäs HC J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerbotten"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Erfurt U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Erfurt U16 II"
+      ],
+      "leagues": [
+        "Germany U16 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Germany Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jungadler Mannheim U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jungadler Mannheim U19"
+      ],
+      "leagues": [
+        "DNL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Adler Mannheim"
+      ],
+      "leagues": [
+        "DEL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Örebro HUF U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Örebro HUF U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Örebro Län"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tranås AIF U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bridgeport Sound Tigers"
+      ],
+      "leagues": [
+        "AHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stalnye Lisy Magnitogorsk"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chelmet Chelyabinsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Belye Medvedi Chelyabinsk"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dizel Penza"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dizelist Penza"
+      ],
+      "leagues": [
+        "NMHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kapitan Stupino"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ryazan-VDV"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Sochi"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Moscow Region"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Torpedo Nizhny Novgorod"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Omskie Yastreby"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yastreby Omsk U18"
+      ],
+      "leagues": [
+        "MHL B"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yermak Angarsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sokol Krasnoyarsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Saryarka Karaganda"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sport"
+      ],
+      "leagues": [
+        "Liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sport U20"
+      ],
+      "leagues": [
+        "Jr. A SM-liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sport U20"
+      ],
+      "leagues": [
+        "U20 SM-liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Belarus U17"
+      ],
+      "leagues": [
+        "Belarus Vysshaya"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Prince Albert Raiders"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Prince Albert Raiders"
+      ],
+      "leagues": [
+        "Memorial Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga 15"
+      ],
+      "leagues": [
+        "Latvia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga 16"
+      ],
+      "leagues": [
+        "Latvia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga 16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga 17"
+      ],
+      "leagues": [
+        "Latvia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga 17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HS Riga"
+      ],
+      "leagues": [
+        "Latvia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Riga"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Mogo"
+      ],
+      "leagues": [
+        "Latvia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Trois-Rivières Lions"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Finland Selects U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dubuque Fighting Saints"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yermak Angarsk U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yermak Angarsk U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bars Kazan"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Irbis Kazan"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yastreby Omsk U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Izhstal Izhevsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Novokuznetsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Göteborg"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tingsryds AIF"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hammarö HC U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hammarö HC J20"
+      ],
+      "leagues": [
+        "J20 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Malungs IF"
+      ],
+      "leagues": [
+        "HockeyEttan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sioux Falls Stampede"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "UMass-Lowell"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Rheintal U15"
+      ],
+      "leagues": [
+        "U15-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Rheintal U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Rheintal II U15"
+      ],
+      "leagues": [
+        "U15-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC Küsnacht Lions U17"
+      ],
+      "leagues": [
+        "U17-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC Küsnacht Lions U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ZSC Lions U17"
+      ],
+      "leagues": [
+        "Elite Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC Küsnacht Lions U17"
+      ],
+      "leagues": [
+        "Top Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "GC Küsnacht Lions U15"
+      ],
+      "leagues": [
+        "Mini Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ottawa 67's"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MHK Spartak Moskva"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Khimik Voskresensk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Krefelder EV 1981 U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jungadler Mannheim U20"
+      ],
+      "leagues": [
+        "DNL U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Adler Mannheim"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Buldogi St. Petersburg U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Varyagi im. Morozova U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Varyagi im. Morozova U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Univ. of Connecticut"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Saint John Sea Dogs"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Saint John Sea Dogs"
+      ],
+      "leagues": [
+        "Memorial Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sollefteå HK J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sollefteå HK"
+      ],
+      "leagues": [
+        "HockeyEttan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Ådalen U16"
+      ],
+      "leagues": [
+        "U16 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sollefteå HK J18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MoDo Hockey J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MoDo Hockey J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MoDo Hockey J20"
+      ],
+      "leagues": [
+        "JCWC"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MoDo Hockey"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "MODO Hockey J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK U20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EC Bad Tölz U16"
+      ],
+      "leagues": [
+        "Schüler-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RB Hockey Academy U18"
+      ],
+      "leagues": [
+        "Czechia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "RB Hockey Akademie U19"
+      ],
+      "leagues": [
+        "Czechia U19"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC München"
+      ],
+      "leagues": [
+        "DEL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC München"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EC Salzburg"
+      ],
+      "leagues": [
+        "ICEHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Center Russian Selects"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Amurskie Tigry Khabarovsk"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kingston Frontenacs"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Allen Americans"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Häradsbygdens SS J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SDE HF U16 2"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SDE HF U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stockholm Nord"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pirati Chomutov U18"
+      ],
+      "leagues": [
+        "Czechia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pirati Chomutov U20"
+      ],
+      "leagues": [
+        "Czechia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pirati Chomutov U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "St. Louis AAA Blues 18U AAA"
+      ],
+      "leagues": [
+        "T1EHL 18U"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Topeka Pilots"
+      ],
+      "leagues": [
+        "NAHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "De Smet Jesuit High"
+      ],
+      "leagues": [
+        "USHS-MO"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ohio State Univ."
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Zuchwil U15"
+      ],
+      "leagues": [
+        "U15-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U15"
+      ],
+      "leagues": [
+        "U15-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tramelan U17"
+      ],
+      "leagues": [
+        "U17-Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U17"
+      ],
+      "leagues": [
+        "Elite Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Neuchâtel U17"
+      ],
+      "leagues": [
+        "Top Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U20"
+      ],
+      "leagues": [
+        "Elite Jr. A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Biel-Bienne"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Biel-Bienne"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK U16"
+      ],
+      "leagues": [
+        "U16 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK Ungdom U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "VIK Västerås HK U U16 3"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U18"
+      ],
+      "leagues": [
+        "J18 Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF J18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Finland Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Québec Remparts"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sweden Selects U12"
+      ],
+      "leagues": [
+        "WSI U12"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hanhals IF U16 3"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hovås HC U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hovås HC J18"
+      ],
+      "leagues": [
+        "J18 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sweden Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hovås HC U16 2"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IF Mölndal Hockey J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IF Mölndal Hockey U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ladia Togliatti"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "JoKP"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IPK"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dinamo-Olimpik Minsk"
+      ],
+      "leagues": [
+        "Belarus Vysshaya"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Belarus U18"
+      ],
+      "leagues": [
+        "Belarus2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Belarus U20"
+      ],
+      "leagues": [
+        "Belarus2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dinamo-Molodechno"
+      ],
+      "leagues": [
+        "Belarus"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Kitchener Rangers"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KeuPa HT"
+      ],
+      "leagues": [
+        "Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec B U16"
+      ],
+      "leagues": [
+        "Czechia U16 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KJT Haukat U18"
+      ],
+      "leagues": [
+        "U18 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KJT Haukat U16"
+      ],
+      "leagues": [
+        "U16 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Providence College"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sparta Sarpsborg U18"
+      ],
+      "leagues": [
+        "Norway U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sparta Sarpsborg U20"
+      ],
+      "leagues": [
+        "Norway U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sparta Sarpsborg U16"
+      ],
+      "leagues": [
+        "Norway U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sparta Sarpsborg"
+      ],
+      "leagues": [
+        "Norway"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sparta Sarpsborg U20"
+      ],
+      "leagues": [
+        "Norway U21"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IK Oskarshamn"
+      ],
+      "leagues": [
+        "SHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Olten U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Biel-Bienne Spirit U15"
+      ],
+      "leagues": [
+        "Mini Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Biel-Bienne Spirit U17"
+      ],
+      "leagues": [
+        "Novizen Elite"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Olten U17"
+      ],
+      "leagues": [
+        "Top Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Biel-Bienne Spirit U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Biel-Bienne U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "CSKA Moskva Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "CSKA Moskva Selects U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Toronto Metro Univ."
+      ],
+      "leagues": [
+        "USports"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Czech Knights"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Plzensky kraj U15"
+      ],
+      "leagues": [
+        "ODM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen U20"
+      ],
+      "leagues": [
+        "Czechia U19"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen U17"
+      ],
+      "leagues": [
+        "Czechia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen U20"
+      ],
+      "leagues": [
+        "DHL Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen B U20"
+      ],
+      "leagues": [
+        "Czechia U20 3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Klatovy"
+      ],
+      "leagues": [
+        "Czechia3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jokipojat U16"
+      ],
+      "leagues": [
+        "U16 SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jokipojat U18"
+      ],
+      "leagues": [
+        "U18 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EC-KAC U18"
+      ],
+      "leagues": [
+        "EBJL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EC-KAC II"
+      ],
+      "leagues": [
+        "AlpsHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EC-KAC II"
+      ],
+      "leagues": [
+        "Austria2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lokomotiv-2004 Yaroslavl U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Loko-76 Yaroslavl"
+      ],
+      "leagues": [
+        "NMHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Loko Yaroslavl"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Ustecky kraj U15"
+      ],
+      "leagues": [
+        "MMCR"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Piráti Chomutov U17"
+      ],
+      "leagues": [
+        "Czechia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Piráti Chomutov U20"
+      ],
+      "leagues": [
+        "DHL Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pirati Chomutov B U17"
+      ],
+      "leagues": [
+        "Czechia U17 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SK Trhači Kadaň"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Energie Karlovy Vary"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Energie Karlovy Vary U20"
+      ],
+      "leagues": [
+        "Czechia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södertälje SK U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södertälje SK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södertälje SK U16 3"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södermanland"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Russia Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dynamo Moskva Selects U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vityaz Podolsk Selects U12"
+      ],
+      "leagues": [
+        "WSI U12"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Omskie Krylia"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slovakia HMS Select"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Draci Liptovsky Mikulas U18"
+      ],
+      "leagues": [
+        "Slovakia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Slovakia U18"
+      ],
+      "leagues": [
+        "Slovakia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Nitra"
+      ],
+      "leagues": [
+        "Slovakia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Nitra U20"
+      ],
+      "leagues": [
+        "Slovakia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Levice"
+      ],
+      "leagues": [
+        "Slovakia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Huddinge IK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Södertälje SK J18"
+      ],
+      "leagues": [
+        "J18 Allsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slovakia Selects U12"
+      ],
+      "leagues": [
+        "WSI U12"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Slovakia Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Kosice U18"
+      ],
+      "leagues": [
+        "Slovakia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team North America U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Slavia Praha U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Slavia Praha U18"
+      ],
+      "leagues": [
+        "Czechia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Slavia Praha U20"
+      ],
+      "leagues": [
+        "Czechia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Benatky nad Jizerou"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec U20"
+      ],
+      "leagues": [
+        "Czechia U19"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec U20"
+      ],
+      "leagues": [
+        "DHL Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bili Tygri Liberec"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SaiPa"
+      ],
+      "leagues": [
+        "Liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Pelicans"
+      ],
+      "leagues": [
+        "Liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Nitra U18"
+      ],
+      "leagues": [
+        "Slovakia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Nitra U16"
+      ],
+      "leagues": [
+        "Slovakia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Slovakia U18"
+      ],
+      "leagues": [
+        "Slovakia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Nitra"
+      ],
+      "leagues": [
+        "Continental Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Västerås IK U16 2"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Järna SK J18 2"
+      ],
+      "leagues": [
+        "J18 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Järna SK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Järna SK J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Loko-Yunior Yaroslavl"
+      ],
+      "leagues": [
+        "NMHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Loko-76 Yaroslavl"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Wheeling Nailers"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Åker/Strängnäs U16"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hudiksvalls HC J18 2"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Hudiksvalls HC U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Linden Hockey"
+      ],
+      "leagues": [
+        "HockeyEttan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yuzhny Ural Orsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Meteor Tremosna U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Plzen U20"
+      ],
+      "leagues": [
+        "Czechia U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sherbrooke Phoenix"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Iowa Heartlanders"
+      ],
+      "leagues": [
+        "ECHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Pirati PW"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Latvia Selects U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Luleå HF U18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Sarnia Sting"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "North Bay Battalion"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Moravskoslezsky kraj U15"
+      ],
+      "leagues": [
+        "MMCR"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Bohumin"
+      ],
+      "leagues": [
+        "Czechia4"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Cape Breton Eagles"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AZ Havirov"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frederikshavn U17"
+      ],
+      "leagues": [
+        "Denmark U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Frederikshavn U20"
+      ],
+      "leagues": [
+        "Denmark U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HV71 J18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "YJK U16"
+      ],
+      "leagues": [
+        "U16 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Rheintal II U15"
+      ],
+      "leagues": [
+        "Mini A"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Swiss Eastern Selects"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "SC Rheintal U15"
+      ],
+      "leagues": [
+        "Mini Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Kloten U15"
+      ],
+      "leagues": [
+        "Mini Top"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Bülach U17"
+      ],
+      "leagues": [
+        "Top Novizen"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Kloten U17"
+      ],
+      "leagues": [
+        "U17-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Kloten U20"
+      ],
+      "leagues": [
+        "U20-Elit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Kloten"
+      ],
+      "leagues": [
+        "SL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "EHC Kloten"
+      ],
+      "leagues": [
+        "NL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stenungsund HF U16"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stenungsund HF J18"
+      ],
+      "leagues": [
+        "J18 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stenungsund HF U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Bohuslän/Dal"
+      ],
+      "leagues": [
+        "TV-Pucken"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stenungsund HF"
+      ],
+      "leagues": [
+        "Division 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yale Jr. Bulldogs 15U AAA"
+      ],
+      "leagues": [
+        "BEAST 15U"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "The Hill Academy U16 Prep"
+      ],
+      "leagues": [
+        "ECEL 16U"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "The Hill Academy U18 Prep"
+      ],
+      "leagues": [
+        "CSSHLE U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Yale Jr. Bulldogs 15U AAA"
+      ],
+      "leagues": [
+        "15U AAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "St. Andrew's College"
+      ],
+      "leagues": [
+        "CAHS"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Port Colborne Sailors"
+      ],
+      "leagues": [
+        "GOJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Penticton Vees"
+      ],
+      "leagues": [
+        "BCHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "St. Andrew's College"
+      ],
+      "leagues": [
+        "PHC"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Univ. of Massachusetts"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "UMass"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Limhamn HK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Limhamn HK J18"
+      ],
+      "leagues": [
+        "J18 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Brick Alberta"
+      ],
+      "leagues": [
+        "Brick Invitational"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Flemingsbergs IK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Flemingsbergs IK J18"
+      ],
+      "leagues": [
+        "J18 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Flemingsbergs IK"
+      ],
+      "leagues": [
+        "Division 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Flemingsbergs IK U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "AIK J18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK U18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK J18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rögle BK U18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Boston Univ."
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tukums U17"
+      ],
+      "leagues": [
+        "Latvia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Tukums U18"
+      ],
+      "leagues": [
+        "Latvia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Augsburger EV U18"
+      ],
+      "leagues": [
+        "Jugend-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Augsburger EV U20"
+      ],
+      "leagues": [
+        "Junioren-BL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Augsburger EV U19"
+      ],
+      "leagues": [
+        "DNL2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HK Riga"
+      ],
+      "leagues": [
+        "JCWC"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dinamo Riga"
+      ],
+      "leagues": [
+        "KHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Liepaja"
+      ],
+      "leagues": [
+        "Latvia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Litvinov"
+      ],
+      "leagues": [
+        "Czechia"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KOOVEE"
+      ],
+      "leagues": [
+        "Suomen Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Lokomotiv-2004 Yaroslavl U17"
+      ],
+      "leagues": [
+        "Russia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dynamo Minsk Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dynamo Minsk Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Belarus U18"
+      ],
+      "leagues": [
+        "Belarus Vysshaya"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Green Bay Gamblers"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Michigan State Univ."
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Norway Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vålerenga U16"
+      ],
+      "leagues": [
+        "Norway U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Norway Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vålerenga U18"
+      ],
+      "leagues": [
+        "Norway U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vålerenga U20"
+      ],
+      "leagues": [
+        "Norway U21"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vålerenga U20"
+      ],
+      "leagues": [
+        "Norway U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Vålerenga"
+      ],
+      "leagues": [
+        "Norway"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK J20"
+      ],
+      "leagues": [
+        "J20 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Mora IK J18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jukurit"
+      ],
+      "leagues": [
+        "Liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jukurit"
+      ],
+      "leagues": [
+        "Champions HL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Leningrad Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Spartak St. Petersburg U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Spartak St. Petersburg U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Shawinigan Cataractes"
+      ],
+      "leagues": [
+        "QMJHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "KKP U16"
+      ],
+      "leagues": [
+        "U16 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ProKhorkins Selects U13"
+      ],
+      "leagues": [
+        "WSI U13"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "ProKhorkins Selects U14"
+      ],
+      "leagues": [
+        "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Torpedo Nizhny Novgorod U16"
+      ],
+      "leagues": [
+        "Russia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Torpedo Nizhny Novgorod U18"
+      ],
+      "leagues": [
+        "Russia U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Chaika Nizhny Novgorod"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Torpedo-Gorky NN"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Des Moines Buccaneers"
+      ],
+      "leagues": [
+        "USHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "COR Zhlobin U18"
+      ],
+      "leagues": [
+        "Belarus U18"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Dinamo-Shinnik Bobruysk"
+      ],
+      "leagues": [
+        "MHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Zhlobin"
+      ],
+      "leagues": [
+        "Belarus"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U16"
+      ],
+      "leagues": [
+        "U16 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Baltu Vilki U17"
+      ],
+      "leagues": [
+        "Latvia U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U18"
+      ],
+      "leagues": [
+        "U18 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U19"
+      ],
+      "leagues": [
+        "U19 Suomi-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U20 Akatemia"
+      ],
+      "leagues": [
+        "U20 Suomi-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Karhu-Kissat U20"
+      ],
+      "leagues": [
+        "U20 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jukurit U18"
+      ],
+      "leagues": [
+        "U18 SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jukurit U20"
+      ],
+      "leagues": [
+        "U20 SM-sarja"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Jukurit U18"
+      ],
+      "leagues": [
+        "U18 Mestis"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IFK Täby HC U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IFK Täby HC U18"
+      ],
+      "leagues": [
+        "J18 Nationell"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IFK Täby HC U16"
+      ],
+      "leagues": [
+        "U16 SM"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "IFK Täby HC U18"
+      ],
+      "leagues": [
+        "J18 Region"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Stenungsund HF U16 2"
+      ],
+      "leagues": [
+        "U16 Div.2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Metallurg Zhlobin-2"
+      ],
+      "leagues": [
+        "Belarus Vysshaya"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    }
+  ]
+}

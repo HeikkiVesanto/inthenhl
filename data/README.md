@@ -1,5 +1,11 @@
 # Local ingestion data
 
+## Edit career club locations on GitHub
+
+Open the generated [unmapped clubs list](https://github.com/HeikkiVesanto/inthenhl/blob/main/data/unmapped_clubs.json) to see unresolved club and league pairs and the players affected. Edit the corresponding entry in [club_locations.json](https://github.com/HeikkiVesanto/inthenhl/edit/main/data/club_locations.json), leaving its `names` and `leagues` intact. Fill `city`, `coordinates` and `source` using a reliable public HTTPS source. Coordinates are decimal degrees in `[longitude, latitude]` order. A city point is acceptable when the venue is unknown; do not describe it as an arena. Verify the club and league refer to that location, especially for similarly named clubs and junior teams. Leave uncertain locations null.
+
+The build validates completed coordinates and sources, preserves existing entries, and adds blank entries for newly encountered unresolved club and league pairs. The unmapped list is generated; edit the registry instead. No geocoding service or Nominatim request is used.
+
 `arenas.json` contains manually maintained arena locations. `birthplaces.json` is a permanent cache keyed by normalized city, region, and birth country. Coordinates were matched from the GeoNames cities500 dataset (https://www.geonames.org/; CC BY 4.0); individual matches link to their GeoNames records. Ambiguous or unmatched names remain null. Enrich explicitly with `python scripts/ingest.py --geonames path/to/cities500.zip`; scheduled runs use the committed cache and make no geocoding requests.
 
 `player_overrides.json` stores sourced sporting nationality, injury status, and explicit exclusions. Check sources regularly: injury designations change. A bootstrap `player` must contain the complete contract fields and an IR/LTIR status. A source URL is required for every override. `roster_state.json` is internal last-good history, including North American players, and preserves missing players with unknown status. Public files include only international players.

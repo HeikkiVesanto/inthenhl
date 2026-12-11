@@ -47,6 +47,7 @@ export default function PlayerDetails({player: p, team, onClose}: {player: Playe
       <div><small>BORN</small><strong>{[p.birthCity, p.birthStateProvince, p.birthCountry].filter(Boolean).join(", ") || "Unavailable"}</strong></div>
       <div><small>HEIGHT / WEIGHT</small><strong>{p.profile?.heightCm != null ? `${p.profile.heightCm} cm` : "—"} / {p.profile?.weightKg != null ? `${p.profile.weightKg} kg` : "—"}</strong></div>
     </div>
+    <a className="journey-link" href={`/journey/?player=${p.id}`} target="_blank" rel="noopener noreferrer" aria-label={`Journey to the NHL for ${p.name} (opens in a new tab)`}>Journey to the NHL ↗</a>
     <details className="profile-section">
       <summary>More stats</summary>
       <p>{stats ? seasonLabel(stats.season) + " · " : ""}NHL regular season</p>

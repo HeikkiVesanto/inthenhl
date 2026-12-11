@@ -1,0 +1,76 @@
+import {useEffect, useMemo, useState} from "react";
+import type {Dataset} from "./model";
+import JourneyMap from "./JourneyMap";
+import {journeyStep, journeyStops} from "./journey";
+import {seasonRange} from "./profile";
+
+export default function JourneyApp() {
+  const [data, setData] = useState<Dataset | null>(null);
+  const [error, setError] = useState(false);
+  const [playerId, setPlayerId] = useState(() => Number(new URLSearchParams(location.search).get("player")));
+  const [requestedStep, setRequestedStep] = useState(() => new URLSearchParams(location.search).get("step"));
+  useEffect(() => {
+    const abort = new AbortController();
+    void fetch("/data/dataset.json", {signal: abort.signal}).then(response => {
+      if (!response.ok) throw Error("Dataset unavailable");
+      return response.json();
+    }).then((dataset: Dataset) => {if (dataset.schemaVersion !== 1 || !Array.isArray(dataset.players)) throw Error("Invalid dataset"); setData(dataset);})
+      .catch(e => {if (e.name !== "AbortError") setError(true);});
+    return () => abort.abort();
+  }, []);
+  useEffect(() => {
+    const restore = () => {const params = new URLSearchParams(location.search); setPlayerId(Number(params.get("player"))); setRequestedStep(params.get("step"));};
+    window.addEventListener("popstate", restore);
+    return () => window.removeEventListener("popstate", restore);
+  }, []);
+  const player = data?.players.find(p => p.id === playerId);
+  const stops = useMemo(() => player && data ? journeyStops(player, data.teams) : [], [player, data]);
+  const step = journeyStep(requestedStep, stops.length);
+  const stop = stops[step];
+  const changeStep = (next: number) => {
+    const index = journeyStep(String(next), stops.length);
+    setRequestedStep(String(index));
+    const params = new URLSearchParams(); params.set("player", String(playerId)); if (index) params.set("step", String(index));
+    history.replaceState(null, "", `/journey/?${params}`);
+  };
+  const mapped = stops.filter(s => s.coordinates).length;
+  const counter = stop ? `Stop ${step + 1} of ${stops.length}` : "";
+  return <div className="app journey-page">
+    <header className="header"><a className="wordmark" href="/">In The NHL</a><a className="about-link" href={player ? `/?country=${player.nationality}&player=${player.id}` : "/"}>Back to the player map</a></header>
+    <main className="journey-content">
+      <p className="kicker">JOURNEY TO THE NHL</p>
+      {error ? <div role="alert"><h1>The journey couldn’t be loaded.</h1><p>Please reload this page to try again.</p></div> : !data ? <p role="status">Loading the player’s journey…</p> : !player ? <>
+        <h1>Choose a player</h1><label htmlFor="journey-player">Player</label><select id="journey-player" value="" onChange={event => {setPlayerId(Number(event.target.value)); setRequestedStep(null); history.replaceState(null, "", `/journey/?player=${event.target.value}`);}}><option value="" disabled>Select a player</option>{[...data.players].sort((a,b) => a.name.localeCompare(b.name)).map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select>
+      </> : <>
+        <h1>{player.name}</h1>
+        <p className="journey-intro">From {player.birthCity || "their birthplace"} through their recorded clubs. Follow each stop with the arrows.</p>
+        <nav className="journey-navigation" aria-label="Journey steps">
+          <button disabled={step === 0} onClick={() => changeStep(step - 1)} aria-label="Previous journey stop">← Previous</button>
+          <div aria-live="polite"><small>{counter}</small><strong>{stop?.name}</strong>{stop && !stop.coordinates && <span className="journey-location-state">Location pending</span>}</div>
+          <button disabled={step === stops.length - 1} onClick={() => changeStep(step + 1)} aria-label="Next journey stop">Next →</button>
+        </nav>
+        <div className="journey-workspace">
+          <div className="journey-map-wrap"><JourneyMap key={player.id} stops={stops} step={step} onStep={changeStep} />
+            {(player.nationality === "RUS" || player.nationality === "BLR") && <div className="solidarity-banner journey-solidarity"><span className="ukraine-flag" role="img" aria-label="Flag of Ukraine" /><strong>Slava Ukraini!</strong></div>}
+          </div>
+          {stop && <section className="journey-stop" aria-label="Current journey stop">
+            <p className="kicker">{stop.league}</p><h2>{stop.name}</h2>
+            {stop.firstSeason && stop.lastSeason && <p>{seasonRange(stop.firstSeason, stop.lastSeason)} · {stop.seasons.length} {stop.seasons.length === 1 ? "season" : "seasons"}</p>}
+            {step === 0 ? <p>The NHL’s recorded birthplace, which may differ from where the player grew up.</p> : <>
+              <dl className="journey-stats">
+                {(player.position === "G" ? [["Games", stop.gamesPlayed], ["Wins", stop.wins], ["Shutouts", stop.shutouts]] : [["Games", stop.gamesPlayed], ["Goals", stop.goals], ["Assists", stop.assists], ["Points", stop.points]]).map(([label, value]) => <div key={String(label)}><dt>{label}</dt><dd>{value ?? "—"}</dd></div>)}
+              </dl>
+              <p className="journey-note">Recorded regular-season totals. A dash means a complete regular-season figure is unavailable for this stop.</p>
+            </>}
+            {stop.orderUncertain && <p className="journey-warning">This club overlaps another recorded club in the same season. The exact move order isn’t supplied.</p>}
+            {stop.coordinates ? <p className="journey-note">{stop.city}{step ? " · Club city reference point, not a historical arena location." : ""} {stop.source && <a href={stop.source} target="_blank" rel="noreferrer">Location source ↗</a>}</p> : <p className="journey-warning">Location not mapped yet. This stop stays in the journey; no connecting line is drawn across the gap.</p>}
+          </section>}
+        </div>
+        <p className="journey-note">{mapped} of {stops.length} stops mapped. Lines link adjacent recorded stops; they do not represent actual travel routes. Club history can be incomplete, and overlapping junior/senior or same-season teams may not form a single transfer sequence.</p>
+        {stops.length === 1 && <p>Club-by-club journey history is currently unavailable for this player.</p>}
+        <details className="journey-timeline"><summary>All journey stops ({stops.length})</summary><ol>{stops.map((s, index) => <li key={s.id}><button onClick={() => changeStep(index)} aria-current={index === step ? "step" : undefined}><span>{index}</span><div><strong>{s.name}</strong><small>{s.league}{s.firstSeason && s.lastSeason ? ` · ${seasonRange(s.firstSeason, s.lastSeason)} · ${s.seasons.length} ${s.seasons.length === 1 ? "season" : "seasons"}` : ""}{!s.coordinates ? " · Location pending" : ""}</small></div></button></li>)}</ol></details>
+        <p className="journey-note">History: NHL · City points: <a href="https://www.geonames.org/" target="_blank" rel="noreferrer">GeoNames</a> and linked club sources.</p>
+      </>}
+    </main>
+  </div>;
+}
