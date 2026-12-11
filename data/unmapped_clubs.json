@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "instructions": "Edit data/club_locations.json, not this generated list. Add a verified city, [longitude, latitude] and HTTPS source to the matching names and leagues entry.",
+  "instructions": "Editable club locations: fill city, coordinates as [longitude, latitude], and an HTTPS source here. Your entries, including resolved clubs and notes, are preserved. New missing clubs are appended automatically. These edits take priority over club_locations.json.",
   "count": 824,
   "clubs": [
     {
@@ -12867,5 +12867,6 @@
       "city": null,
       "source": null
     }
-  ]
+  ],
+  "unmappedCount": 824
 }

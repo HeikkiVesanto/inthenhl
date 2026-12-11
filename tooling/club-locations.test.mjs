@@ -48,3 +48,53 @@ test('rejects conflicting manual coordinates for the same normalized club and le
   r.locations.push({...r.locations[0], names: ['Karpat'], coordinates: [24, 64]});
   assert.throws(() => collectUnmapped(dataset(), r), /Conflicting coordinates/);
 });
+
+test('preserves edits to the club list after mapping, disappearance, and repeated refreshes', () => {
+  const edited = {schemaVersion: 1, clubs: [{name: 'Unknown', league: 'AHL', coordinates: [24.5, 65], city: 'Verified town', source: 'https://example.com/evidence', note: 'My research', players: []}]};
+  const result = collectUnmapped(dataset(), registry(), edited);
+  assert.equal(result.unmappedCount, 1);
+  assert.deepEqual(result.clubs.find(c => c.name === 'Unknown').coordinates, [24.5, 65]);
+  assert.equal(result.clubs.find(c => c.name === 'Unknown').note, 'My research');
+  assert.equal(result.clubs.find(c => c.name === 'Unknown').playerCount, 2);
+  const absent = collectUnmapped({teams: [], players: []}, registry(), result);
+  assert.equal(absent.clubs.find(c => c.name === 'Unknown').source, 'https://example.com/evidence');
+  assert.deepEqual(collectUnmapped({teams: [], players: []}, registry(), absent), absent);
+  assert.deepEqual(edited.clubs[0].players, []);
+});
+
+test('invalid edits fail before either file is rewritten', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'clubs-edits-'));
+  try {
+    await mkdir(join(root, 'data')); await mkdir(join(root, 'public/data'), {recursive: true});
+    const registryText = JSON.stringify(registry());
+    const editableText = JSON.stringify({clubs: [{name: 'Unknown', league: 'AHL', coordinates: [181, 1], city: 'Town', source: 'https://example.com'}]});
+    await writeFile(join(root, 'data/club_locations.json'), registryText);
+    await writeFile(join(root, 'data/unmapped_clubs.json'), editableText);
+    await writeFile(join(root, 'public/data/dataset.json'), JSON.stringify(dataset()));
+    await assert.rejects(generate(root), /coordinates/);
+    assert.equal(await readFile(join(root, 'data/club_locations.json'), 'utf8'), registryText);
+    assert.equal(await readFile(join(root, 'data/unmapped_clubs.json'), 'utf8'), editableText);
+  } finally { await rm(root, {recursive: true, force: true}); }
+});
+
+test('reads saved coordinate edits from unmapped_clubs.json on the next build', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'clubs-saved-'));
+  try {
+    await mkdir(join(root, 'data')); await mkdir(join(root, 'public/data'), {recursive: true});
+    await writeFile(join(root, 'data/club_locations.json'), JSON.stringify(registry()));
+    await writeFile(join(root, 'public/data/dataset.json'), JSON.stringify(dataset()));
+    await generate(root);
+    const path = join(root, 'data/unmapped_clubs.json');
+    const saved = JSON.parse(await readFile(path, 'utf8'));
+    Object.assign(saved.clubs.find(c => c.name === 'Unknown'), {coordinates: [25, 65], city: 'Manual city', source: 'https://example.com/manual', note: 'Keep my note'});
+    await writeFile(path, JSON.stringify(saved));
+    assert.equal(await generate(root), 1);
+    const after = await readFile(path, 'utf8');
+    const club = JSON.parse(after).clubs.find(c => c.name === 'Unknown');
+    assert.deepEqual(club.coordinates, [25, 65]);
+    assert.equal(club.city, 'Manual city');
+    assert.equal(club.note, 'Keep my note');
+    await generate(root);
+    assert.equal(await readFile(path, 'utf8'), after);
+  } finally { await rm(root, {recursive: true, force: true}); }
+});

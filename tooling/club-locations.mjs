@@ -25,17 +25,22 @@ export function validateRegistry(registry) {
   }
 }
 
-export function collectUnmapped(dataset, registry) {
+export function collectUnmapped(dataset, registry, previous = { clubs: [] }) {
   validateRegistry(registry);
+  if (!Array.isArray(previous.clubs)) throw new Error('Invalid editable clubs list');
+  const manualLocations = previous.clubs.map(club => ({ names: [club.name], leagues: [club.league], city: club.city, coordinates: club.coordinates, source: club.source }));
+  // Validate manual edits before writing either file. They take precedence over
+  // the seed registry, so a deliberate correction is not a registry conflict.
+  validateRegistry({ schemaVersion: 1, locations: manualLocations });
   const represented = new Set(), located = new Set();
-  for (const entry of registry.locations) for (const name of entry.names) for (const league of entry.leagues) {
+  for (const entry of [...registry.locations, ...manualLocations]) for (const name of entry.names) for (const league of entry.leagues) {
     const key = pairKey(name, league);
     represented.add(key);
     if (hasLocation(entry)) located.add(key);
   }
   const nhlNames = new Set((dataset.teams || []).map(team => clubKey(team.name)));
   nhlNames.add('montralcanadiens');
-  const pending = new Map();
+  const pending = new Map(), current = new Map();
   for (const player of dataset.players || []) {
     const career = player.career || {};
     const stops = Array.isArray(career.journey) ? career.journey : [...(career.nhlTeams || []).map(team => ({ ...team, league: 'NHL' })), ...(career.otherClubs || [])];
@@ -43,6 +48,8 @@ export function collectUnmapped(dataset, registry) {
       const { name, league } = stop;
       if (typeof name !== 'string' || !name.trim() || typeof league !== 'string' || !league.trim()) continue;
       const key = pairKey(name, league);
+      if (!current.has(key)) current.set(key, new Map());
+      current.get(key).set(player.id, { id: player.id, name: player.name });
       if (located.has(key) || (clubKey(league) === 'nhl' && nhlNames.has(clubKey(name)))) continue;
       if (!pending.has(key)) pending.set(key, { name, league, players: new Map() });
       pending.get(key).players.set(player.id, { id: player.id, name: player.name });
@@ -52,9 +59,22 @@ export function collectUnmapped(dataset, registry) {
       }
     }
   }
-  const clubs = [...pending.values()].map(({ name, league, players }) => ({ name, league, playerCount: players.size, players: [...players.values()].sort((a, b) => a.name.localeCompare(b.name) || a.id - b.id), coordinates: null, city: null, source: null }));
-  clubs.sort((a, b) => b.players.length - a.players.length || a.name.localeCompare(b.name) || a.league.localeCompare(b.league));
-  return { schemaVersion: 1, instructions: 'Edit data/club_locations.json, not this generated list. Add a verified city, [longitude, latitude] and HTTPS source to the matching names and leagues entry.', count: clubs.length, clubs };
+  const saved = new Map();
+  for (const club of previous.clubs) {
+    const key = pairKey(club.name, club.league);
+    if (saved.has(key)) throw new Error(`Duplicate editable club: ${club.name} / ${club.league}`);
+    saved.set(key, { ...club });
+  }
+  for (const { name, league } of pending.values()) {
+    const key = pairKey(name, league);
+    if (!saved.has(key)) saved.set(key, { name, league, coordinates: null, city: null, source: null });
+  }
+  const clubs = [...saved.entries()].map(([key, club]) => {
+    const players = current.get(key);
+    return players ? { ...club, playerCount: players.size, players: [...players.values()].sort((a, b) => a.name.localeCompare(b.name) || a.id - b.id) } : club;
+  });
+  clubs.sort((a, b) => (b.playerCount ?? b.players?.length ?? 0) - (a.playerCount ?? a.players?.length ?? 0) || a.name.localeCompare(b.name) || a.league.localeCompare(b.league));
+  return { ...previous, schemaVersion: 1, instructions: 'Editable club locations: fill city, coordinates as [longitude, latitude], and an HTTPS source here. Your entries, including resolved clubs and notes, are preserved. New missing clubs are appended automatically. These edits take priority over club_locations.json.', count: clubs.length, unmappedCount: pending.size, clubs };
 }
 
 async function writeIfChanged(path, value) {
@@ -68,10 +88,13 @@ export async function generate(root) {
   const registryPath = resolve(root, 'data/club_locations.json');
   const registry = JSON.parse(await readFile(registryPath, 'utf8'));
   const dataset = JSON.parse(await readFile(resolve(root, 'public/data/dataset.json'), 'utf8'));
-  const unmapped = collectUnmapped(dataset, registry);
+  const editablePath = resolve(root, 'data/unmapped_clubs.json');
+  let previous;
+  try { previous = JSON.parse(await readFile(editablePath, 'utf8')); } catch (error) { if (error.code !== 'ENOENT') throw error; }
+  const unmapped = collectUnmapped(dataset, registry, previous);
   await writeIfChanged(registryPath, registry);
-  await writeIfChanged(resolve(root, 'data/unmapped_clubs.json'), unmapped);
-  return unmapped.count;
+  await writeIfChanged(editablePath, unmapped);
+  return unmapped.unmappedCount;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

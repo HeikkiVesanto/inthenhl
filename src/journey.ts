@@ -1,5 +1,6 @@
 import type {Player, Team, JourneyRecord} from "./model";
 import registryData from "../data/club_locations.json";
+import editedClubs from "../data/unmapped_clubs.json";
 
 export interface ClubLocation {
   names: string[]; leagues: string[]; city: string | null; coordinates: [number, number] | null; source: string | null;
@@ -9,7 +10,10 @@ export interface JourneyStop extends Omit<JourneyRecord, "firstSeason" | "lastSe
   coordinates: [number, number] | null; city: string | null; source: string | null;
   precision: "birthplace" | "city" | null;
 }
-export const clubLocations = registryData.locations as ClubLocation[];
+export const clubLocations: ClubLocation[] = [
+  ...editedClubs.clubs.map(club => ({names: [club.name], leagues: [club.league], coordinates: club.coordinates as [number, number] | null, city: club.city, source: club.source})),
+  ...registryData.locations as ClubLocation[],
+];
 export function clubKey(name: string): string {
   return name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
