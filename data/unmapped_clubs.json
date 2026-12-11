@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "instructions": "Editable club locations: fill city, coordinates as [longitude, latitude], and an HTTPS source here. Your entries, including resolved clubs and notes, are preserved. New missing clubs are appended automatically. These edits take priority over club_locations.json.",
+  "instructions": "Edit data/club_locations.json, not this generated list. Add a verified city, [longitude, latitude] and HTTPS source to the matching names and leagues entry.",
   "count": 824,
   "clubs": [
     {
@@ -671,9 +671,9 @@
           "name": "Victor Eklund"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-73.186900, 41.173220],
+"city": "Bridgeport",
+"source": "https://mapcarta.com/W206485501"
     },
     {
       "name": "Coachella Valley Firebirds",
@@ -697,9 +697,9 @@
           "name": "Ville Ottavainen"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-116.338889, 33.779167],
+"city": "Thousand Palms",
+"source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
     },
     {
       "name": "Loko Yaroslavl",
@@ -723,9 +723,9 @@
           "name": "Sergei Murashov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [39.903576, 57.584503],
+"city": "Yaroslavl",
+"source": "https://superfan.ru/stadiums/europa/Russia/mfsk-lokomotiv/"
     },
     {
       "name": "Luleå HF J18",
@@ -749,9 +749,9 @@
           "name": "Sandis Vilmanis"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [22.148350, 65.597850],
+"city": "Luleå",
+"source": "https://stats.swehockey.se/Teams/Info/Contacts/8698"
     },
     {
       "name": "Omskie Yastreby",
@@ -775,9 +775,9 @@
           "name": "Ivan Miroshnichenko"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [73.305970, 55.018770],
+"city": "Omsk",
+"source": "https://superfan.ru/stadiums/europa/Russia/khokkeynaya-akademiya-avangard/"
     },
     {
       "name": "SKA-Varyagi St. Petersburg",
@@ -801,9 +801,9 @@
           "name": "Yaroslav Askarov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [30.469758, 59.923843],
+"city": "Saint Petersburg",
+"source": "https://www.eliteprospects.com/team/17611/ska-varyagi-st-petersburg"
     },
     {
       "name": "Södertälje SK",
@@ -827,9 +827,9 @@
           "name": "William Nylander"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [17.570000, 59.189220],
+"city": "Södertälje",
+"source": "https://fritidskartan.se/sodertalje/ishallar/scaniarinken/"
     },
     {
       "name": "Stockton Heat",
@@ -853,9 +853,9 @@
           "name": "Yan Kuznetsov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-121.295832, 37.955936],
+"city": "Stockton",
+"source": "https://www.eurohockey.com/arena/1650-stockton-arena.html"
     },
     {
       "name": "Syracuse",
@@ -879,9 +879,9 @@
           "name": "Vladislav Namestnikov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-76.148180, 43.044870],
+"city": "Syracuse",
+"source": "https://mapcarta.com/W200830231"
     },
     {
       "name": "Texas",
@@ -905,9 +905,9 @@
           "name": "Valeri Nichushkin"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-97.820200, 30.541400],
+"city": "Cedar Park",
+"source": "https://en.wikipedia.org/wiki/H-E-B_Center_at_Cedar_Park"
     },
     {
       "name": "Vityaz Podolsk U16",
@@ -931,9 +931,9 @@
           "name": "Vasily Podkolzin"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [37.515986, 55.420147],
+"city": "Podolsk",
+"source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
       "name": "Vityaz Podolsk U17",
@@ -957,9 +957,9 @@
           "name": "Vasily Podkolzin"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [37.515986, 55.420147],
+"city": "Podolsk",
+"source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
       "name": "Wilkes-Barre/Scranton Penguins",
@@ -983,9 +983,9 @@
           "name": "Ville Koivunen"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-75.848504, 41.240471],
+"city": "Wilkes-Barre Township",
+"source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
     },
     {
       "name": "AIK J18",
@@ -1005,9 +1005,9 @@
           "name": "Philip Broberg"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.007410, 59.374170],
+"city": "Solna",
+"source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "AIK J20",
@@ -1027,9 +1027,9 @@
           "name": "Philip Broberg"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.007410, 59.374170],
+"city": "Solna",
+"source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "AIK Jr.",
@@ -1049,9 +1049,9 @@
           "name": "Rickard Rakell"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [18.007410, 59.374170],
+"city": "Solna",
+"source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "BIK Karlskoga",
@@ -1071,9 +1071,9 @@
           "name": "Otto Stenberg"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [14.520300, 59.336700],
+"city": "Karlskoga",
+"source": "https://sport.com.info/stadiums/nobelhallen/"
     },
     {
       "name": "HK Riga",
@@ -1093,9 +1093,9 @@
           "name": "Uvis Balinskis"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [23.910070, 56.955280],
+"city": "Piņķi",
+"source": "https://mapcarta.com/W110795101"
     },
     {
       "name": "HK Sochi",
@@ -1115,9 +1115,9 @@
           "name": "Pyotr Kochetkov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [39.949933, 43.404478],
+"city": "Sochi",
+"source": "https://www.eurohockey.com/arena/1929-bolshoy-ice-dome-sochi.html"
     },
     {
       "name": "Houston",
@@ -1137,9 +1137,9 @@
           "name": "Mikael Granlund"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [-95.362230, 29.750740],
+"city": "Houston",
+"source": "https://mapcarta.com/21743820"
     },
     {
       "name": "HV 71",
@@ -1159,9 +1159,9 @@
           "name": "William Karlsson"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [14.232500, 57.786944],
+"city": "Jönköping",
+"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "name": "HV 71 Jr.",
@@ -1181,9 +1181,9 @@
           "name": "William Karlsson"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [14.232500, 57.786944],
+"city": "Jönköping",
+"source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "name": "Khimik Voskresensk",
@@ -12867,6 +12867,5 @@
       "city": null,
       "source": null
     }
-  ],
-  "unmappedCount": 824
+  ]
 }
