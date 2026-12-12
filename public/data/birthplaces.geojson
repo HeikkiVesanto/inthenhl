@@ -2622,20 +2622,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8482866,
-        "team": "SEA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.46816,
-          65.01236
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8482877,
         "team": "NYR"
       },
@@ -2672,20 +2658,6 @@
         "coordinates": [
           7.90329,
           47.34999
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8483436,
-        "team": "UTA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.61781,
-          55.75204
         ]
       }
     },
@@ -2896,20 +2868,6 @@
         "coordinates": [
           14.42076,
           50.08804
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8483668,
-        "team": "SEA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.46816,
-          65.01236
         ]
       }
     },
@@ -3224,20 +3182,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8484388,
-        "team": "UTA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.87368,
-          57.62987
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8484390,
         "team": "CHI"
       },
@@ -3456,6 +3400,20 @@
         "coordinates": [
           18.13333,
           59.23333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8485545,
+        "team": "DET"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.97113,
+          49.47181
         ]
       }
     },

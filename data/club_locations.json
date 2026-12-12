@@ -4183,6 +4183,17 @@
     },
     {
       "names": [
+        "HC Kopřivnice"
+      ],
+      "leagues": [
+        "Czechia3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "HC Kosice"
       ],
       "leagues": [
@@ -4435,6 +4446,61 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Plze%C5%88"
+    },
+    {
+      "names": [
+        "HC Prerov"
+      ],
+      "leagues": [
+        "Czechia2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Prerov U16"
+      ],
+      "leagues": [
+        "Czechia U16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Prerov U18"
+      ],
+      "leagues": [
+        "Czechia U18 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Prerov U20"
+      ],
+      "leagues": [
+        "Czechia U19"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "HC Prerov U20"
+      ],
+      "leagues": [
+        "Czechia U20 2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [

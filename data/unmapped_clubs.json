@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 832,
+  "count": 838,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -806,64 +806,6 @@
       "source": "https://mapcarta.com/W206485501"
     },
     {
-      "name": "Coachella Valley Firebirds",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8483668,
-          "name": "Nikke Kokko"
-        },
-        {
-          "id": 8484168,
-          "name": "Oscar Fisker Molgaard"
-        },
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        },
-        {
-          "id": 8482866,
-          "name": "Ville Ottavainen"
-        }
-      ],
-      "coordinates": [
-        -116.338889,
-        33.779167
-      ],
-      "city": "Thousand Palms",
-      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
-    },
-    {
-      "name": "Loko Yaroslavl",
-      "league": "MHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8484388,
-          "name": "Daniil But"
-        },
-        {
-          "id": 8484386,
-          "name": "Dmitri Simashev"
-        },
-        {
-          "id": 8483467,
-          "name": "Kirill Kudryavtsev"
-        },
-        {
-          "id": 8483703,
-          "name": "Sergei Murashov"
-        }
-      ],
-      "coordinates": [
-        39.903576,
-        57.584503
-      ],
-      "city": "Yaroslavl",
-      "source": "https://superfan.ru/stadiums/europa/Russia/mfsk-lokomotiv/"
-    },
-    {
       "name": "Luleå HF J18",
       "league": "J18 Allsvenskan",
       "playerCount": 4,
@@ -1373,28 +1315,6 @@
       "source": null
     },
     {
-      "name": "Krasnaya Armiya Moskva",
-      "league": "MHL",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8481014,
-          "name": "Alexander Romanov"
-        },
-        {
-          "id": 8483436,
-          "name": "Artem Duda"
-        },
-        {
-          "id": 8478009,
-          "name": "Ilya Sorokin"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Kuznetskie Medvedi",
       "league": "MHL",
       "playerCount": 3,
@@ -1417,26 +1337,29 @@
       "source": null
     },
     {
-      "name": "Loko-76 Yaroslavl",
+      "name": "Loko Yaroslavl",
       "league": "MHL",
       "playerCount": 3,
       "players": [
         {
-          "id": 8484388,
-          "name": "Daniil But"
-        },
-        {
           "id": 8484386,
           "name": "Dmitri Simashev"
+        },
+        {
+          "id": 8483467,
+          "name": "Kirill Kudryavtsev"
         },
         {
           "id": 8483703,
           "name": "Sergei Murashov"
         }
       ],
-      "coordinates": null,
-      "city": null,
-      "source": null
+      "coordinates": [
+        39.903576,
+        57.584503
+      ],
+      "city": "Yaroslavl",
+      "source": "https://superfan.ru/stadiums/europa/Russia/mfsk-lokomotiv/"
     },
     {
       "name": "Lokomotiv-2004 Yaroslavl U16",
@@ -2231,6 +2154,27 @@
       "source": null
     },
     {
+      "name": "Coachella Valley Firebirds",
+      "league": "AHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8484168,
+          "name": "Oscar Fisker Molgaard"
+        },
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
+        }
+      ],
+      "coordinates": [
+        -116.338889,
+        33.779167
+      ],
+      "city": "Thousand Palms",
+      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
+    },
+    {
       "name": "Corpus Christi IceRays",
       "league": "NAHL",
       "playerCount": 2,
@@ -2242,42 +2186,6 @@
         {
           "id": 8481477,
           "name": "Nico Sturm"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "CSKA Moskva Selects U14",
-      "league": "WSI U14",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483436,
-          "name": "Artem Duda"
-        },
-        {
-          "id": 8484234,
-          "name": "Aydar Suniev"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "CSKA Moskva Selects U15",
-      "league": "WSI U15",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483436,
-          "name": "Artem Duda"
-        },
-        {
-          "id": 8484234,
-          "name": "Aydar Suniev"
         }
       ],
       "coordinates": null,
@@ -2944,6 +2852,42 @@
         {
           "id": 8476999,
           "name": "Linus Ullmark"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Krasnaya Armiya Moskva",
+      "league": "MHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481014,
+          "name": "Alexander Romanov"
+        },
+        {
+          "id": 8478009,
+          "name": "Ilya Sorokin"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Loko-76 Yaroslavl",
+      "league": "MHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8484386,
+          "name": "Dmitri Simashev"
+        },
+        {
+          "id": 8483703,
+          "name": "Sergei Murashov"
         }
       ],
       "coordinates": null,
@@ -4168,24 +4112,6 @@
         {
           "id": 8477942,
           "name": "Kevin Fiala"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Zvezda Moskva",
-      "league": "VHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483436,
-          "name": "Artem Duda"
-        },
-        {
-          "id": 8478009,
-          "name": "Ilya Sorokin"
         }
       ],
       "coordinates": null,
@@ -5558,6 +5484,34 @@
         {
           "id": 8485594,
           "name": "Yegor Borikov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "CSKA Moskva Selects U14",
+      "league": "WSI U14",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484234,
+          "name": "Aydar Suniev"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "CSKA Moskva Selects U15",
+      "league": "WSI U15",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484234,
+          "name": "Aydar Suniev"
         }
       ],
       "coordinates": null,
@@ -7063,6 +7017,20 @@
       "source": null
     },
     {
+      "name": "HC Kopřivnice",
+      "league": "Czechia3",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
+    },
+    {
       "name": "HC Kosice",
       "league": "Slovakia",
       "playerCount": 1,
@@ -7243,6 +7211,76 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "HC Prerov",
+      "league": "Czechia2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
+    },
+    {
+      "name": "HC Prerov U16",
+      "league": "Czechia U16",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
+    },
+    {
+      "name": "HC Prerov U18",
+      "league": "Czechia U18 2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
+    },
+    {
+      "name": "HC Prerov U20",
+      "league": "Czechia U19",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
+    },
+    {
+      "name": "HC Prerov U20",
+      "league": "Czechia U20 2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8485545,
+          "name": "Michal Postava"
+        }
+      ]
     },
     {
       "name": "HC Slavia Praha U16",
@@ -13137,7 +13175,21 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Zvezda Moskva",
+      "league": "VHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8478009,
+          "name": "Ilya Sorokin"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
     }
   ],
-  "unmappedCount": 27
+  "unmappedCount": 33
 }

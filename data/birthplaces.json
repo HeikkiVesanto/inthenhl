@@ -3358,5 +3358,21 @@
     ],
     "source": "https://www.geonames.org/2653822",
     "method": "geonames-city"
+  },
+  "haverhill|ma|usa": {
+    "coordinates": [
+      -71.07728,
+      42.7762
+    ],
+    "source": "https://www.geonames.org/4939085",
+    "method": "geonames-city"
+  },
+  "valasske mezirici||cze": {
+    "coordinates": [
+      17.97113,
+      49.47181
+    ],
+    "source": "https://www.geonames.org/3063447",
+    "method": "geonames-city"
   }
 }
