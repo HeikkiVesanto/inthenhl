@@ -65,6 +65,7 @@ export interface Country {
   aliases: string[];
 }
 export interface Dataset {
+  archivedPlayers?: Player[];
   schemaVersion: number;
   updatedAt: string;
   season: number;

@@ -40,7 +40,7 @@ Coordinates are permanently cached in `data/birthplaces.json`; ambiguous/unresol
 
 The pipeline requires all 32 teams and all roster groups, rejects duplicate IDs and suspiciously short rosters, and obtains nationality from both skater and goalie bios. Source failures stop the run before publishing changes. `--check` fetches and validates without writing. Dataset timestamps change only when content changes; they describe the last material snapshot change, not the last successful background poll.
 
-IR/LTIR players stay associated with their NHL team when present or explicitly sourced. Missing previously known players remain visible with UNKNOWN status and a retention warning until a sourced resolution is entered. This deliberately creates a review queue: the public API is not a complete transaction or injury register. See [data coverage and licensing](docs/DATA.md).
+IR/LTIR players stay associated with their NHL team when present or explicitly sourced. Players absent from a complete roster move to No longer active with their last recorded stats and journey. Returning players rejoin the active map and stats tables. This deliberately creates a review queue: the public API is not a complete transaction or injury register. See [data coverage and licensing](docs/DATA.md).
 
 ## What is included
 

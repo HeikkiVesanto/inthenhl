@@ -290,6 +290,8 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
     teams = []
     players = {}
     previous = {p["id"]: p for p in old.get("players", [])}
+    archived = {p["id"]: p for p in old.get("archivedPlayers", [])}
+    known = {**archived, **previous}
     now = stamp()
     exclusions = overrides.get("exclusions", {})
     manual = overrides.get("players", {})
@@ -403,8 +405,8 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
             and k not in expired
             and ov.get("player")
             and (
-                pid not in previous
-                or previous[pid].get("team") == ov["player"].get("team")
+                pid not in known
+                or known[pid].get("team") == ov["player"].get("team")
             )
         ):
             p = dict(ov["player"])
@@ -419,11 +421,30 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
             if k in expired:
                 p["rosterStatus"] = "UNKNOWN"
             players[pid] = p
-    for pid, p in previous.items():
-        if pid not in players and str(pid) not in exclusions:
-            p = dict(p)
-            p.update(rosterStatus="UNKNOWN", rosterSource="retained")
+    # Keep a previously observed player active when a current injury source supports it.
+    for pid, prior in known.items():
+        k = str(pid)
+        ov = manual.get(k, {})
+        if (pid not in players and k not in exclusions and k not in expired
+                and ov.get("rosterStatus") in ("IR", "LTIR")
+                and (not ov.get("player") or ov["player"].get("team") == prior.get("team"))):
+            p = dict(prior)
+            p.update(rosterStatus=ov["rosterStatus"], rosterSource="override",
+                     overrideSource=ov["source"], lastSeen=now)
             players[pid] = p
+    for pid, p in previous.items():
+        if pid not in players:
+            if p.get("nationality") not in ("CAN", "USA"):
+                p = dict(p)
+                if pid in old.get("observedPlayerIds", []) and old.get("observedAt"):
+                    p["lastSeen"] = old["observedAt"]
+                archived[pid] = p
+            elif str(pid) not in exclusions:
+                p = dict(p)
+                p.update(rosterStatus="UNKNOWN", rosterSource="retained")
+                players[pid] = p
+    for pid in players:
+        archived.pop(pid, None)
     # Replace even retained or manually bootstrapped statistics with this season's feed.
     for pid, player in players.items():
         player["stats"] = (stats or {}).get(pid)
@@ -431,7 +452,7 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
     apply_birthplace_overrides(players.values(), place_overrides or {})
     # Exclusions only apply to absent players; a current NHL roster always wins.
     for pid, p in players.items():
-        prior = previous.get(pid)
+        prior = known.get(pid)
         if prior and {k: v for k, v in p.items() if k != "lastSeen"} == {
             k: v for k, v in prior.items() if k != "lastSeen"
         }:
@@ -456,7 +477,7 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
         "warnings": [
             "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",
             "Roster membership does not establish injury status or availability.",
-            "Players absent from current rosters are retained with unknown status.",
+            "International players absent from current rosters are archived unless supported by a current sourced inclusion.",
         ]
         + (
             [
@@ -472,12 +493,13 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
         "updatedAt": now,
         "season": next(iter(seasons)),
         "players": playerlist,
+        "archivedPlayers": sorted(archived.values(), key=lambda p: p["id"]),
         "teams": teams,
         "countries": countries,
         "quality": quality,
     }
-    if {k: v for k, v in dataset.items() if k != "updatedAt"} == {
-        k: v for k, v in old.items() if k != "updatedAt"
+    if {k: v for k, v in dataset.items() if k not in ("updatedAt", "observedAt", "observedPlayerIds")} == {
+        k: v for k, v in old.items() if k not in ("updatedAt", "observedAt", "observedPlayerIds")
     }:
         dataset["updatedAt"] = old["updatedAt"]
     return dataset
@@ -742,13 +764,15 @@ def career_from_landing(data, pid):
 def enrich_careers(state, old):
     players = [p for p in state["players"] if p["nationality"] not in ("CAN", "USA")]
     previous = {p["id"]: p for p in old.get("players", [])}
+    archived = {p["id"]: p for p in old.get("archivedPlayers", [])}
+    known = {**archived, **previous}
     def request(player):
         try:
             data = fetch("player/" + str(player["id"]) + "/landing")
             career = career_from_landing(data, player["id"])
             return career, data, False
         except (ValueError, TypeError, KeyError, subprocess.SubprocessError, OSError):
-            return previous.get(player["id"], {}).get("career"), None, True
+            return known.get(player["id"], {}).get("career"), None, True
     failures = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         for player, (career, landing, failed) in zip(players, pool.map(request, players)):
@@ -842,7 +866,7 @@ def main():
         stats,
     )
     enrich_careers(state, old)
-    previous_players = {p["id"]: p for p in old.get("players", [])}
+    previous_players = {p["id"]: p for p in old.get("archivedPlayers", []) + old.get("players", [])}
     for player in state["players"]:
         prior = previous_players.get(player["id"])
         if prior and {k: v for k, v in player.items() if k != "lastSeen"} == {k: v for k, v in prior.items() if k != "lastSeen"}:
@@ -851,11 +875,19 @@ def main():
         state["quality"]["warnings"].append(
             "Early-season nationality records include prior-season NHL bios where current-season bios are unavailable."
         )
-    if {k: v for k, v in state.items() if k != "updatedAt"} == {
-        k: v for k, v in old.items() if k != "updatedAt"
+    if {k: v for k, v in state.items() if k not in ("updatedAt", "observedAt", "observedPlayerIds")} == {
+        k: v for k, v in old.items() if k not in ("updatedAt", "observedAt", "observedPlayerIds")
     }:
         state["updatedAt"] = old["updatedAt"]
+    # Observation metadata is internal and must not churn public material timestamps.
+    state["observedAt"] = stamp()
+    state["observedPlayerIds"] = sorted(
+        p["id"] for code in codes for group in ("forwards", "defensemen", "goalies")
+        for p in feeds[code][group]
+    )
     dataset = dict(state)
+    dataset.pop("observedAt")
+    dataset.pop("observedPlayerIds")
     dataset["players"] = [
         p for p in state["players"] if p["nationality"] not in ("CAN", "USA")
     ]

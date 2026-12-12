@@ -88,7 +88,7 @@ class PipelineTests(unittest.TestCase):
             {},
         )
         self.assertEqual(
-            next(p for p in new["players"] if p["id"] == 14)["rosterStatus"], "UNKNOWN"
+            next(p for p in new["archivedPlayers"] if p["id"] == 14)["rosterStatus"], "UNKNOWN"
         )
         p = next(p for p in new["players"] if p["id"] == 0)
         self.assertEqual(
@@ -97,6 +97,33 @@ class PipelineTests(unittest.TestCase):
         )
         with self.assertRaises(ValueError):
             m.build(f, a, {"players": {"0": {"nationality": "SWE"}}}, old, {})
+
+    def test_archive_last_observation_and_return(self):
+        feeds, arenas = fixture()
+        old = m.build(feeds, arenas, {}, {}, {})
+        old["observedAt"] = "2026-12-10T00:00:00Z"
+        old["observedPlayerIds"] = [14]
+        original = copy.deepcopy(next(p for p in old["players"] if p["id"] == 14))
+        departed = feeds["T00"]["forwards"].pop()
+        feeds["T00"]["forwards"].append(dict(departed, id=99999))
+        result = m.build(feeds, arenas, {}, old, {})
+        archived = next(p for p in result["archivedPlayers"] if p["id"] == 14)
+        original["lastSeen"] = old["observedAt"]
+        self.assertEqual(archived, original)
+        self.assertEqual(m.build(feeds, arenas, {}, result, {}), result)
+        feeds["T00"]["forwards"][-1] = departed
+        returned = m.build(feeds, arenas, {}, result, {})
+        self.assertTrue(any(p["id"] == 14 for p in returned["players"]))
+        self.assertFalse(any(p["id"] == 14 for p in returned["archivedPlayers"]))
+
+    def test_sourced_injury_keeps_absent_player_active(self):
+        feeds, arenas = fixture()
+        old = m.build(feeds, arenas, {}, {}, {})
+        feeds["T00"]["forwards"][-1]["id"] = 99999
+        overrides = {"players": {"14": {"rosterStatus": "IR", "source": "https://example.org"}}}
+        result = m.build(feeds, arenas, overrides, old, {})
+        self.assertEqual(next(p for p in result["players"] if p["id"] == 14)["rosterStatus"], "IR")
+        self.assertFalse(any(p["id"] == 14 for p in result["archivedPlayers"]))
 
     def test_stats_nationality_and_override_precedence(self):
         f, a = fixture()
@@ -199,8 +226,8 @@ class PipelineTests(unittest.TestCase):
         players = {p["id"]: p for p in result["players"]}
         self.assertEqual(players[0]["stats"], current)
         self.assertIsNone(players[1]["stats"])
-        self.assertEqual(players[14]["rosterSource"], "retained")
-        self.assertIsNone(players[14]["stats"])
+        self.assertNotIn(14, players)
+        self.assertEqual(next(p for p in result["archivedPlayers"] if p["id"] == 14)["stats"]["season"], 20252026)
 
     def test_statistics_pagination_and_validation(self):
         class Result:
@@ -242,14 +269,14 @@ class PipelineTests(unittest.TestCase):
             "player": bootstrap,
         }
         result = m.build(f, a, {"players": {"0": override}}, traded, {})
-        result_player = next(p for p in result["players"] if p["id"] == 0)
+        result_player = next(p for p in result["archivedPlayers"] if p["id"] == 0)
         self.assertEqual(
             (
                 result_player["team"],
                 result_player["rosterStatus"],
                 result_player["rosterSource"],
             ),
-            ("T01", "UNKNOWN", "retained"),
+            ("T01", "UNKNOWN", "current-roster"),
         )
         override["validUntil"] = "2999-01-01"
         same = m.build(f, a, {"players": {"0": override}}, original, {})
@@ -258,7 +285,7 @@ class PipelineTests(unittest.TestCase):
         )
         still_traded = m.build(f, a, {"players": {"0": override}}, traded, {})
         self.assertEqual(
-            next(p for p in still_traded["players"] if p["id"] == 0)["team"], "T01"
+            next(p for p in still_traded["archivedPlayers"] if p["id"] == 0)["team"], "T01"
         )
         excluded = m.build(
             f,
@@ -304,7 +331,7 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(old["players"][0]["profile"], {"headshot": image, "heightCm": 191, "weightKg": 95, "birthDate": None, "shootsCatches": None, "draft": None})
         feeds["T00"]["forwards"][0]["id"] = 99999
         retained = m.build(feeds, arenas, {}, old, {})
-        self.assertEqual(next(p for p in retained["players"] if p["id"] == 0)["profile"], old["players"][0]["profile"])
+        self.assertEqual(next(p for p in retained["archivedPlayers"] if p["id"] == 0)["profile"], old["players"][0]["profile"])
         self.assertEqual(next(p for p in retained["players"] if p["id"] == 1)["profile"], {"headshot": None, "heightCm": None, "weightKg": None, "birthDate": None, "shootsCatches": None, "draft": None})
 
     def test_invalid_values_become_null(self):

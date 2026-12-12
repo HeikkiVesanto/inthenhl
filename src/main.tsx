@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import HockeyMap from "./Map";
 import PlayerDetails from "./PlayerDetails";
+import PlayerTables from "./PlayerTables";
 import {isDemoPath, siteProjection, type DemoProjection} from "./demo";
 const isDemo = isDemoPath(location.pathname);
 import {
@@ -21,7 +22,13 @@ import "@fontsource-variable/inter";
 import "./style.css";
 
 import {flagColors} from "./branding";
+const views = {map: "Map", stats: "Stats", archive: "No longer active"} as const;
+function currentTab() {
+  const tab = new URLSearchParams(location.search).get("tab");
+  return tab === "stats" || tab === "archive" ? tab : "map";
+}
 function App() {
+  const [tab, setTab] = useState<keyof typeof views>(currentTab);
   const [projection, setProjection] = useState<DemoProjection>(() => siteProjection(location.search, isDemo));
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState("");
@@ -53,6 +60,7 @@ function App() {
   useEffect(() => {
     if (filters) {
       const params = new URLSearchParams(queryFor(filters));
+      if (tab !== "map") params.set("tab", tab);
       if (isDemo || projection === "arctic") params.set("projection", projection);
       if (citySelection) params.set("city", citySelection);
       if (selected !== null) params.set("player", String(selected));
@@ -62,10 +70,11 @@ function App() {
         `${location.pathname}?${params}${location.hash}`,
       );
     }
-  }, [filters, selected, citySelection, projection]);
+  }, [filters, selected, citySelection, projection, tab]);
   useEffect(() => {
     if (!data) return;
     const restore = () => {
+      setTab(currentTab());
       setProjection(siteProjection(location.search, isDemo));
       setFilters(
         initialFilters(data.countries, location.hostname, location.search),
@@ -166,7 +175,6 @@ function App() {
       <span className="player-meta">
         {p.team}
         <small>
-          {p.rosterSource === "retained" ? "Last known team · " : ""}
           {p.position}
         </small>
       </span>
@@ -189,6 +197,15 @@ function App() {
       </header>
       <main>
         <section className="workspace">
+          <nav className="atlas-tabs" aria-label="Player views">
+            {(Object.keys(views) as (keyof typeof views)[]).map(view =>
+              <button key={view} aria-current={view === tab ? "page" : undefined}
+                onClick={() => {
+                  if (view === tab) return;
+                  history.pushState(null, "", location.href);
+                  setTab(view);
+                }}>{views[view]}</button>)}
+          </nav>
           {isDemo && <p className="demo-notice">Demo · Arctic map preview <a href="/">Back to the main site</a></p>}
           {stale && (
             <div className="stale" role="status">
@@ -196,6 +213,7 @@ function App() {
               available. Rosters may have changed since then.
             </div>
           )}
+          {tab !== "map" ? <PlayerTables key={tab} data={data} archived={tab === "archive"} initialCountry={filters.country} /> : <>
           <div className="toolbar">
             <div className="filter country-filter">
               <label htmlFor="country">NATIONALITY</label>
@@ -418,8 +436,7 @@ function App() {
             <div>
               <span className="kicker">ABOUT THE DATA</span>
               <p>
-                Roster information can change. Updated {dateLabel}; retained
-                players may have an unknown current status. Nationality follows
+                Roster information can change. Updated {dateLabel}. Nationality follows
                 sourced sporting records or NHL nationality data where
                 available; birth country is a labeled fallback.
               </p>
@@ -429,7 +446,7 @@ function App() {
               <p>
                 {data.quality.unmappedBirthplaces} birthplaces unmapped ·{" "}
                 {data.quality.unverifiedNationalities} nationalities unverified
-                · {data.quality.retainedPlayers} players retained
+                {" · "}{data.archivedPlayers?.length ?? 0} players archived
               </p>
               {data.quality.warnings.length > 0 && (
                 <>
@@ -451,6 +468,7 @@ function App() {
               )}
             </div>
           </div>
+          </>}
         </section>
       </main>
       <footer>

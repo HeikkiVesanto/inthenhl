@@ -24,7 +24,8 @@ export default function JourneyApp() {
     window.addEventListener("popstate", restore);
     return () => window.removeEventListener("popstate", restore);
   }, []);
-  const player = data?.players.find(p => p.id === playerId);
+  const archived = data?.archivedPlayers?.find(p => p.id === playerId);
+  const player = data?.players.find(p => p.id === playerId) ?? archived;
   const country = data?.countries.find(c => c.code === player?.nationality);
   const brand = country?.label || "Internationals";
   const home = country ? `https://${country.slug}.inthenhl.com/` : "/";
@@ -44,13 +45,14 @@ export default function JourneyApp() {
   const fallbackCount = stops.filter(s => s.fallbackFrom).length;
   const counter = stop ? `Stop ${step + 1} of ${stops.length}` : "";
   return <div className="app journey-page" style={{"--country-color": flagColors[player?.nationality || ""] || "#347b36"} as React.CSSProperties}>
-    <header className="header"><a className="wordmark" href={home} aria-label={`${brand} In The NHL home`}><span><span className="country-name">{brand} </span>In The NHL</span></a><a className="about-link" href={player ? `${home}?country=${player.nationality}&player=${player.id}` : home}>Back to the player map</a></header>
+    <header className="header"><a className="wordmark" href={home} aria-label={`${brand} In The NHL home`}><span><span className="country-name">{brand} </span>In The NHL</span></a><a className="about-link" href={archived ? `${home}?tab=archive` : player ? `${home}?country=${player.nationality}&player=${player.id}` : home}>{archived ? "Back to archive" : "Back to the player map"}</a></header>
     <main className="journey-content">
       <p className="kicker">JOURNEY TO THE NHL</p>
       {error ? <div role="alert"><h1>The journey couldn’t be loaded.</h1><p>Please reload this page to try again.</p></div> : !data ? <p role="status">Loading the player’s journey…</p> : !player ? <>
         <h1>Choose a player</h1><label htmlFor="journey-player">Player</label><select id="journey-player" value="" onChange={event => {setPlayerId(Number(event.target.value)); setRequestedStep(null); history.replaceState(null, "", `/journey/?player=${event.target.value}`);}}><option value="" disabled>Select a player</option>{[...data.players].sort((a,b) => a.name.localeCompare(b.name)).map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select>
       </> : <>
         <h1>{player.name}</h1>
+        {archived && <p>Archived journey · Last seen {archived.lastSeen.slice(0, 10)}</p>}
         <p className="journey-intro">From {player.birthCity || "their birthplace"} through their recorded clubs. Follow each stop with the arrows.</p>
 
         <div className="journey-workspace">
