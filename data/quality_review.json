@@ -46,9 +46,19 @@
   ],
   "retainedPlayers": [
     {
+      "playerId": 8482866,
+      "name": "Ville Ottavainen",
+      "lastKnownTeam": "SEA"
+    },
+    {
       "playerId": 8483436,
       "name": "Artem Duda",
       "lastKnownTeam": "UTA"
+    },
+    {
+      "playerId": 8483668,
+      "name": "Nikke Kokko",
+      "lastKnownTeam": "SEA"
     },
     {
       "playerId": 8484388,

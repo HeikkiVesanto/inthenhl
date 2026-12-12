@@ -1376,6 +1376,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8479423,
+        "team": "CGY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.08529,
+          51.05011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8479425,
         "team": "VAN"
       },

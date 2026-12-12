@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 831,
+  "count": 832,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -237,6 +237,43 @@
       "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
     },
     {
+      "name": "Calgary Wranglers",
+      "league": "AHL",
+      "playerCount": 6,
+      "players": [
+        {
+          "id": 8483609,
+          "name": "Adam Klapka"
+        },
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
+        {
+          "id": 8484234,
+          "name": "Aydar Suniev"
+        },
+        {
+          "id": 8481028,
+          "name": "Martin Pospisil"
+        },
+        {
+          "id": 8484860,
+          "name": "Matvei Gridin"
+        },
+        {
+          "id": 8482165,
+          "name": "Yan Kuznetsov"
+        }
+      ],
+      "coordinates": [
+        -114.051944,
+        51.0375
+      ],
+      "city": "Calgary",
+      "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
+    },
+    {
       "name": "Milwaukee",
       "league": "AHL",
       "playerCount": 6,
@@ -455,37 +492,37 @@
       "source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
-      "name": "Calgary Wranglers",
-      "league": "AHL",
+      "name": "AIK U18",
+      "league": "Swe-U18",
       "playerCount": 5,
       "players": [
         {
-          "id": 8483609,
-          "name": "Adam Klapka"
+          "id": 8479423,
+          "name": "Alex Nylander"
         },
         {
-          "id": 8484234,
-          "name": "Aydar Suniev"
+          "id": 8479407,
+          "name": "Jesper Bratt"
         },
         {
-          "id": 8481028,
-          "name": "Martin Pospisil"
+          "id": 8477406,
+          "name": "Mattias Janmark"
         },
         {
-          "id": 8484860,
-          "name": "Matvei Gridin"
+          "id": 8476459,
+          "name": "Mika Zibanejad"
         },
         {
-          "id": 8482165,
-          "name": "Yan Kuznetsov"
+          "id": 8476483,
+          "name": "Rickard Rakell"
         }
       ],
       "coordinates": [
-        -114.051944,
-        51.0375
+        18.00741,
+        59.37417
       ],
-      "city": "Calgary",
-      "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "HV71",
@@ -620,6 +657,39 @@
       "source": "https://mapcarta.com/W54243091"
     },
     {
+      "name": "Wilkes-Barre/Scranton Penguins",
+      "league": "AHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
+        {
+          "id": 8480842,
+          "name": "Filip Hallander"
+        },
+        {
+          "id": 8483703,
+          "name": "Sergei Murashov"
+        },
+        {
+          "id": 8476927,
+          "name": "Teddy Blueger"
+        },
+        {
+          "id": 8482758,
+          "name": "Ville Koivunen"
+        }
+      ],
+      "coordinates": [
+        -75.848504,
+        41.240471
+      ],
+      "city": "Wilkes-Barre Township",
+      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
+    },
+    {
       "name": "AIK J18",
       "league": "J18 Allsvenskan",
       "playerCount": 4,
@@ -649,10 +719,14 @@
       "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
-      "name": "AIK U18",
-      "league": "Swe-U18",
+      "name": "AIK Jr.",
+      "league": "Swe-Jr.",
       "playerCount": 4,
       "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
         {
           "id": 8479407,
           "name": "Jesper Bratt"
@@ -660,10 +734,6 @@
         {
           "id": 8477406,
           "name": "Mattias Janmark"
-        },
-        {
-          "id": 8476459,
-          "name": "Mika Zibanejad"
         },
         {
           "id": 8476483,
@@ -910,6 +980,32 @@
       "source": "https://fritidskartan.se/sodertalje/ishallar/scaniarinken/"
     },
     {
+      "name": "Sodertalje U18",
+      "league": "Swe-U18",
+      "playerCount": 4,
+      "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
+        {
+          "id": 8477956,
+          "name": "David Pastrnak"
+        },
+        {
+          "id": 8474578,
+          "name": "Erik Karlsson"
+        },
+        {
+          "id": 8477939,
+          "name": "William Nylander"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Stockton Heat",
       "league": "AHL",
       "playerCount": 4,
@@ -1055,35 +1151,6 @@
       "source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
-      "name": "Wilkes-Barre/Scranton Penguins",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8480842,
-          "name": "Filip Hallander"
-        },
-        {
-          "id": 8483703,
-          "name": "Sergei Murashov"
-        },
-        {
-          "id": 8476927,
-          "name": "Teddy Blueger"
-        },
-        {
-          "id": 8482758,
-          "name": "Ville Koivunen"
-        }
-      ],
-      "coordinates": [
-        -75.848504,
-        41.240471
-      ],
-      "city": "Wilkes-Barre Township",
-      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
-    },
-    {
       "name": "AIK J18",
       "league": "J18 Elit",
       "playerCount": 3,
@@ -1124,31 +1191,6 @@
         {
           "id": 8481598,
           "name": "Philip Broberg"
-        }
-      ],
-      "coordinates": [
-        18.00741,
-        59.37417
-      ],
-      "city": "Solna",
-      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
-    },
-    {
-      "name": "AIK Jr.",
-      "league": "Swe-Jr.",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8479407,
-          "name": "Jesper Bratt"
-        },
-        {
-          "id": 8477406,
-          "name": "Mattias Janmark"
-        },
-        {
-          "id": 8476483,
-          "name": "Rickard Rakell"
         }
       ],
       "coordinates": [
@@ -1771,6 +1813,28 @@
       "source": null
     },
     {
+      "name": "SDE U18",
+      "league": "Swe-U18",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
+        {
+          "id": 8477406,
+          "name": "Mattias Janmark"
+        },
+        {
+          "id": 8477939,
+          "name": "William Nylander"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Sioux City Musketeers",
       "league": "USHL",
       "playerCount": 3,
@@ -1839,28 +1903,6 @@
     {
       "name": "Sodertalje Jr.",
       "league": "Swe-Jr.",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8477956,
-          "name": "David Pastrnak"
-        },
-        {
-          "id": 8474578,
-          "name": "Erik Karlsson"
-        },
-        {
-          "id": 8477939,
-          "name": "William Nylander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Sodertalje U18",
-      "league": "Swe-U18",
       "playerCount": 3,
       "players": [
         {
@@ -2002,6 +2044,24 @@
         {
           "id": 8482116,
           "name": "Tim Stützle"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "AIK",
+      "league": "Sweden-2",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        },
+        {
+          "id": 8479407,
+          "name": "Jesper Bratt"
         }
       ],
       "coordinates": null,
@@ -3431,17 +3491,17 @@
       "source": null
     },
     {
-      "name": "SDE U18",
-      "league": "Swe-U18",
+      "name": "SDE HF U16",
+      "league": "U16 Div.1",
       "playerCount": 2,
       "players": [
         {
-          "id": 8477406,
-          "name": "Mattias Janmark"
+          "id": 8482482,
+          "name": "Adam Wilsby"
         },
         {
-          "id": 8477939,
-          "name": "William Nylander"
+          "id": 8479423,
+          "name": "Alex Nylander"
         }
       ],
       "coordinates": null,
@@ -4182,20 +4242,6 @@
         {
           "id": 8477406,
           "name": "Mattias Janmark"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "AIK",
-      "league": "Sweden-2",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8479407,
-          "name": "Jesper Bratt"
         }
       ],
       "coordinates": null,
@@ -9439,6 +9485,20 @@
       "source": null
     },
     {
+      "name": "Mississauga",
+      "league": "OHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8479423,
+          "name": "Alex Nylander"
+        }
+      ]
+    },
+    {
       "name": "MODO",
       "league": "Sweden-Q",
       "playerCount": 1,
@@ -10874,20 +10934,6 @@
         {
           "id": 8477406,
           "name": "Mattias Janmark"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "SDE HF U16",
-      "league": "U16 Div.1",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8482482,
-          "name": "Adam Wilsby"
         }
       ],
       "coordinates": null,
@@ -13093,5 +13139,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 26
+  "unmappedCount": 27
 }
