@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 838,
+  "count": 846,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -3489,6 +3489,24 @@
       "source": null
     },
     {
+      "name": "Slovakia K&B Stars",
+      "league": "QC Int PW",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8478416,
+          "name": "Erik Cernak"
+        },
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Södertälje SK U16",
       "league": "U16 Div.1",
       "playerCount": 2,
@@ -4565,6 +4583,34 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "AZ Havirov U16",
+      "league": "Czechia U16",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
+    },
+    {
+      "name": "AZ Havirov U18",
+      "league": "Czechia U18",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
     },
     {
       "name": "Bakersfield",
@@ -7645,6 +7691,48 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "HKM Zvolen",
+      "league": "Slovakia",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
+    },
+    {
+      "name": "HKM Zvolen U18",
+      "league": "Slovakia U18 2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
+    },
+    {
+      "name": "HKM Zvolen U20",
+      "league": "Slovakia U20",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
     },
     {
       "name": "Hokki",
@@ -11133,6 +11221,20 @@
       "source": null
     },
     {
+      "name": "SKLH Zdar nad Sazavou U20",
+      "league": "Czechia U19",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
+    },
+    {
       "name": "Slavia",
       "league": "CzRep",
       "playerCount": 1,
@@ -11182,20 +11284,6 @@
         {
           "id": 8476881,
           "name": "Tomas Hertl"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Slovakia K&B Stars",
-      "league": "QC Int PW",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8478416,
-          "name": "Erik Cernak"
         }
       ],
       "coordinates": null,
@@ -12253,6 +12341,20 @@
       "source": null
     },
     {
+      "name": "Utah Grizzlies",
+      "league": "ECHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
+    },
+    {
       "name": "Uzwil U15",
       "league": "Mini A",
       "playerCount": 1,
@@ -12643,6 +12745,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "VSK Technika Brno U16",
+      "league": "Czechia U16",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8484497,
+          "name": "Maros Jedlicka"
+        }
+      ]
     },
     {
       "name": "Wallisellen U15",
@@ -13191,5 +13307,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 33
+  "unmappedCount": 41
 }
