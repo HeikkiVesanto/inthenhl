@@ -43,22 +43,67 @@ function PlayerTable({players, goalie, archived, data}: {players: Player[]; goal
     {players.length ? <div className="table-scroll" tabIndex={0} role="region" aria-label={`${goalie ? "Goalies" : "Skaters"} table, scroll horizontally for more columns`}><table>
       <thead><tr>{columns.map(column => <th key={column.key} scope="col" aria-sort={sort.key === column.key ? sort.direction : undefined}><button type="button" title={column.title} onClick={() => changeSort(column.key)}>{column.label} <span aria-hidden="true">{sort.key === column.key ? (sort.direction === "ascending" ? "↑" : "↓") : "↕"}</span></button></th>)}</tr></thead>
       <tbody>{sorted.map(player => <tr key={player.id}>{columns.map(column => <td key={column.key}>{column.key === "name" ? <a href={`/journey/?player=${player.id}`} target="_blank" rel="noopener">{player.name}</a> : display(player, column.key, data)}</td>)}</tr>)}</tbody>
-    </table></div> : <p className="table-empty">No {goalie ? "goalies" : "skaters"} match the selected nationalities.</p>}
+    </table></div> : <p className="table-empty">No {goalie ? "goalies" : "skaters"} match the selected filters.</p>}
   </section>;
 }
+const fields = ["nationality", "team", "position"] as const;
+type Field = typeof fields[number];
+type Selections = Record<Field, string[]>;
+const labels = {nationality: "Nationalities", team: "Teams", position: "Positions"};
+const positions = {C: "Center", L: "Left wing", R: "Right wing", D: "Defense", G: "Goalie"};
+const emptyFilters: Selections = {nationality: [], team: [], position: []};
+
 export default function PlayerTables({data, archived, initialCountry}: {data: Dataset; archived: boolean; initialCountry: string}) {
-  const [selected, setSelected] = useState<string[]>((archived ? data.archivedPlayers : data.players)?.some(p => p.nationality === initialCountry) ? [initialCountry] : []);
   const source = archived ? (data.archivedPlayers ?? []) : data.players;
   const players = useMemo(() => source.filter(p => p.league === "NHL" && p.nationality !== "CAN" && p.nationality !== "USA"), [source]);
-  const countries = useMemo(() => {
+  const [selected, setSelected] = useState<Selections>(() => ({
+    ...emptyFilters, nationality: players.some(p => p.nationality === initialCountry) ? [initialCountry] : [],
+  }));
+  function matches(player: Player, skip?: Field) {
+    return fields.every(field => field === skip || !selected[field].length || selected[field].includes(player[field]));
+  }
+  const filtered = players.filter(p => matches(p));
+  function options(field: Field) {
+    // Count matches against the other filters so adding another option remains possible.
     const counts = new Map<string, number>();
-    players.forEach(p => counts.set(p.nationality, (counts.get(p.nationality) ?? 0) + 1));
-    return [...counts].map(([code, count]) => ({code, count, name: data.countries.find(c => c.code === code)?.name ?? code})).sort((a, b) => a.name.localeCompare(b.name));
-  }, [players, data.countries]);
-  const filtered = selected.length ? players.filter(p => selected.includes(p.nationality)) : players;
+    for (const player of players) {
+      const code = player[field];
+      counts.set(code, (counts.get(code) ?? 0) + Number(matches(player, field)));
+    }
+    return [...counts].map(([code, count]) => {
+      const name = field === "nationality" ? data.countries.find(c => c.code === code)?.name
+        : field === "team" ? data.teams.find(t => t.id === code)?.name : positions[code as Player["position"]];
+      return {code, count, name: name ?? code};
+    }).sort((a, b) => a.name.localeCompare(b.name));
+  }
+  function toggle(field: Field, code: string) {
+    setSelected(current => {
+      const values = current[field];
+      return {...current, [field]: values.includes(code) ? values.filter(v => v !== code) : [...values, code]};
+    });
+  }
   return <div className="player-tables">
     <div className="tables-heading"><div><p className="tables-kicker">IN THE NHL / {archived ? "ARCHIVE" : "PLAYERS"}</p><h2>{archived ? "No longer active" : "Internationals In The NHL"}</h2><p>{archived ? "Players previously recorded in our NHL roster snapshots. Absence from the current roster does not mean a player has retired." : `International NHL players in the ${seasonLabel(data.season)} season.`}</p></div></div>
-    <div className="tables-toolbar"><details className="table-country-filter" onBlur={e => {if (!e.currentTarget.contains(e.relatedTarget)) e.currentTarget.open = false;}} onKeyDown={e => {if (e.key === "Escape") e.currentTarget.open = false;}}><summary>Nationalities <span>{selected.length ? `${selected.length} selected` : "All"}</span></summary><div className="country-options"><button type="button" onClick={() => setSelected([])}>Show all nationalities</button>{countries.map(country => <label key={country.code}><input type="checkbox" checked={selected.includes(country.code)} onChange={() => setSelected(current => current.includes(country.code) ? current.filter(code => code !== country.code) : [...current, country.code])} /> <span>{country.name}</span> <small>{country.count}</small></label>)}</div></details><p aria-live="polite">{filtered.length} {filtered.length === 1 ? "player" : "players"}</p></div>
+    <div className="tables-toolbar">
+      {fields.map(field => <details key={field} className="table-filter" name="stats-filter"
+        onBlur={e => {if (window.matchMedia("(min-width: 901px)").matches && !e.currentTarget.contains(e.relatedTarget)) e.currentTarget.open = false;}}
+        onKeyDown={e => {if (e.key === "Escape") {e.currentTarget.open = false; e.currentTarget.querySelector("summary")?.focus();}}}>
+        <summary>{labels[field]} <span>{selected[field].length ? `${selected[field].length} selected` : "All"}</span></summary>
+        <div className="table-options">
+          <button type="button" onClick={() => setSelected(current => ({...current, [field]: []}))}>Show all {labels[field].toLowerCase()}</button>
+          {options(field).map(({code, name, count}) => <label key={code}>
+            <input type="checkbox" checked={selected[field].includes(code)} onChange={() => toggle(field, code)} />
+            <span>{name}</span><small>{count}</small>
+          </label>)}
+        </div>
+      </details>)}
+      <button type="button" className="reset-stats" disabled={!fields.some(field => selected[field].length)}
+        onClick={e => {
+          setSelected(emptyFilters);
+          e.currentTarget.closest(".tables-toolbar")?.querySelectorAll("details").forEach(menu => menu.open = false);
+        }}>Reset</button>
+      <p aria-live="polite">{filtered.length} {filtered.length === 1 ? "player" : "players"}</p>
+    </div>
     <p className="tables-note">{archived ? "Last seen is the date the player was last recorded in a roster snapshot. Statistics shown are from the saved snapshot." : "Statistics are NHL regular-season totals. A dash means data is unavailable."}</p>
     <PlayerTable players={filtered.filter(p => p.position !== "G")} goalie={false} archived={archived} data={data}/><PlayerTable players={filtered.filter(p => p.position === "G")} goalie archived={archived} data={data}/>
   </div>;
