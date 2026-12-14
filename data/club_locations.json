@@ -4210,9 +4210,13 @@
       "leagues": [
         "Czechia3"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Kopřivnice",
+      "coordinates": [
+        18.1448,
+        49.59947
+      ],
+      "source": "https://hc-koprivnice.cz/zakladni-informace",
+      "coordinateSource": "https://www.geonames.org/3073254/koprivnice.html"
     },
     {
       "names": [
@@ -4476,9 +4480,13 @@
       "leagues": [
         "Czechia2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Přerov",
+      "coordinates": [
+        17.4509,
+        49.45511
+      ],
+      "source": "https://www.czehockey.cz/club/detail/4",
+      "coordinateSource": "https://www.geonames.org/3067580/prerov.html"
     },
     {
       "names": [
@@ -4487,9 +4495,13 @@
       "leagues": [
         "Czechia U16"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Přerov",
+      "coordinates": [
+        17.4509,
+        49.45511
+      ],
+      "source": "https://www.czehockey.cz/club/detail/4",
+      "coordinateSource": "https://www.geonames.org/3067580/prerov.html"
     },
     {
       "names": [
@@ -4498,9 +4510,13 @@
       "leagues": [
         "Czechia U18 2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Přerov",
+      "coordinates": [
+        17.4509,
+        49.45511
+      ],
+      "source": "https://www.czehockey.cz/club/detail/4",
+      "coordinateSource": "https://www.geonames.org/3067580/prerov.html"
     },
     {
       "names": [
@@ -4509,9 +4525,13 @@
       "leagues": [
         "Czechia U19"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Přerov",
+      "coordinates": [
+        17.4509,
+        49.45511
+      ],
+      "source": "https://www.czehockey.cz/club/detail/4",
+      "coordinateSource": "https://www.geonames.org/3067580/prerov.html"
     },
     {
       "names": [
@@ -4520,9 +4540,13 @@
       "leagues": [
         "Czechia U20 2"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Přerov",
+      "coordinates": [
+        17.4509,
+        49.45511
+      ],
+      "source": "https://www.czehockey.cz/club/detail/4",
+      "coordinateSource": "https://www.geonames.org/3067580/prerov.html"
     },
     {
       "names": [
@@ -12839,9 +12863,13 @@
       "leagues": [
         "NCAA"
       ],
-      "city": null,
-      "coordinates": null,
-      "source": null
+      "city": "Ann Arbor",
+      "coordinates": [
+        -83.74088,
+        42.27756
+      ],
+      "source": "https://mgoblue.com/sports/2017/6/16/facilities-yost-arena-html",
+      "coordinateSource": "https://www.geonames.org/4984247/ann-arbor.html"
     },
     {
       "names": [
