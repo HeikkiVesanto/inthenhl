@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:05:00Z",
+  "updatedAt": "2026-12-14T09:27:46Z",
   "season": 20262027,
   "players": [
     {
@@ -2401,7 +2401,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "1990-06-01",
@@ -2445,7 +2445,7 @@
         "nhlSeasons": 16,
         "firstNhlSeason": 20112012,
         "totals": {
-          "gamesPlayed": 1062,
+          "gamesPlayed": 1063,
           "goals": 211,
           "assists": 603,
           "points": 814,
@@ -2670,7 +2670,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "1990-12-18",
@@ -2687,7 +2687,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 26,
+        "gamesPlayed": 27,
         "goals": 4,
         "assists": 2,
         "points": 6,
@@ -2700,12 +2700,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 30,
-        "shootingPct": 0.13333,
-        "plusMinus": 3,
+        "shots": 32,
+        "shootingPct": 0.125,
+        "plusMinus": 4,
         "penaltyMinutes": 4,
-        "pointsPerGame": 0.23076,
-        "timeOnIcePerGame": 934.8846,
+        "pointsPerGame": 0.22222,
+        "timeOnIcePerGame": 935.6296,
         "ppGoals": 1,
         "ppPoints": 1,
         "faceoffWinPct": 0.0
@@ -2714,7 +2714,7 @@
         "nhlSeasons": 18,
         "firstNhlSeason": 20092010,
         "totals": {
-          "gamesPlayed": 1190,
+          "gamesPlayed": 1191,
           "goals": 176,
           "assists": 641,
           "points": 817,
@@ -2889,7 +2889,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 1190,
+            "gamesPlayed": 1191,
             "goals": 176,
             "assists": 641,
             "points": 817,
@@ -5344,7 +5344,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current",
       "profile": {
         "birthDate": "1988-09-20",
@@ -5356,19 +5356,19 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 17,
+        "gamesPlayed": 18,
         "goals": 0,
         "assists": 0,
         "points": 0,
         "wins": 3,
-        "losses": 11,
+        "losses": 12,
         "otLosses": 3,
-        "gamesStarted": 17,
+        "gamesStarted": 18,
         "shutouts": 0,
-        "savePct": 0.87959,
-        "goalsAgainstAverage": 3.47143,
-        "saves": 431,
-        "shotsAgainst": 490,
+        "savePct": 0.88145,
+        "goalsAgainstAverage": 3.50768,
+        "saves": 461,
+        "shotsAgainst": 523,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -5383,14 +5383,14 @@
         "nhlSeasons": 17,
         "firstNhlSeason": 20102011,
         "totals": {
-          "gamesPlayed": 823,
+          "gamesPlayed": 824,
           "goals": 0,
           "assists": 15,
           "points": null,
           "wins": 459,
           "shutouts": 53,
-          "savePct": 0.911582,
-          "goalsAgainstAverage": 2.625613
+          "savePct": 0.911579,
+          "goalsAgainstAverage": 2.627464
         },
         "nhlTeams": [
           {
@@ -5649,14 +5649,14 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 17,
+            "gamesPlayed": 18,
             "goals": 0,
             "assists": 0,
             "points": null,
             "wins": 3,
             "shutouts": 0,
-            "savePct": 0.879592,
-            "goalsAgainstAverage": 3.471439,
+            "savePct": 0.881453,
+            "goalsAgainstAverage": 3.507687,
             "orderUncertain": false
           }
         ]
@@ -6097,7 +6097,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1991-12-13",
@@ -6114,10 +6114,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 3,
-        "goals": 0,
+        "gamesPlayed": 4,
+        "goals": 1,
         "assists": 2,
-        "points": 2,
+        "points": 3,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -6127,12 +6127,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 3,
-        "shootingPct": 0.0,
-        "plusMinus": -3,
+        "shots": 7,
+        "shootingPct": 0.14285,
+        "plusMinus": -2,
         "penaltyMinutes": 0,
-        "pointsPerGame": 0.66666,
-        "timeOnIcePerGame": 995.3333,
+        "pointsPerGame": 0.75,
+        "timeOnIcePerGame": 1027.75,
         "ppGoals": 0,
         "ppPoints": 1,
         "faceoffWinPct": 0.0
@@ -6141,10 +6141,10 @@
         "nhlSeasons": 15,
         "firstNhlSeason": 20122013,
         "totals": {
-          "gamesPlayed": 909,
-          "goals": 327,
+          "gamesPlayed": 910,
+          "goals": 328,
           "assists": 384,
-          "points": 711,
+          "points": 712,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -6447,10 +6447,10 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 3,
-            "goals": 0,
+            "gamesPlayed": 4,
+            "goals": 1,
             "assists": 2,
-            "points": 2,
+            "points": 3,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -6479,7 +6479,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "1992-02-26",
@@ -6496,7 +6496,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 33,
+        "gamesPlayed": 34,
         "goals": 9,
         "assists": 28,
         "points": 37,
@@ -6509,21 +6509,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 63,
-        "shootingPct": 0.14285,
-        "plusMinus": -1,
+        "shots": 64,
+        "shootingPct": 0.14062,
+        "plusMinus": -3,
         "penaltyMinutes": 6,
-        "pointsPerGame": 1.12121,
-        "timeOnIcePerGame": 1245.0909,
+        "pointsPerGame": 1.08823,
+        "timeOnIcePerGame": 1244.8823,
         "ppGoals": 6,
         "ppPoints": 16,
-        "faceoffWinPct": 0.483
+        "faceoffWinPct": 0.48275
       },
       "career": {
         "nhlSeasons": 15,
         "firstNhlSeason": 20122013,
         "totals": {
-          "gamesPlayed": 993,
+          "gamesPlayed": 994,
           "goals": 207,
           "assists": 481,
           "points": 688,
@@ -6936,7 +6936,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 91,
+            "gamesPlayed": 92,
             "goals": 28,
             "assists": 50,
             "points": 78,
@@ -7312,7 +7312,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "1991-11-25",
@@ -7338,10 +7338,10 @@
         "otLosses": 2,
         "gamesStarted": 13,
         "shutouts": 0,
-        "savePct": 0.89473,
+        "savePct": 0.895,
         "goalsAgainstAverage": 3.01039,
-        "saves": 357,
-        "shotsAgainst": 399,
+        "saves": 358,
+        "shotsAgainst": 400,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -7362,7 +7362,7 @@
           "points": null,
           "wins": 185,
           "shutouts": 22,
-          "savePct": 0.907617,
+          "savePct": 0.907625,
           "goalsAgainstAverage": 2.663212
         },
         "nhlTeams": [
@@ -9893,7 +9893,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "1992-11-12",
@@ -9937,7 +9937,7 @@
         "nhlSeasons": 16,
         "firstNhlSeason": 20112012,
         "totals": {
-          "gamesPlayed": 1042,
+          "gamesPlayed": 1043,
           "goals": 59,
           "assists": 211,
           "points": 270,
@@ -10165,7 +10165,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1993-04-18",
@@ -10182,10 +10182,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "goals": 10,
-        "assists": 17,
-        "points": 27,
+        "assists": 18,
+        "points": 28,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -10195,24 +10195,24 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 57,
-        "shootingPct": 0.17543,
-        "plusMinus": -10,
+        "shots": 60,
+        "shootingPct": 0.16666,
+        "plusMinus": -9,
         "penaltyMinutes": 10,
-        "pointsPerGame": 0.87096,
-        "timeOnIcePerGame": 1220.7419,
+        "pointsPerGame": 0.875,
+        "timeOnIcePerGame": 1219.9687,
         "ppGoals": 6,
         "ppPoints": 11,
-        "faceoffWinPct": 0.53191
+        "faceoffWinPct": 0.53932
       },
       "career": {
         "nhlSeasons": 16,
         "firstNhlSeason": 20112012,
         "totals": {
-          "gamesPlayed": 1042,
+          "gamesPlayed": 1043,
           "goals": 358,
-          "assists": 487,
-          "points": 845,
+          "assists": 488,
+          "points": 846,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -10455,10 +10455,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 761,
+            "gamesPlayed": 762,
             "goals": 294,
-            "assists": 400,
-            "points": 694,
+            "assists": 401,
+            "points": 695,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -12729,7 +12729,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "1994-01-05",
@@ -12746,7 +12746,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 26,
+        "gamesPlayed": 27,
         "goals": 1,
         "assists": 4,
         "points": 5,
@@ -12759,21 +12759,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 40,
-        "shootingPct": 0.025,
+        "shots": 42,
+        "shootingPct": 0.0238,
         "plusMinus": 1,
         "penaltyMinutes": 2,
-        "pointsPerGame": 0.1923,
-        "timeOnIcePerGame": 895.423,
+        "pointsPerGame": 0.18518,
+        "timeOnIcePerGame": 899.7777,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.51804
+        "faceoffWinPct": 0.52439
       },
       "career": {
         "nhlSeasons": 13,
         "firstNhlSeason": 20132014,
         "totals": {
-          "gamesPlayed": 870,
+          "gamesPlayed": 871,
           "goals": 101,
           "assists": 118,
           "points": 219,
@@ -12955,7 +12955,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 182,
+            "gamesPlayed": 183,
             "goals": 12,
             "assists": 19,
             "points": 31,
@@ -13817,7 +13817,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "1994-08-13",
@@ -13861,10 +13861,10 @@
         "nhlSeasons": 15,
         "firstNhlSeason": 20122013,
         "totals": {
-          "gamesPlayed": 894,
+          "gamesPlayed": 895,
           "goals": 370,
-          "assists": 422,
-          "points": 792,
+          "assists": 423,
+          "points": 793,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -15357,7 +15357,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current",
       "profile": {
         "birthDate": "1994-08-15",
@@ -15374,7 +15374,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 33,
+        "gamesPlayed": 34,
         "goals": 4,
         "assists": 3,
         "points": 7,
@@ -15387,21 +15387,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 39,
-        "shootingPct": 0.10256,
-        "plusMinus": -6,
+        "shots": 40,
+        "shootingPct": 0.1,
+        "plusMinus": -7,
         "penaltyMinutes": 13,
-        "pointsPerGame": 0.21212,
-        "timeOnIcePerGame": 789.6969,
+        "pointsPerGame": 0.20588,
+        "timeOnIcePerGame": 788.8235,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.52881
+        "faceoffWinPct": 0.52442
       },
       "career": {
         "nhlSeasons": 9,
         "firstNhlSeason": 20182019,
         "totals": {
-          "gamesPlayed": 486,
+          "gamesPlayed": 487,
           "goals": 62,
           "assists": 114,
           "points": 176,
@@ -15635,7 +15635,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 33,
+            "gamesPlayed": 34,
             "goals": 4,
             "assists": 3,
             "points": 7,
@@ -17094,7 +17094,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "1995-04-17",
@@ -17111,7 +17111,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 29,
+        "gamesPlayed": 30,
         "goals": 7,
         "assists": 10,
         "points": 17,
@@ -17126,19 +17126,19 @@
         "shotsAgainst": null,
         "shots": 41,
         "shootingPct": 0.17073,
-        "plusMinus": 6,
+        "plusMinus": 4,
         "penaltyMinutes": 12,
-        "pointsPerGame": 0.5862,
-        "timeOnIcePerGame": 1036.8275,
+        "pointsPerGame": 0.56666,
+        "timeOnIcePerGame": 1033.7333,
         "ppGoals": 1,
         "ppPoints": 5,
-        "faceoffWinPct": 0.40559
+        "faceoffWinPct": 0.40645
       },
       "career": {
         "nhlSeasons": 11,
         "firstNhlSeason": 20162017,
         "totals": {
-          "gamesPlayed": 703,
+          "gamesPlayed": 704,
           "goals": 209,
           "assists": 314,
           "points": 523,
@@ -17353,7 +17353,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 402,
+            "gamesPlayed": 403,
             "goals": 130,
             "assists": 198,
             "points": 328,
@@ -20326,7 +20326,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CBJ/current",
       "profile": {
         "birthDate": "1995-03-04",
@@ -20343,7 +20343,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 30,
+        "gamesPlayed": 31,
         "goals": 4,
         "assists": 11,
         "points": 15,
@@ -20356,12 +20356,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 46,
-        "shootingPct": 0.08695,
+        "shots": 47,
+        "shootingPct": 0.0851,
         "plusMinus": 0,
         "penaltyMinutes": 8,
-        "pointsPerGame": 0.5,
-        "timeOnIcePerGame": 1066.6666,
+        "pointsPerGame": 0.48387,
+        "timeOnIcePerGame": 1068.3548,
         "ppGoals": 0,
         "ppPoints": 2,
         "faceoffWinPct": 0.27272
@@ -20370,7 +20370,7 @@
         "nhlSeasons": 12,
         "firstNhlSeason": 20132014,
         "totals": {
-          "gamesPlayed": 657,
+          "gamesPlayed": 658,
           "goals": 158,
           "assists": 214,
           "points": 372,
@@ -20600,7 +20600,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 30,
+            "gamesPlayed": 31,
             "goals": 4,
             "assists": 11,
             "points": 15,
@@ -22207,7 +22207,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current",
       "profile": {
         "birthDate": "1996-05-01",
@@ -22225,7 +22225,7 @@
       "overrideSource": "https://www.nhl.com/news/william-nylander-status-for-sweden-at-milano-cortina",
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 33,
+        "gamesPlayed": 34,
         "goals": 12,
         "assists": 14,
         "points": 26,
@@ -22238,12 +22238,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 78,
-        "shootingPct": 0.15384,
-        "plusMinus": -7,
+        "shots": 81,
+        "shootingPct": 0.14814,
+        "plusMinus": -8,
         "penaltyMinutes": 6,
-        "pointsPerGame": 0.78787,
-        "timeOnIcePerGame": 1155.3333,
+        "pointsPerGame": 0.7647,
+        "timeOnIcePerGame": 1154.8235,
         "ppGoals": 4,
         "ppPoints": 9,
         "faceoffWinPct": 0.38235
@@ -22252,7 +22252,7 @@
         "nhlSeasons": 12,
         "firstNhlSeason": 20152016,
         "totals": {
-          "gamesPlayed": 783,
+          "gamesPlayed": 784,
           "goals": 304,
           "assists": 413,
           "points": 717,
@@ -22596,7 +22596,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 783,
+            "gamesPlayed": 784,
             "goals": 304,
             "assists": 413,
             "points": 717,
@@ -22628,7 +22628,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T11:19:02Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "1996-02-14",
@@ -22645,7 +22645,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 23,
+        "gamesPlayed": 24,
         "goals": 6,
         "assists": 16,
         "points": 22,
@@ -22658,21 +22658,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 53,
-        "shootingPct": 0.1132,
-        "plusMinus": 9,
+        "shots": 59,
+        "shootingPct": 0.10169,
+        "plusMinus": 10,
         "penaltyMinutes": 0,
-        "pointsPerGame": 0.95652,
-        "timeOnIcePerGame": 965.4782,
+        "pointsPerGame": 0.91666,
+        "timeOnIcePerGame": 969.6666,
         "ppGoals": 2,
         "ppPoints": 11,
-        "faceoffWinPct": 0.5
+        "faceoffWinPct": 0.45454
       },
       "career": {
         "nhlSeasons": 12,
         "firstNhlSeason": 20152016,
         "totals": {
-          "gamesPlayed": 779,
+          "gamesPlayed": 780,
           "goals": 257,
           "assists": 356,
           "points": 613,
@@ -22888,7 +22888,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 105,
+            "gamesPlayed": 106,
             "goals": 32,
             "assists": 61,
             "points": 93,
@@ -24705,7 +24705,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1996-05-08",
@@ -24722,7 +24722,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 32,
+        "gamesPlayed": 33,
         "goals": 1,
         "assists": 6,
         "points": 7,
@@ -24735,12 +24735,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 18,
-        "shootingPct": 0.05555,
-        "plusMinus": -6,
+        "shots": 19,
+        "shootingPct": 0.05263,
+        "plusMinus": -5,
         "penaltyMinutes": 19,
-        "pointsPerGame": 0.21875,
-        "timeOnIcePerGame": 1274.75,
+        "pointsPerGame": 0.21212,
+        "timeOnIcePerGame": 1282.6363,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -24749,7 +24749,7 @@
         "nhlSeasons": 10,
         "firstNhlSeason": 20172018,
         "totals": {
-          "gamesPlayed": 636,
+          "gamesPlayed": 637,
           "goals": 22,
           "assists": 165,
           "points": 187,
@@ -25065,7 +25065,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 32,
+            "gamesPlayed": 33,
             "goals": 1,
             "assists": 6,
             "points": 7,
@@ -25973,7 +25973,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "1995-02-06",
@@ -25990,19 +25990,19 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 12,
+        "gamesPlayed": 13,
         "goals": 0,
         "assists": 0,
         "points": 0,
-        "wins": 4,
+        "wins": 5,
         "losses": 5,
         "otLosses": 1,
-        "gamesStarted": 9,
+        "gamesStarted": 10,
         "shutouts": 0,
-        "savePct": 0.864,
-        "goalsAgainstAverage": 3.40387,
-        "saves": 216,
-        "shotsAgainst": 250,
+        "savePct": 0.86446,
+        "goalsAgainstAverage": 3.36712,
+        "saves": 236,
+        "shotsAgainst": 273,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -26017,14 +26017,14 @@
         "nhlSeasons": 7,
         "firstNhlSeason": 20202021,
         "totals": {
-          "gamesPlayed": 177,
+          "gamesPlayed": 178,
           "goals": 0,
           "assists": 1,
           "points": null,
-          "wins": 85,
+          "wins": 86,
           "shutouts": 7,
-          "savePct": 0.897688,
-          "goalsAgainstAverage": 3.092213
+          "savePct": 0.897559,
+          "goalsAgainstAverage": 3.091655
         },
         "nhlTeams": [
           {
@@ -26430,11 +26430,11 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 36,
+            "gamesPlayed": 37,
             "goals": 0,
             "assists": 0,
             "points": null,
-            "wins": 15,
+            "wins": 16,
             "shutouts": 0,
             "savePct": null,
             "goalsAgainstAverage": null,
@@ -29106,7 +29106,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current",
       "profile": {
         "birthDate": "1997-04-06",
@@ -29123,7 +29123,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 30,
+        "gamesPlayed": 31,
         "goals": 7,
         "assists": 16,
         "points": 23,
@@ -29138,19 +29138,19 @@
         "shotsAgainst": null,
         "shots": 52,
         "shootingPct": 0.13461,
-        "plusMinus": -2,
+        "plusMinus": -3,
         "penaltyMinutes": 10,
-        "pointsPerGame": 0.76666,
-        "timeOnIcePerGame": 1155.6,
+        "pointsPerGame": 0.74193,
+        "timeOnIcePerGame": 1153.9354,
         "ppGoals": 3,
         "ppPoints": 11,
-        "faceoffWinPct": 0.50782
+        "faceoffWinPct": 0.50869
       },
       "career": {
         "nhlSeasons": 12,
         "firstNhlSeason": 20152016,
         "totals": {
-          "gamesPlayed": 736,
+          "gamesPlayed": 737,
           "goals": 162,
           "assists": 268,
           "points": 430,
@@ -29467,7 +29467,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 350,
+            "gamesPlayed": 351,
             "goals": 93,
             "assists": 158,
             "points": 251,
@@ -29941,7 +29941,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "1997-05-28",
@@ -29958,10 +29958,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 22,
+        "gamesPlayed": 23,
         "goals": 0,
-        "assists": 9,
-        "points": 9,
+        "assists": 11,
+        "points": 11,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -29971,12 +29971,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 25,
+        "shots": 28,
         "shootingPct": 0.0,
-        "plusMinus": 10,
+        "plusMinus": 12,
         "penaltyMinutes": 10,
-        "pointsPerGame": 0.40909,
-        "timeOnIcePerGame": 1096.9545,
+        "pointsPerGame": 0.47826,
+        "timeOnIcePerGame": 1100.7391,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -29985,10 +29985,10 @@
         "nhlSeasons": 9,
         "firstNhlSeason": 20182019,
         "totals": {
-          "gamesPlayed": 524,
+          "gamesPlayed": 525,
           "goals": 26,
-          "assists": 103,
-          "points": 129,
+          "assists": 105,
+          "points": 131,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -30298,10 +30298,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 524,
+            "gamesPlayed": 525,
             "goals": 26,
-            "assists": 103,
-            "points": 129,
+            "assists": 105,
+            "points": 131,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -30674,7 +30674,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "1997-07-26",
@@ -30691,10 +30691,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "goals": 17,
-        "assists": 26,
-        "points": 43,
+        "assists": 27,
+        "points": 44,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -30704,24 +30704,24 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 84,
-        "shootingPct": 0.20238,
-        "plusMinus": 17,
+        "shots": 87,
+        "shootingPct": 0.1954,
+        "plusMinus": 18,
         "penaltyMinutes": 16,
-        "pointsPerGame": 1.38709,
-        "timeOnIcePerGame": 1186.4516,
+        "pointsPerGame": 1.375,
+        "timeOnIcePerGame": 1181.375,
         "ppGoals": 7,
         "ppPoints": 15,
-        "faceoffWinPct": 0.53537
+        "faceoffWinPct": 0.53658
       },
       "career": {
         "nhlSeasons": 11,
         "firstNhlSeason": 20162017,
         "totals": {
-          "gamesPlayed": 787,
+          "gamesPlayed": 788,
           "goals": 327,
-          "assists": 427,
-          "points": 754,
+          "assists": 428,
+          "points": 755,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -30936,10 +30936,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 787,
+            "gamesPlayed": 788,
             "goals": 327,
-            "assists": 427,
-            "points": 754,
+            "assists": 428,
+            "points": 755,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -32071,7 +32071,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CBJ/current",
       "profile": {
         "birthDate": "1997-01-13",
@@ -32088,7 +32088,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 19,
+        "gamesPlayed": 20,
         "goals": 2,
         "assists": 3,
         "points": 5,
@@ -32101,12 +32101,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 33,
-        "shootingPct": 0.0606,
+        "shots": 37,
+        "shootingPct": 0.05405,
         "plusMinus": -8,
         "penaltyMinutes": 8,
-        "pointsPerGame": 0.26315,
-        "timeOnIcePerGame": 1330.2105,
+        "pointsPerGame": 0.25,
+        "timeOnIcePerGame": 1333.7,
         "ppGoals": 1,
         "ppPoints": 2,
         "faceoffWinPct": null
@@ -32115,7 +32115,7 @@
         "nhlSeasons": 11,
         "firstNhlSeason": 20162017,
         "totals": {
-          "gamesPlayed": 797,
+          "gamesPlayed": 798,
           "goals": 88,
           "assists": 230,
           "points": 318,
@@ -32352,7 +32352,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 265,
+            "gamesPlayed": 266,
             "goals": 23,
             "assists": 78,
             "points": 101,
@@ -34908,7 +34908,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "1995-11-21",
@@ -34925,10 +34925,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 32,
+        "gamesPlayed": 33,
         "goals": 3,
-        "assists": 8,
-        "points": 11,
+        "assists": 9,
+        "points": 12,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -34940,10 +34940,10 @@
         "shotsAgainst": null,
         "shots": 48,
         "shootingPct": 0.0625,
-        "plusMinus": 3,
-        "penaltyMinutes": 12,
-        "pointsPerGame": 0.34375,
-        "timeOnIcePerGame": 1281.375,
+        "plusMinus": 4,
+        "penaltyMinutes": 14,
+        "pointsPerGame": 0.36363,
+        "timeOnIcePerGame": 1280.0303,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -34952,10 +34952,10 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 549,
+          "gamesPlayed": 550,
           "goals": 46,
-          "assists": 135,
-          "points": 181,
+          "assists": 136,
+          "points": 182,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -35215,10 +35215,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 114,
+            "gamesPlayed": 115,
             "goals": 17,
-            "assists": 29,
-            "points": 46,
+            "assists": 30,
+            "points": 47,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -43497,7 +43497,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "1999-06-25",
@@ -43514,7 +43514,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 23,
+        "gamesPlayed": 24,
         "goals": 0,
         "assists": 3,
         "points": 3,
@@ -43527,12 +43527,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 21,
+        "shots": 22,
         "shootingPct": 0.0,
-        "plusMinus": -6,
+        "plusMinus": -7,
         "penaltyMinutes": 0,
-        "pointsPerGame": 0.13043,
-        "timeOnIcePerGame": 751.2173,
+        "pointsPerGame": 0.125,
+        "timeOnIcePerGame": 749.375,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": 0.0
@@ -43541,7 +43541,7 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 347,
+          "gamesPlayed": 348,
           "goals": 34,
           "assists": 40,
           "points": 74,
@@ -43846,7 +43846,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 347,
+            "gamesPlayed": 348,
             "goals": 34,
             "assists": 40,
             "points": 74,
@@ -43878,7 +43878,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "1996-05-24",
@@ -43890,7 +43890,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 33,
+        "gamesPlayed": 34,
         "goals": 7,
         "assists": 6,
         "points": 13,
@@ -43903,21 +43903,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 43,
-        "shootingPct": 0.16279,
-        "plusMinus": -5,
+        "shots": 44,
+        "shootingPct": 0.15909,
+        "plusMinus": -6,
         "penaltyMinutes": 0,
-        "pointsPerGame": 0.39393,
-        "timeOnIcePerGame": 843.5151,
+        "pointsPerGame": 0.38235,
+        "timeOnIcePerGame": 839.0,
         "ppGoals": 1,
         "ppPoints": 1,
-        "faceoffWinPct": 0.48641
+        "faceoffWinPct": 0.48441
       },
       "career": {
         "nhlSeasons": 7,
         "firstNhlSeason": 20202021,
         "totals": {
-          "gamesPlayed": 461,
+          "gamesPlayed": 462,
           "goals": 102,
           "assists": 102,
           "points": 204,
@@ -44432,7 +44432,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 97,
+            "gamesPlayed": 98,
             "goals": 20,
             "assists": 22,
             "points": 42,
@@ -44848,7 +44848,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CBJ/current",
       "profile": {
         "birthDate": "1999-11-06",
@@ -44865,7 +44865,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 10,
+        "gamesPlayed": 11,
         "goals": 2,
         "assists": 0,
         "points": 2,
@@ -44880,19 +44880,19 @@
         "shotsAgainst": null,
         "shots": 5,
         "shootingPct": 0.4,
-        "plusMinus": 0,
+        "plusMinus": -1,
         "penaltyMinutes": 8,
-        "pointsPerGame": 0.2,
-        "timeOnIcePerGame": 467.0,
+        "pointsPerGame": 0.18181,
+        "timeOnIcePerGame": 479.2727,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.53571
+        "faceoffWinPct": 0.51612
       },
       "career": {
         "nhlSeasons": 9,
         "firstNhlSeason": 20182019,
         "totals": {
-          "gamesPlayed": 415,
+          "gamesPlayed": 416,
           "goals": 41,
           "assists": 57,
           "points": 98,
@@ -45167,7 +45167,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 78,
+            "gamesPlayed": 79,
             "goals": 6,
             "assists": 8,
             "points": 14,
@@ -45479,7 +45479,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "2000-03-26",
@@ -45496,10 +45496,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 29,
+        "gamesPlayed": 30,
         "goals": 15,
-        "assists": 11,
-        "points": 26,
+        "assists": 12,
+        "points": 27,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -45509,12 +45509,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 84,
-        "shootingPct": 0.17857,
-        "plusMinus": 14,
-        "penaltyMinutes": 23,
-        "pointsPerGame": 0.89655,
-        "timeOnIcePerGame": 1036.2413,
+        "shots": 85,
+        "shootingPct": 0.17647,
+        "plusMinus": 15,
+        "penaltyMinutes": 25,
+        "pointsPerGame": 0.9,
+        "timeOnIcePerGame": 1034.6666,
         "ppGoals": 7,
         "ppPoints": 11,
         "faceoffWinPct": 0.18181
@@ -45523,10 +45523,10 @@
         "nhlSeasons": 9,
         "firstNhlSeason": 20182019,
         "totals": {
-          "gamesPlayed": 586,
+          "gamesPlayed": 587,
           "goals": 197,
-          "assists": 263,
-          "points": 460,
+          "assists": 264,
+          "points": 461,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -45685,10 +45685,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 586,
+            "gamesPlayed": 587,
             "goals": 197,
-            "assists": 263,
-            "points": 460,
+            "assists": 264,
+            "points": 461,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -48170,7 +48170,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current",
       "profile": {
         "birthDate": "2000-07-21",
@@ -48187,7 +48187,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 21,
+        "gamesPlayed": 22,
         "goals": 6,
         "assists": 11,
         "points": 17,
@@ -48200,12 +48200,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 51,
-        "shootingPct": 0.11764,
-        "plusMinus": -3,
+        "shots": 52,
+        "shootingPct": 0.11538,
+        "plusMinus": -2,
         "penaltyMinutes": 8,
-        "pointsPerGame": 0.80952,
-        "timeOnIcePerGame": 1052.3809,
+        "pointsPerGame": 0.77272,
+        "timeOnIcePerGame": 1048.0,
         "ppGoals": 4,
         "ppPoints": 9,
         "faceoffWinPct": 0.2
@@ -48214,7 +48214,7 @@
         "nhlSeasons": 5,
         "firstNhlSeason": 20222023,
         "totals": {
-          "gamesPlayed": 313,
+          "gamesPlayed": 314,
           "goals": 108,
           "assists": 117,
           "points": 225,
@@ -48563,7 +48563,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 21,
+            "gamesPlayed": 22,
             "goals": 6,
             "assists": 11,
             "points": 17,
@@ -49468,7 +49468,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "2000-07-16",
@@ -49485,7 +49485,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 30,
+        "gamesPlayed": 31,
         "goals": 5,
         "assists": 8,
         "points": 13,
@@ -49500,10 +49500,10 @@
         "shotsAgainst": null,
         "shots": 42,
         "shootingPct": 0.11904,
-        "plusMinus": 0,
+        "plusMinus": -2,
         "penaltyMinutes": 10,
-        "pointsPerGame": 0.43333,
-        "timeOnIcePerGame": 838.1333,
+        "pointsPerGame": 0.41935,
+        "timeOnIcePerGame": 835.8064,
         "ppGoals": 1,
         "ppPoints": 3,
         "faceoffWinPct": 0.0
@@ -49512,7 +49512,7 @@
         "nhlSeasons": 5,
         "firstNhlSeason": 20222023,
         "totals": {
-          "gamesPlayed": 235,
+          "gamesPlayed": 236,
           "goals": 42,
           "assists": 51,
           "points": 93,
@@ -49841,7 +49841,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 66,
+            "gamesPlayed": 67,
             "goals": 11,
             "assists": 18,
             "points": 29,
@@ -52947,7 +52947,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "2000-12-20",
@@ -52992,7 +52992,7 @@
         "nhlSeasons": 7,
         "firstNhlSeason": 20202021,
         "totals": {
-          "gamesPlayed": 363,
+          "gamesPlayed": 364,
           "goals": 66,
           "assists": 66,
           "points": 132,
@@ -53663,7 +53663,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "2001-02-13",
@@ -53707,7 +53707,7 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 474,
+          "gamesPlayed": 475,
           "goals": 90,
           "assists": 130,
           "points": 220,
@@ -53927,7 +53927,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "2001-06-25",
@@ -53944,10 +53944,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 33,
+        "gamesPlayed": 34,
         "goals": 8,
-        "assists": 15,
-        "points": 23,
+        "assists": 16,
+        "points": 24,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -53957,12 +53957,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 62,
-        "shootingPct": 0.12903,
+        "shots": 64,
+        "shootingPct": 0.125,
         "plusMinus": 6,
-        "penaltyMinutes": 10,
-        "pointsPerGame": 0.69696,
-        "timeOnIcePerGame": 1509.9393,
+        "penaltyMinutes": 12,
+        "pointsPerGame": 0.70588,
+        "timeOnIcePerGame": 1504.0,
         "ppGoals": 1,
         "ppPoints": 9,
         "faceoffWinPct": null
@@ -53971,10 +53971,10 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 263,
+          "gamesPlayed": 264,
           "goals": 24,
-          "assists": 75,
-          "points": 99,
+          "assists": 76,
+          "points": 100,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -54396,10 +54396,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 182,
+            "gamesPlayed": 183,
             "goals": 22,
-            "assists": 64,
-            "points": 86,
+            "assists": 65,
+            "points": 87,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -55538,7 +55538,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "1999-06-25",
@@ -55555,19 +55555,19 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 18,
+        "gamesPlayed": 19,
         "goals": 0,
         "assists": 1,
         "points": 1,
-        "wins": 15,
+        "wins": 16,
         "losses": 2,
         "otLosses": 1,
-        "gamesStarted": 18,
+        "gamesStarted": 19,
         "shutouts": 3,
-        "savePct": 0.91327,
-        "goalsAgainstAverage": 1.78121,
-        "saves": 337,
-        "shotsAgainst": 369,
+        "savePct": 0.9145,
+        "goalsAgainstAverage": 1.74002,
+        "saves": 353,
+        "shotsAgainst": 386,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -55582,14 +55582,14 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 143,
+          "gamesPlayed": 144,
           "goals": 0,
           "assists": 4,
           "points": null,
-          "wins": 86,
+          "wins": 87,
           "shutouts": 14,
-          "savePct": 0.90548,
-          "goalsAgainstAverage": 2.368768
+          "savePct": 0.905655,
+          "goalsAgainstAverage": 2.358922
         },
         "nhlTeams": [
           {
@@ -55956,11 +55956,11 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 143,
+            "gamesPlayed": 144,
             "goals": 0,
             "assists": 4,
             "points": null,
-            "wins": 86,
+            "wins": 87,
             "shutouts": 14,
             "savePct": null,
             "goalsAgainstAverage": null,
@@ -56277,7 +56277,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "1994-10-10",
@@ -56289,10 +56289,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "goals": 7,
-        "assists": 4,
-        "points": 11,
+        "assists": 6,
+        "points": 13,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -56302,12 +56302,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 45,
-        "shootingPct": 0.15555,
-        "plusMinus": 0,
+        "shots": 48,
+        "shootingPct": 0.14583,
+        "plusMinus": 1,
         "penaltyMinutes": 10,
-        "pointsPerGame": 0.35483,
-        "timeOnIcePerGame": 929.387,
+        "pointsPerGame": 0.40625,
+        "timeOnIcePerGame": 936.1875,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": 1.0
@@ -56316,10 +56316,10 @@
         "nhlSeasons": 8,
         "firstNhlSeason": 20192020,
         "totals": {
-          "gamesPlayed": 458,
+          "gamesPlayed": 459,
           "goals": 105,
-          "assists": 107,
-          "points": 212,
+          "assists": 109,
+          "points": 214,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -56601,10 +56601,10 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 31,
+            "gamesPlayed": 32,
             "goals": 7,
-            "assists": 4,
-            "points": 11,
+            "assists": 6,
+            "points": 13,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -57732,6 +57732,421 @@
             "savePct": null,
             "goalsAgainstAverage": null,
             "orderUncertain": false
+          }
+        ]
+      }
+    },
+    {
+      "id": 8481707,
+      "name": "Erik Portillo",
+      "position": "G",
+      "number": 30,
+      "nationality": "SWE",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Gothenburg",
+      "birthCountry": "SWE",
+      "birthStateProvince": "",
+      "birthplace": [
+        11.96679,
+        57.70716
+      ],
+      "team": "PHI",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-14T09:27:46Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current",
+      "profile": {
+        "birthDate": "2000-09-03",
+        "shootsCatches": "L",
+        "draft": {
+          "year": 2019,
+          "round": 3,
+          "overallPick": 67,
+          "teamAbbrev": "BUF"
+        },
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8481707.png",
+        "heightCm": 198,
+        "weightKg": 99
+      },
+      "stats": null,
+      "career": {
+        "nhlSeasons": 1,
+        "firstNhlSeason": 20242025,
+        "totals": {
+          "gamesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "points": null,
+          "wins": 1,
+          "shutouts": 0,
+          "savePct": 0.965517,
+          "goalsAgainstAverage": 1.023599
+        },
+        "nhlTeams": [
+          {
+            "name": "Los Angeles Kings",
+            "firstSeason": 20242025,
+            "lastSeason": 20242025
+          }
+        ],
+        "otherClubs": [
+          {
+            "name": "Partille HK",
+            "league": "Division 3",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "Partille HK U16",
+            "league": "U16 Div.1",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "Frölunda HC U16",
+            "league": "U16 Region",
+            "firstSeason": 20152016,
+            "lastSeason": 20152016
+          },
+          {
+            "name": "Frölunda HC U16",
+            "league": "U16 SM",
+            "firstSeason": 20152016,
+            "lastSeason": 20152016
+          },
+          {
+            "name": "Frölunda HC J18",
+            "league": "J18 Region",
+            "firstSeason": 20152016,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "Frölunda HC J18",
+            "league": "J18 Nationell",
+            "firstSeason": 20162017,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "Frölunda HC U18",
+            "league": "J18 Allsvenskan",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "Frölunda HC U18",
+            "league": "J18 Elit",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "Frölunda HC J20",
+            "league": "J20 Nationell",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "Frölunda HC U20",
+            "league": "J20 SuperElit",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "Dubuque Fighting Saints",
+            "league": "USHL",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "Univ. of Michigan",
+            "league": "NCAA",
+            "firstSeason": 20202021,
+            "lastSeason": 20222023
+          },
+          {
+            "name": "Ontario Reign",
+            "league": "AHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20262027
+          }
+        ],
+        "journey": [
+          {
+            "id": "c3b4b5b7ddab77f6",
+            "name": "Partille HK",
+            "league": "Division 3",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 1,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": 0.905,
+            "goalsAgainstAverage": 4.39,
+            "orderUncertain": true
+          },
+          {
+            "id": "80c9dcd220bf3e50",
+            "name": "Partille HK U16",
+            "league": "U16 Div.1",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 18,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": 0.917,
+            "goalsAgainstAverage": 3.17,
+            "orderUncertain": true
+          },
+          {
+            "id": "300e67d11d3bb8f2",
+            "name": "Frölunda HC U16",
+            "league": "U16 SM",
+            "firstSeason": 20152016,
+            "lastSeason": 20152016,
+            "seasons": [
+              20152016
+            ],
+            "gamesPlayed": 7,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 4,
+            "shutouts": 0,
+            "savePct": 0.893,
+            "goalsAgainstAverage": 3.11,
+            "orderUncertain": true
+          },
+          {
+            "id": "39cac35e3588c9b2",
+            "name": "Frölunda HC U16",
+            "league": "U16 Region",
+            "firstSeason": 20152016,
+            "lastSeason": 20152016,
+            "seasons": [
+              20152016
+            ],
+            "gamesPlayed": 18,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 13,
+            "shutouts": 4,
+            "savePct": 0.935,
+            "goalsAgainstAverage": 1.71,
+            "orderUncertain": true
+          },
+          {
+            "id": "200303cc8a015185",
+            "name": "Frölunda HC J18",
+            "league": "J18 Region",
+            "firstSeason": 20152016,
+            "lastSeason": 20172018,
+            "seasons": [
+              20152016,
+              20162017,
+              20172018
+            ],
+            "gamesPlayed": 21,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 19,
+            "shutouts": 4,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "10a20746b2ba79d7",
+            "name": "Frölunda HC J18",
+            "league": "J18 Nationell",
+            "firstSeason": 20162017,
+            "lastSeason": 20172018,
+            "seasons": [
+              20162017,
+              20172018
+            ],
+            "gamesPlayed": 20,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 14,
+            "shutouts": 1,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "2d457e7246f312b4",
+            "name": "Frölunda HC U18",
+            "league": "J18 Elit",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 10,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 8,
+            "shutouts": 2,
+            "savePct": 0.931,
+            "goalsAgainstAverage": 2.41,
+            "orderUncertain": true
+          },
+          {
+            "id": "82be1f00372061f7",
+            "name": "Frölunda HC U18",
+            "league": "J18 Allsvenskan",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 11,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 6,
+            "shutouts": 0,
+            "savePct": 0.907,
+            "goalsAgainstAverage": 3.08,
+            "orderUncertain": true
+          },
+          {
+            "id": "c8aaec22279adbbe",
+            "name": "Frölunda HC U20",
+            "league": "J20 SuperElit",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019,
+            "seasons": [
+              20172018,
+              20182019
+            ],
+            "gamesPlayed": 28,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 23,
+            "shutouts": 4,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "59214d47e558074c",
+            "name": "Frölunda HC J20",
+            "league": "J20 Nationell",
+            "firstSeason": 20172018,
+            "lastSeason": 20182019,
+            "seasons": [
+              20172018,
+              20182019
+            ],
+            "gamesPlayed": 28,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 23,
+            "shutouts": 4,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e5ce57f728802660",
+            "name": "Dubuque Fighting Saints",
+            "league": "USHL",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 27,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 19,
+            "shutouts": 1,
+            "savePct": 0.915,
+            "goalsAgainstAverage": 2.11,
+            "orderUncertain": false
+          },
+          {
+            "id": "935cb9050a7a541d",
+            "name": "Univ. of Michigan",
+            "league": "NCAA",
+            "firstSeason": 20202021,
+            "lastSeason": 20222023,
+            "seasons": [
+              20202021,
+              20212022,
+              20222023
+            ],
+            "gamesPlayed": 87,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 60,
+            "shutouts": 3,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "562133bbb9e0d98a",
+            "name": "Los Angeles Kings",
+            "league": "NHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20242025,
+            "seasons": [
+              20242025
+            ],
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": null,
+            "wins": 1,
+            "shutouts": 0,
+            "savePct": 0.965517,
+            "goalsAgainstAverage": 1.0236,
+            "orderUncertain": true
+          },
+          {
+            "id": "75b2a8258112ebef",
+            "name": "Ontario Reign",
+            "league": "AHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20262027,
+            "seasons": [
+              20232024,
+              20242025,
+              20252026,
+              20262027
+            ],
+            "gamesPlayed": 101,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 62,
+            "shutouts": 3,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
           }
         ]
       }
@@ -59234,7 +59649,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "2000-10-12",
@@ -59278,7 +59693,7 @@
         "nhlSeasons": 4,
         "firstNhlSeason": 20232024,
         "totals": {
-          "gamesPlayed": 129,
+          "gamesPlayed": 130,
           "goals": 16,
           "assists": 8,
           "points": 24,
@@ -60812,7 +61227,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T10:04:45Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CAR/current",
       "profile": {
         "birthDate": "2001-10-02",
@@ -60829,7 +61244,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 12,
+        "gamesPlayed": 13,
         "goals": 3,
         "assists": 3,
         "points": 6,
@@ -60842,12 +61257,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 17,
-        "shootingPct": 0.17647,
-        "plusMinus": 4,
+        "shots": 18,
+        "shootingPct": 0.16666,
+        "plusMinus": 5,
         "penaltyMinutes": 11,
-        "pointsPerGame": 0.5,
-        "timeOnIcePerGame": 977.0,
+        "pointsPerGame": 0.46153,
+        "timeOnIcePerGame": 976.0769,
         "ppGoals": 1,
         "ppPoints": 1,
         "faceoffWinPct": null
@@ -60856,7 +61271,7 @@
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 93,
+          "gamesPlayed": 94,
           "goals": 14,
           "assists": 25,
           "points": 39,
@@ -63150,7 +63565,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T22:16:30Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current",
       "profile": {
         "birthDate": "2002-01-14",
@@ -63167,7 +63582,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "goals": 9,
         "assists": 16,
         "points": 25,
@@ -63180,12 +63595,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 67,
-        "shootingPct": 0.13432,
-        "plusMinus": 6,
+        "shots": 69,
+        "shootingPct": 0.13043,
+        "plusMinus": 4,
         "penaltyMinutes": 6,
-        "pointsPerGame": 0.80645,
-        "timeOnIcePerGame": 1061.8387,
+        "pointsPerGame": 0.78125,
+        "timeOnIcePerGame": 1051.9687,
         "ppGoals": 1,
         "ppPoints": 6,
         "faceoffWinPct": 0.125
@@ -63194,7 +63609,7 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 351,
+          "gamesPlayed": 352,
           "goals": 101,
           "assists": 121,
           "points": 222,
@@ -63474,7 +63889,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 31,
+            "gamesPlayed": 32,
             "goals": 9,
             "assists": 16,
             "points": 25,
@@ -63506,7 +63921,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-12T22:16:30Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current",
       "profile": {
         "birthDate": "2002-07-17",
@@ -63523,10 +63938,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
-        "goals": 4,
+        "gamesPlayed": 32,
+        "goals": 5,
         "assists": 4,
-        "points": 8,
+        "points": 9,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -63536,24 +63951,24 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 37,
-        "shootingPct": 0.1081,
+        "shots": 41,
+        "shootingPct": 0.12195,
         "plusMinus": 5,
         "penaltyMinutes": 2,
-        "pointsPerGame": 0.25806,
-        "timeOnIcePerGame": 850.8387,
+        "pointsPerGame": 0.28125,
+        "timeOnIcePerGame": 853.6562,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.42857
+        "faceoffWinPct": 0.40909
       },
       "career": {
         "nhlSeasons": 4,
         "firstNhlSeason": 20232024,
         "totals": {
-          "gamesPlayed": 199,
-          "goals": 25,
+          "gamesPlayed": 200,
+          "goals": 26,
           "assists": 32,
-          "points": 57,
+          "points": 58,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -63810,10 +64225,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 126,
-            "goals": 22,
+            "gamesPlayed": 127,
+            "goals": 23,
             "assists": 24,
-            "points": 46,
+            "points": 47,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -64408,7 +64823,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CBJ/current",
       "profile": {
         "birthDate": "2001-12-17",
@@ -64425,7 +64840,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 9,
+        "gamesPlayed": 10,
         "goals": 1,
         "assists": 2,
         "points": 3,
@@ -64442,8 +64857,8 @@
         "shootingPct": 0.11111,
         "plusMinus": 2,
         "penaltyMinutes": 0,
-        "pointsPerGame": 0.33333,
-        "timeOnIcePerGame": 562.5555,
+        "pointsPerGame": 0.3,
+        "timeOnIcePerGame": 551.0,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -64452,7 +64867,7 @@
         "nhlSeasons": 5,
         "firstNhlSeason": 20222023,
         "totals": {
-          "gamesPlayed": 80,
+          "gamesPlayed": 81,
           "goals": 6,
           "assists": 8,
           "points": 14,
@@ -64694,7 +65109,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 80,
+            "gamesPlayed": 81,
             "goals": 6,
             "assists": 8,
             "points": 14,
@@ -65462,7 +65877,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NSH/current",
       "profile": {
         "birthDate": "2000-08-07",
@@ -65506,10 +65921,10 @@
         "nhlSeasons": 3,
         "firstNhlSeason": 20242025,
         "totals": {
-          "gamesPlayed": 113,
+          "gamesPlayed": 114,
           "goals": 3,
-          "assists": 30,
-          "points": 33,
+          "assists": 32,
+          "points": 35,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -66252,6 +66667,263 @@
       }
     },
     {
+      "id": 8482515,
+      "name": "Artur Akhtyamov",
+      "position": "G",
+      "number": 70,
+      "nationality": "RUS",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Kazan",
+      "birthCountry": "RUS",
+      "birthStateProvince": "",
+      "birthplace": [
+        49.12214,
+        55.78874
+      ],
+      "team": "TOR",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-14T09:27:46Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current",
+      "profile": {
+        "birthDate": "2001-10-31",
+        "shootsCatches": "L",
+        "draft": {
+          "year": 2020,
+          "round": 4,
+          "overallPick": 106,
+          "teamAbbrev": "TOR"
+        },
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8482515.png",
+        "heightCm": 188,
+        "weightKg": 80
+      },
+      "stats": null,
+      "career": {
+        "nhlSeasons": 1,
+        "firstNhlSeason": 20252026,
+        "totals": {
+          "gamesPlayed": 3,
+          "goals": 0,
+          "assists": 0,
+          "points": null,
+          "wins": 0,
+          "shutouts": 0,
+          "savePct": 0.876543,
+          "goalsAgainstAverage": 5.238094
+        },
+        "nhlTeams": [
+          {
+            "name": "Toronto Maple Leafs",
+            "firstSeason": 20252026,
+            "lastSeason": 20252026
+          }
+        ],
+        "otherClubs": [
+          {
+            "name": "Ak Bars Kazan U18",
+            "league": "Russia U18",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "Irbis Kazan",
+            "league": "MHL",
+            "firstSeason": 20182019,
+            "lastSeason": 20212022
+          },
+          {
+            "name": "Bars Kazan",
+            "league": "VHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20212022
+          },
+          {
+            "name": "Ak Bars Kazan",
+            "league": "KHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20232024
+          },
+          {
+            "name": "Neftyanik Almetievsk",
+            "league": "VHL",
+            "firstSeason": 20222023,
+            "lastSeason": 20232024
+          },
+          {
+            "name": "Toronto Marlies",
+            "league": "AHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20262027
+          }
+        ],
+        "journey": [
+          {
+            "id": "93dd973e674d4b27",
+            "name": "Ak Bars Kazan U18",
+            "league": "Russia U18",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019,
+            "seasons": [
+              20182019
+            ],
+            "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "888157e08cc1193d",
+            "name": "Irbis Kazan",
+            "league": "MHL",
+            "firstSeason": 20182019,
+            "lastSeason": 20212022,
+            "seasons": [
+              20182019,
+              20192020,
+              20202021,
+              20212022
+            ],
+            "gamesPlayed": 112,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 56,
+            "shutouts": 15,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "b13ad1164d1588e0",
+            "name": "Ak Bars Kazan",
+            "league": "KHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20212022,
+            "seasons": [
+              20202021,
+              20212022
+            ],
+            "gamesPlayed": 4,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 0,
+            "shutouts": 0,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "95449281a45d5ad9",
+            "name": "Bars Kazan",
+            "league": "VHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20212022,
+            "seasons": [
+              20202021,
+              20212022
+            ],
+            "gamesPlayed": 52,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 14,
+            "shutouts": 2,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "37e28e129fb37019",
+            "name": "Neftyanik Almetievsk",
+            "league": "VHL",
+            "firstSeason": 20222023,
+            "lastSeason": 20232024,
+            "seasons": [
+              20222023,
+              20232024
+            ],
+            "gamesPlayed": 58,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 30,
+            "shutouts": 9,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "a69fd603b2c97e9c",
+            "name": "Ak Bars Kazan",
+            "league": "KHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20232024,
+            "seasons": [
+              20232024
+            ],
+            "gamesPlayed": 17,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 6,
+            "shutouts": 1,
+            "savePct": 0.921,
+            "goalsAgainstAverage": 2.51,
+            "orderUncertain": true
+          },
+          {
+            "id": "825f5727aaa7a286",
+            "name": "Toronto Maple Leafs",
+            "league": "NHL",
+            "firstSeason": 20252026,
+            "lastSeason": 20252026,
+            "seasons": [
+              20252026
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "points": null,
+            "wins": 0,
+            "shutouts": 0,
+            "savePct": 0.876543,
+            "goalsAgainstAverage": 5.238095,
+            "orderUncertain": true
+          },
+          {
+            "id": "c2b004b6edbb7c21",
+            "name": "Toronto Marlies",
+            "league": "AHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20262027,
+            "seasons": [
+              20242025,
+              20252026,
+              20262027
+            ],
+            "gamesPlayed": 76,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 38,
+            "shutouts": 4,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          }
+        ]
+      }
+    },
+    {
       "id": 8482655,
       "name": "J.J. Moser",
       "position": "D",
@@ -66270,7 +66942,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "2000-06-06",
@@ -66287,7 +66959,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 31,
+        "gamesPlayed": 32,
         "goals": 0,
         "assists": 1,
         "points": 1,
@@ -66303,9 +66975,9 @@
         "shots": 31,
         "shootingPct": 0.0,
         "plusMinus": 1,
-        "penaltyMinutes": 14,
-        "pointsPerGame": 0.03225,
-        "timeOnIcePerGame": 1137.5806,
+        "penaltyMinutes": 16,
+        "pointsPerGame": 0.03125,
+        "timeOnIcePerGame": 1139.125,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -66314,7 +66986,7 @@
         "nhlSeasons": 6,
         "firstNhlSeason": 20212022,
         "totals": {
-          "gamesPlayed": 369,
+          "gamesPlayed": 370,
           "goals": 25,
           "assists": 91,
           "points": 116,
@@ -66672,7 +67344,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 164,
+            "gamesPlayed": 165,
             "goals": 9,
             "assists": 35,
             "points": 44,
@@ -70309,289 +70981,6 @@
       }
     },
     {
-      "id": 8482783,
-      "name": "Aleksei Kolosov",
-      "position": "G",
-      "number": 35,
-      "nationality": "BLR",
-      "nationalityBasis": "birth-country",
-      "birthCity": "Minsk",
-      "birthCountry": "BLR",
-      "birthStateProvince": "",
-      "birthplace": [
-        27.56653,
-        53.90019
-      ],
-      "team": "PHI",
-      "league": "NHL",
-      "nhlAffiliate": null,
-      "rosterStatus": "UNKNOWN",
-      "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T12:06:29Z",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current",
-      "profile": {
-        "birthDate": "2002-01-04",
-        "shootsCatches": "L",
-        "draft": {
-          "year": 2021,
-          "round": 3,
-          "overallPick": 78,
-          "teamAbbrev": "PHI"
-        },
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
-        "heightCm": 185,
-        "weightKg": 84
-      },
-      "stats": null,
-      "career": {
-        "nhlSeasons": 2,
-        "firstNhlSeason": 20242025,
-        "totals": {
-          "gamesPlayed": 21,
-          "goals": 0,
-          "assists": 0,
-          "points": null,
-          "wins": 5,
-          "shutouts": 0,
-          "savePct": 0.863135,
-          "goalsAgainstAverage": 3.640158
-        },
-        "nhlTeams": [
-          {
-            "name": "Philadelphia Flyers",
-            "firstSeason": 20242025,
-            "lastSeason": 20252026
-          }
-        ],
-        "otherClubs": [
-          {
-            "name": "Dinamo-Olimpik Minsk",
-            "league": "Belarus Vysshaya",
-            "firstSeason": 20172018,
-            "lastSeason": 20192020
-          },
-          {
-            "name": "Team Belarus U17",
-            "league": "Belarus Vysshaya",
-            "firstSeason": 20182019,
-            "lastSeason": 20182019
-          },
-          {
-            "name": "Team Belarus U18",
-            "league": "Belarus2",
-            "firstSeason": 20182019,
-            "lastSeason": 20192020
-          },
-          {
-            "name": "Team Belarus U20",
-            "league": "Belarus2",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020
-          },
-          {
-            "name": "Dinamo-Molodechno",
-            "league": "Belarus",
-            "firstSeason": 20202021,
-            "lastSeason": 20212022
-          },
-          {
-            "name": "Dinamo Minsk",
-            "league": "KHL",
-            "firstSeason": 20202021,
-            "lastSeason": 20232024
-          },
-          {
-            "name": "Lehigh Valley Phantoms",
-            "league": "AHL",
-            "firstSeason": 20232024,
-            "lastSeason": 20262027
-          }
-        ],
-        "journey": [
-          {
-            "id": "e129f7eed6979485",
-            "name": "Dinamo-Olimpik Minsk",
-            "league": "Belarus Vysshaya",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018,
-            "seasons": [
-              20172018
-            ],
-            "gamesPlayed": 14,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": 1.85,
-            "orderUncertain": false
-          },
-          {
-            "id": "c8696d316e52823e",
-            "name": "Team Belarus U17",
-            "league": "Belarus Vysshaya",
-            "firstSeason": 20182019,
-            "lastSeason": 20182019,
-            "seasons": [
-              20182019
-            ],
-            "gamesPlayed": 11,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 10,
-            "shutouts": 1,
-            "savePct": null,
-            "goalsAgainstAverage": 1.97,
-            "orderUncertain": true
-          },
-          {
-            "id": "58c87b7e4195c806",
-            "name": "Team Belarus U18",
-            "league": "Belarus2",
-            "firstSeason": 20182019,
-            "lastSeason": 20192020,
-            "seasons": [
-              20182019,
-              20192020
-            ],
-            "gamesPlayed": 39,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 22,
-            "shutouts": 1,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "d92035fb6e5bd7fd",
-            "name": "Team Belarus U20",
-            "league": "Belarus2",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 13,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 6,
-            "shutouts": 2,
-            "savePct": 0.939,
-            "goalsAgainstAverage": 2.1,
-            "orderUncertain": true
-          },
-          {
-            "id": "765150d4567f96b3",
-            "name": "Dinamo-Olimpik Minsk",
-            "league": "Belarus Vysshaya",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": null,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "39d4fadfd1f71f2b",
-            "name": "Dinamo-Molodechno",
-            "league": "Belarus",
-            "firstSeason": 20202021,
-            "lastSeason": 20212022,
-            "seasons": [
-              20202021,
-              20212022
-            ],
-            "gamesPlayed": null,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "ba8122e20c5bb102",
-            "name": "Dinamo Minsk",
-            "league": "KHL",
-            "firstSeason": 20202021,
-            "lastSeason": 20232024,
-            "seasons": [
-              20202021,
-              20212022,
-              20222023,
-              20232024
-            ],
-            "gamesPlayed": 120,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 49,
-            "shutouts": 6,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "d65d2db49b1c9484",
-            "name": "Philadelphia Flyers",
-            "league": "NHL",
-            "firstSeason": 20242025,
-            "lastSeason": 20252026,
-            "seasons": [
-              20242025,
-              20252026
-            ],
-            "gamesPlayed": 21,
-            "goals": 0,
-            "assists": 0,
-            "points": null,
-            "wins": 5,
-            "shutouts": 0,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "364dbf9321f068c5",
-            "name": "Lehigh Valley Phantoms",
-            "league": "AHL",
-            "firstSeason": 20232024,
-            "lastSeason": 20262027,
-            "seasons": [
-              20232024,
-              20242025,
-              20252026,
-              20262027
-            ],
-            "gamesPlayed": 66,
-            "goals": null,
-            "assists": null,
-            "points": null,
-            "wins": 24,
-            "shutouts": 4,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          }
-        ]
-      }
-    },
-    {
       "id": 8482877,
       "name": "Jaroslav Chmelar",
       "position": "R",
@@ -70610,7 +70999,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current",
       "profile": {
         "birthDate": "2003-07-20",
@@ -70627,7 +71016,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 24,
+        "gamesPlayed": 25,
         "goals": 2,
         "assists": 2,
         "points": 4,
@@ -70640,12 +71029,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 20,
-        "shootingPct": 0.1,
+        "shots": 22,
+        "shootingPct": 0.0909,
         "plusMinus": -5,
         "penaltyMinutes": 4,
-        "pointsPerGame": 0.16666,
-        "timeOnIcePerGame": 591.3333,
+        "pointsPerGame": 0.16,
+        "timeOnIcePerGame": 598.16,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": 0.33333
@@ -70654,7 +71043,7 @@
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 52,
+          "gamesPlayed": 53,
           "goals": 6,
           "assists": 4,
           "points": 10,
@@ -70939,7 +71328,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 52,
+            "gamesPlayed": 53,
             "goals": 6,
             "assists": 4,
             "points": 10,
@@ -72167,7 +72556,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current",
       "profile": {
         "birthDate": "2004-02-06",
@@ -72184,7 +72573,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 22,
+        "gamesPlayed": 23,
         "goals": 2,
         "assists": 5,
         "points": 7,
@@ -72197,21 +72586,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 25,
-        "shootingPct": 0.08,
-        "plusMinus": 8,
+        "shots": 29,
+        "shootingPct": 0.06896,
+        "plusMinus": 7,
         "penaltyMinutes": 6,
-        "pointsPerGame": 0.31818,
-        "timeOnIcePerGame": 826.5454,
+        "pointsPerGame": 0.30434,
+        "timeOnIcePerGame": 823.4782,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.5
+        "faceoffWinPct": 0.57142
       },
       "career": {
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 27,
+          "gamesPlayed": 28,
           "goals": 2,
           "assists": 5,
           "points": 7,
@@ -72398,7 +72787,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 27,
+            "gamesPlayed": 28,
             "goals": 2,
             "assists": 5,
             "points": 7,
@@ -73782,7 +74171,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2003-11-25",
@@ -73799,7 +74188,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 30,
+        "gamesPlayed": 31,
         "goals": 3,
         "assists": 8,
         "points": 11,
@@ -73816,8 +74205,8 @@
         "shootingPct": 0.08571,
         "plusMinus": 1,
         "penaltyMinutes": 11,
-        "pointsPerGame": 0.36666,
-        "timeOnIcePerGame": 1105.8333,
+        "pointsPerGame": 0.35483,
+        "timeOnIcePerGame": 1104.6451,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -73826,7 +74215,7 @@
         "nhlSeasons": 4,
         "firstNhlSeason": 20232024,
         "totals": {
-          "gamesPlayed": 234,
+          "gamesPlayed": 235,
           "goals": 20,
           "assists": 60,
           "points": 80,
@@ -74042,7 +74431,7 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 234,
+            "gamesPlayed": 235,
             "goals": 20,
             "assists": 60,
             "points": 80,
@@ -78996,7 +79385,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-11T11:19:02Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current",
       "profile": {
         "birthDate": "2001-08-19",
@@ -79013,19 +79402,19 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 7,
+        "gamesPlayed": 8,
         "goals": 0,
         "assists": 0,
         "points": 0,
-        "wins": 4,
+        "wins": 5,
         "losses": 2,
         "otLosses": 1,
-        "gamesStarted": 7,
+        "gamesStarted": 8,
         "shutouts": 0,
-        "savePct": 0.8644,
-        "goalsAgainstAverage": 3.40117,
-        "saves": 153,
-        "shotsAgainst": 177,
+        "savePct": 0.86666,
+        "goalsAgainstAverage": 3.22725,
+        "saves": 169,
+        "shotsAgainst": 195,
         "shots": null,
         "shootingPct": null,
         "plusMinus": null,
@@ -79041,14 +79430,14 @@
         "nhlSeasons": 3,
         "firstNhlSeason": 20242025,
         "totals": {
-          "gamesPlayed": 33,
+          "gamesPlayed": 34,
           "goals": 0,
           "assists": 0,
           "points": null,
-          "wins": 12,
+          "wins": 13,
           "shutouts": 1,
-          "savePct": 0.897843,
-          "goalsAgainstAverage": 3.078752
+          "savePct": 0.897664,
+          "goalsAgainstAverage": 3.043822
         },
         "nhlTeams": [
           {
@@ -79480,14 +79869,14 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 7,
+            "gamesPlayed": 8,
             "goals": 0,
             "assists": 0,
             "points": null,
-            "wins": 4,
+            "wins": 5,
             "shutouts": 0,
-            "savePct": 0.864407,
-            "goalsAgainstAverage": 3.401173,
+            "savePct": 0.866667,
+            "goalsAgainstAverage": 3.227252,
             "orderUncertain": false
           }
         ]
@@ -80185,7 +80574,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/FLA/current",
       "profile": {
         "birthDate": "2004-01-23",
@@ -80218,7 +80607,7 @@
         "shots": 33,
         "shootingPct": 0.12121,
         "plusMinus": 0,
-        "penaltyMinutes": 6,
+        "penaltyMinutes": 4,
         "pointsPerGame": 0.33333,
         "timeOnIcePerGame": 703.1333,
         "ppGoals": 0,
@@ -80649,7 +81038,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current",
       "profile": {
         "birthDate": "2002-08-20",
@@ -80661,7 +81050,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 2,
+        "gamesPlayed": 3,
         "goals": 0,
         "assists": 0,
         "points": 0,
@@ -80674,21 +81063,21 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 1,
+        "shots": 2,
         "shootingPct": 0.0,
-        "plusMinus": 1,
-        "penaltyMinutes": 0,
+        "plusMinus": 2,
+        "penaltyMinutes": 2,
         "pointsPerGame": 0.0,
-        "timeOnIcePerGame": 705.0,
+        "timeOnIcePerGame": 685.0,
         "ppGoals": 0,
         "ppPoints": 0,
-        "faceoffWinPct": 0.61538
+        "faceoffWinPct": 0.5
       },
       "career": {
         "nhlSeasons": 3,
         "firstNhlSeason": 20242025,
         "totals": {
-          "gamesPlayed": 51,
+          "gamesPlayed": 52,
           "goals": 5,
           "assists": 4,
           "points": 9,
@@ -80971,7 +81360,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 2,
+            "gamesPlayed": 3,
             "goals": 0,
             "assists": 0,
             "points": 0,
@@ -81003,7 +81392,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2004-12-26",
@@ -81020,10 +81409,10 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 29,
-        "goals": 7,
-        "assists": 24,
-        "points": 31,
+        "gamesPlayed": 30,
+        "goals": 9,
+        "assists": 25,
+        "points": 34,
         "wins": null,
         "losses": null,
         "otLosses": null,
@@ -81033,24 +81422,24 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 47,
-        "shootingPct": 0.14893,
-        "plusMinus": -5,
+        "shots": 55,
+        "shootingPct": 0.16363,
+        "plusMinus": -3,
         "penaltyMinutes": 8,
-        "pointsPerGame": 1.06896,
-        "timeOnIcePerGame": 1170.5517,
+        "pointsPerGame": 1.13333,
+        "timeOnIcePerGame": 1170.4,
         "ppGoals": 2,
-        "ppPoints": 18,
-        "faceoffWinPct": 0.43567
+        "ppPoints": 19,
+        "faceoffWinPct": 0.43428
       },
       "career": {
         "nhlSeasons": 4,
         "firstNhlSeason": 20232024,
         "totals": {
-          "gamesPlayed": 230,
-          "goals": 68,
-          "assists": 104,
-          "points": 172,
+          "gamesPlayed": 231,
+          "goals": 70,
+          "assists": 105,
+          "points": 175,
           "wins": null,
           "shutouts": null,
           "savePct": null,
@@ -81296,10 +81685,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 230,
-            "goals": 68,
-            "assists": 104,
-            "points": 172,
+            "gamesPlayed": 231,
+            "goals": 70,
+            "assists": 105,
+            "points": 175,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -81328,7 +81717,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/SEA/current",
       "profile": {
         "birthDate": "2005-02-18",
@@ -81372,7 +81761,7 @@
         "nhlSeasons": 2,
         "firstNhlSeason": 20252026,
         "totals": {
-          "gamesPlayed": 14,
+          "gamesPlayed": 15,
           "goals": 0,
           "assists": 2,
           "points": 2,
@@ -82794,7 +83183,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/CGY/current",
       "profile": {
         "birthDate": "2004-11-16",
@@ -83199,10 +83588,10 @@
               20252026,
               20262027
             ],
-            "gamesPlayed": 62,
-            "goals": 20,
+            "gamesPlayed": 63,
+            "goals": 22,
             "assists": 12,
-            "points": 32,
+            "points": 34,
             "wins": null,
             "shutouts": null,
             "savePct": null,
@@ -83252,7 +83641,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2005-07-04",
@@ -83269,7 +83658,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 2,
+        "gamesPlayed": 3,
         "goals": 0,
         "assists": 0,
         "points": 0,
@@ -83282,12 +83671,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 2,
+        "shots": 5,
         "shootingPct": 0.0,
-        "plusMinus": 1,
+        "plusMinus": 3,
         "penaltyMinutes": 0,
         "pointsPerGame": 0.0,
-        "timeOnIcePerGame": 837.5,
+        "timeOnIcePerGame": 769.3333,
         "ppGoals": 0,
         "ppPoints": 0,
         "faceoffWinPct": null
@@ -83296,7 +83685,7 @@
         "nhlSeasons": 1,
         "firstNhlSeason": 20262027,
         "totals": {
-          "gamesPlayed": 2,
+          "gamesPlayed": 3,
           "goals": 0,
           "assists": 0,
           "points": 0,
@@ -83656,7 +84045,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 2,
+            "gamesPlayed": 3,
             "goals": 0,
             "assists": 0,
             "points": 0,
@@ -85780,427 +86169,6 @@
       }
     },
     {
-      "id": 8484497,
-      "name": "Maros Jedlicka",
-      "position": "C",
-      "number": 55,
-      "nationality": "SVK",
-      "nationalityBasis": "nhl-nationality",
-      "birthCity": "Trnava",
-      "birthCountry": "SVK",
-      "birthStateProvince": "",
-      "birthplace": [
-        17.58603,
-        48.37773
-      ],
-      "team": "COL",
-      "league": "NHL",
-      "nhlAffiliate": null,
-      "rosterStatus": "UNKNOWN",
-      "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/COL/current",
-      "profile": {
-        "birthDate": "2002-10-23",
-        "shootsCatches": "L",
-        "draft": {
-          "year": 2023,
-          "round": 7,
-          "overallPick": 219,
-          "teamAbbrev": "COL"
-        },
-        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
-        "heightCm": 188,
-        "weightKg": 88
-      },
-      "stats": {
-        "season": 20262027,
-        "gamesPlayed": 1,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "wins": null,
-        "losses": null,
-        "otLosses": null,
-        "gamesStarted": null,
-        "shutouts": null,
-        "savePct": null,
-        "goalsAgainstAverage": null,
-        "saves": null,
-        "shotsAgainst": null,
-        "shots": 0,
-        "shootingPct": null,
-        "plusMinus": 0,
-        "penaltyMinutes": 0,
-        "pointsPerGame": 0.0,
-        "timeOnIcePerGame": 329.0,
-        "ppGoals": 0,
-        "ppPoints": 0,
-        "faceoffWinPct": null
-      },
-      "career": {
-        "nhlSeasons": 1,
-        "firstNhlSeason": 20262027,
-        "totals": {
-          "gamesPlayed": 1,
-          "goals": 0,
-          "assists": 0,
-          "points": 0,
-          "wins": null,
-          "shutouts": null,
-          "savePct": null,
-          "goalsAgainstAverage": null
-        },
-        "nhlTeams": [
-          {
-            "name": "Colorado Avalanche",
-            "firstSeason": 20262027,
-            "lastSeason": 20262027
-          }
-        ],
-        "otherClubs": [
-          {
-            "name": "Slovakia K&B Stars",
-            "league": "QC Int PW",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015
-          },
-          {
-            "name": "Slovakia Selects U13",
-            "league": "WSI U13",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015
-          },
-          {
-            "name": "Slovakia Selects U14",
-            "league": "WSI U14",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015
-          },
-          {
-            "name": "HC Kometa Brno U16",
-            "league": "Czechia U16",
-            "firstSeason": 20162017,
-            "lastSeason": 20162017
-          },
-          {
-            "name": "AZ Havirov U16",
-            "league": "Czechia U16",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018
-          },
-          {
-            "name": "AZ Havirov U18",
-            "league": "Czechia U18",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018
-          },
-          {
-            "name": "VSK Technika Brno U16",
-            "league": "Czechia U16",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018
-          },
-          {
-            "name": "SKLH Zdar nad Sazavou U20",
-            "league": "Czechia U19",
-            "firstSeason": 20182019,
-            "lastSeason": 20182019
-          },
-          {
-            "name": "HKM Zvolen U18",
-            "league": "Slovakia U18 2",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020
-          },
-          {
-            "name": "HKM Zvolen U20",
-            "league": "Slovakia U20",
-            "firstSeason": 20192020,
-            "lastSeason": 20202021
-          },
-          {
-            "name": "HKM Zvolen",
-            "league": "Slovakia",
-            "firstSeason": 20202021,
-            "lastSeason": 20222023
-          },
-          {
-            "name": "HC Kometa Brno",
-            "league": "Czechia",
-            "firstSeason": 20242025,
-            "lastSeason": 20242025
-          },
-          {
-            "name": "Colorado Eagles",
-            "league": "AHL",
-            "firstSeason": 20242025,
-            "lastSeason": 20262027
-          },
-          {
-            "name": "Utah Grizzlies",
-            "league": "ECHL",
-            "firstSeason": 20252026,
-            "lastSeason": 20252026
-          }
-        ],
-        "journey": [
-          {
-            "id": "18a5fc0270787c89",
-            "name": "Slovakia K&B Stars",
-            "league": "QC Int PW",
-            "firstSeason": 20142015,
-            "lastSeason": 20142015,
-            "seasons": [
-              20142015
-            ],
-            "gamesPlayed": 2,
-            "goals": 1,
-            "assists": 0,
-            "points": 1,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": false
-          },
-          {
-            "id": "2c53aa94ef89f8c2",
-            "name": "HC Kometa Brno U16",
-            "league": "Czechia U16",
-            "firstSeason": 20162017,
-            "lastSeason": 20162017,
-            "seasons": [
-              20162017
-            ],
-            "gamesPlayed": 38,
-            "goals": 7,
-            "assists": 20,
-            "points": 27,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": false
-          },
-          {
-            "id": "e040bfc1cf1a93e8",
-            "name": "VSK Technika Brno U16",
-            "league": "Czechia U16",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018,
-            "seasons": [
-              20172018
-            ],
-            "gamesPlayed": 21,
-            "goals": 6,
-            "assists": 5,
-            "points": 11,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "5e6977f19417bf90",
-            "name": "AZ Havirov U16",
-            "league": "Czechia U16",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018,
-            "seasons": [
-              20172018
-            ],
-            "gamesPlayed": 15,
-            "goals": 8,
-            "assists": 12,
-            "points": 20,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "cb490b0d34e38380",
-            "name": "AZ Havirov U18",
-            "league": "Czechia U18",
-            "firstSeason": 20172018,
-            "lastSeason": 20172018,
-            "seasons": [
-              20172018
-            ],
-            "gamesPlayed": 4,
-            "goals": 0,
-            "assists": 3,
-            "points": 3,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "6086e7e30fc076bf",
-            "name": "SKLH Zdar nad Sazavou U20",
-            "league": "Czechia U19",
-            "firstSeason": 20182019,
-            "lastSeason": 20182019,
-            "seasons": [
-              20182019
-            ],
-            "gamesPlayed": 30,
-            "goals": 4,
-            "assists": 3,
-            "points": 7,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": false
-          },
-          {
-            "id": "999d4f9667741932",
-            "name": "HKM Zvolen U18",
-            "league": "Slovakia U18 2",
-            "firstSeason": 20192020,
-            "lastSeason": 20192020,
-            "seasons": [
-              20192020
-            ],
-            "gamesPlayed": 11,
-            "goals": 14,
-            "assists": 10,
-            "points": 24,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "7b4a2acb7558a8ed",
-            "name": "HKM Zvolen U20",
-            "league": "Slovakia U20",
-            "firstSeason": 20192020,
-            "lastSeason": 20202021,
-            "seasons": [
-              20192020,
-              20202021
-            ],
-            "gamesPlayed": 36,
-            "goals": 10,
-            "assists": 24,
-            "points": 34,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "3ae168517b1e15f5",
-            "name": "HKM Zvolen",
-            "league": "Slovakia",
-            "firstSeason": 20202021,
-            "lastSeason": 20222023,
-            "seasons": [
-              20202021,
-              20212022,
-              20222023
-            ],
-            "gamesPlayed": 98,
-            "goals": 35,
-            "assists": 42,
-            "points": 77,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "61d0d551ea1c1276",
-            "name": "HC Kometa Brno",
-            "league": "Czechia",
-            "firstSeason": 20242025,
-            "lastSeason": 20242025,
-            "seasons": [
-              20242025
-            ],
-            "gamesPlayed": 12,
-            "goals": 0,
-            "assists": 2,
-            "points": 2,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "43bf3869ba467804",
-            "name": "Utah Grizzlies",
-            "league": "ECHL",
-            "firstSeason": 20252026,
-            "lastSeason": 20252026,
-            "seasons": [
-              20252026
-            ],
-            "gamesPlayed": 3,
-            "goals": 0,
-            "assists": 1,
-            "points": 1,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "e68f30e660b9a233",
-            "name": "Colorado Eagles",
-            "league": "AHL",
-            "firstSeason": 20242025,
-            "lastSeason": 20262027,
-            "seasons": [
-              20242025,
-              20252026,
-              20262027
-            ],
-            "gamesPlayed": 86,
-            "goals": 10,
-            "assists": 15,
-            "points": 25,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          },
-          {
-            "id": "e78348b1cd893e07",
-            "name": "Colorado Avalanche",
-            "league": "NHL",
-            "firstSeason": 20262027,
-            "lastSeason": 20262027,
-            "seasons": [
-              20262027
-            ],
-            "gamesPlayed": 1,
-            "goals": 0,
-            "assists": 0,
-            "points": 0,
-            "wins": null,
-            "shutouts": null,
-            "savePct": null,
-            "goalsAgainstAverage": null,
-            "orderUncertain": true
-          }
-        ]
-      }
-    },
-    {
       "id": 8484783,
       "name": "Artyom Levshunov",
       "position": "D",
@@ -87156,7 +87124,7 @@
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
       "rosterSource": "current-roster",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "lastSeen": "2026-12-14T09:27:46Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/ANA/current",
       "profile": {
         "birthDate": "2005-12-29",
@@ -87173,7 +87141,7 @@
       },
       "stats": {
         "season": 20262027,
-        "gamesPlayed": 12,
+        "gamesPlayed": 13,
         "goals": 4,
         "assists": 8,
         "points": 12,
@@ -87186,12 +87154,12 @@
         "goalsAgainstAverage": null,
         "saves": null,
         "shotsAgainst": null,
-        "shots": 25,
-        "shootingPct": 0.16,
+        "shots": 27,
+        "shootingPct": 0.14814,
         "plusMinus": 6,
-        "penaltyMinutes": 4,
-        "pointsPerGame": 1.0,
-        "timeOnIcePerGame": 1197.8333,
+        "penaltyMinutes": 6,
+        "pointsPerGame": 0.92307,
+        "timeOnIcePerGame": 1178.1538,
         "ppGoals": 1,
         "ppPoints": 1,
         "faceoffWinPct": null
@@ -87200,7 +87168,7 @@
         "nhlSeasons": 1,
         "firstNhlSeason": 20262027,
         "totals": {
-          "gamesPlayed": 12,
+          "gamesPlayed": 13,
           "goals": 4,
           "assists": 8,
           "points": 12,
@@ -87422,7 +87390,7 @@
             "seasons": [
               20262027
             ],
-            "gamesPlayed": 12,
+            "gamesPlayed": 13,
             "goals": 4,
             "assists": 8,
             "points": 12,
@@ -92926,6 +92894,289 @@
   ],
   "archivedPlayers": [
     {
+      "id": 8482783,
+      "name": "Aleksei Kolosov",
+      "position": "G",
+      "number": 35,
+      "nationality": "BLR",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Minsk",
+      "birthCountry": "BLR",
+      "birthStateProvince": "",
+      "birthplace": [
+        27.56653,
+        53.90019
+      ],
+      "team": "PHI",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-13T10:05:04Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current",
+      "profile": {
+        "birthDate": "2002-01-04",
+        "shootsCatches": "L",
+        "draft": {
+          "year": 2021,
+          "round": 3,
+          "overallPick": 78,
+          "teamAbbrev": "PHI"
+        },
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PHI/8482783.png",
+        "heightCm": 185,
+        "weightKg": 84
+      },
+      "stats": null,
+      "career": {
+        "nhlSeasons": 2,
+        "firstNhlSeason": 20242025,
+        "totals": {
+          "gamesPlayed": 21,
+          "goals": 0,
+          "assists": 0,
+          "points": null,
+          "wins": 5,
+          "shutouts": 0,
+          "savePct": 0.863135,
+          "goalsAgainstAverage": 3.640158
+        },
+        "nhlTeams": [
+          {
+            "name": "Philadelphia Flyers",
+            "firstSeason": 20242025,
+            "lastSeason": 20252026
+          }
+        ],
+        "otherClubs": [
+          {
+            "name": "Dinamo-Olimpik Minsk",
+            "league": "Belarus Vysshaya",
+            "firstSeason": 20172018,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "Team Belarus U17",
+            "league": "Belarus Vysshaya",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "Team Belarus U18",
+            "league": "Belarus2",
+            "firstSeason": 20182019,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "Team Belarus U20",
+            "league": "Belarus2",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "Dinamo-Molodechno",
+            "league": "Belarus",
+            "firstSeason": 20202021,
+            "lastSeason": 20212022
+          },
+          {
+            "name": "Dinamo Minsk",
+            "league": "KHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20232024
+          },
+          {
+            "name": "Lehigh Valley Phantoms",
+            "league": "AHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20262027
+          }
+        ],
+        "journey": [
+          {
+            "id": "e129f7eed6979485",
+            "name": "Dinamo-Olimpik Minsk",
+            "league": "Belarus Vysshaya",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 14,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": 1.85,
+            "orderUncertain": false
+          },
+          {
+            "id": "c8696d316e52823e",
+            "name": "Team Belarus U17",
+            "league": "Belarus Vysshaya",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019,
+            "seasons": [
+              20182019
+            ],
+            "gamesPlayed": 11,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 10,
+            "shutouts": 1,
+            "savePct": null,
+            "goalsAgainstAverage": 1.97,
+            "orderUncertain": true
+          },
+          {
+            "id": "58c87b7e4195c806",
+            "name": "Team Belarus U18",
+            "league": "Belarus2",
+            "firstSeason": 20182019,
+            "lastSeason": 20192020,
+            "seasons": [
+              20182019,
+              20192020
+            ],
+            "gamesPlayed": 39,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 22,
+            "shutouts": 1,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "d92035fb6e5bd7fd",
+            "name": "Team Belarus U20",
+            "league": "Belarus2",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 13,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 6,
+            "shutouts": 2,
+            "savePct": 0.939,
+            "goalsAgainstAverage": 2.1,
+            "orderUncertain": true
+          },
+          {
+            "id": "765150d4567f96b3",
+            "name": "Dinamo-Olimpik Minsk",
+            "league": "Belarus Vysshaya",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "39d4fadfd1f71f2b",
+            "name": "Dinamo-Molodechno",
+            "league": "Belarus",
+            "firstSeason": 20202021,
+            "lastSeason": 20212022,
+            "seasons": [
+              20202021,
+              20212022
+            ],
+            "gamesPlayed": null,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "ba8122e20c5bb102",
+            "name": "Dinamo Minsk",
+            "league": "KHL",
+            "firstSeason": 20202021,
+            "lastSeason": 20232024,
+            "seasons": [
+              20202021,
+              20212022,
+              20222023,
+              20232024
+            ],
+            "gamesPlayed": 120,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 49,
+            "shutouts": 6,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "d65d2db49b1c9484",
+            "name": "Philadelphia Flyers",
+            "league": "NHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20252026,
+            "seasons": [
+              20242025,
+              20252026
+            ],
+            "gamesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "points": null,
+            "wins": 5,
+            "shutouts": 0,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "364dbf9321f068c5",
+            "name": "Lehigh Valley Phantoms",
+            "league": "AHL",
+            "firstSeason": 20232024,
+            "lastSeason": 20262027,
+            "seasons": [
+              20232024,
+              20242025,
+              20252026,
+              20262027
+            ],
+            "gamesPlayed": 66,
+            "goals": null,
+            "assists": null,
+            "points": null,
+            "wins": 24,
+            "shutouts": 4,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          }
+        ]
+      }
+    },
+    {
       "id": 8482866,
       "name": "Ville Ottavainen",
       "position": "D",
@@ -94194,6 +94445,427 @@
           }
         ]
       }
+    },
+    {
+      "id": 8484497,
+      "name": "Maros Jedlicka",
+      "position": "C",
+      "number": 55,
+      "nationality": "SVK",
+      "nationalityBasis": "nhl-nationality",
+      "birthCity": "Trnava",
+      "birthCountry": "SVK",
+      "birthStateProvince": "",
+      "birthplace": [
+        17.58603,
+        48.37773
+      ],
+      "team": "COL",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-13T10:05:04Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/COL/current",
+      "profile": {
+        "birthDate": "2002-10-23",
+        "shootsCatches": "L",
+        "draft": {
+          "year": 2023,
+          "round": 7,
+          "overallPick": 219,
+          "teamAbbrev": "COL"
+        },
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
+        "heightCm": 188,
+        "weightKg": 88
+      },
+      "stats": {
+        "season": 20262027,
+        "gamesPlayed": 1,
+        "goals": 0,
+        "assists": 0,
+        "points": 0,
+        "wins": null,
+        "losses": null,
+        "otLosses": null,
+        "gamesStarted": null,
+        "shutouts": null,
+        "savePct": null,
+        "goalsAgainstAverage": null,
+        "saves": null,
+        "shotsAgainst": null,
+        "shots": 0,
+        "shootingPct": null,
+        "plusMinus": 0,
+        "penaltyMinutes": 0,
+        "pointsPerGame": 0.0,
+        "timeOnIcePerGame": 329.0,
+        "ppGoals": 0,
+        "ppPoints": 0,
+        "faceoffWinPct": null
+      },
+      "career": {
+        "nhlSeasons": 1,
+        "firstNhlSeason": 20262027,
+        "totals": {
+          "gamesPlayed": 1,
+          "goals": 0,
+          "assists": 0,
+          "points": 0,
+          "wins": null,
+          "shutouts": null,
+          "savePct": null,
+          "goalsAgainstAverage": null
+        },
+        "nhlTeams": [
+          {
+            "name": "Colorado Avalanche",
+            "firstSeason": 20262027,
+            "lastSeason": 20262027
+          }
+        ],
+        "otherClubs": [
+          {
+            "name": "Slovakia K&B Stars",
+            "league": "QC Int PW",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "Slovakia Selects U13",
+            "league": "WSI U13",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "Slovakia Selects U14",
+            "league": "WSI U14",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015
+          },
+          {
+            "name": "HC Kometa Brno U16",
+            "league": "Czechia U16",
+            "firstSeason": 20162017,
+            "lastSeason": 20162017
+          },
+          {
+            "name": "AZ Havirov U16",
+            "league": "Czechia U16",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "AZ Havirov U18",
+            "league": "Czechia U18",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "VSK Technika Brno U16",
+            "league": "Czechia U16",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018
+          },
+          {
+            "name": "SKLH Zdar nad Sazavou U20",
+            "league": "Czechia U19",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019
+          },
+          {
+            "name": "HKM Zvolen U18",
+            "league": "Slovakia U18 2",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020
+          },
+          {
+            "name": "HKM Zvolen U20",
+            "league": "Slovakia U20",
+            "firstSeason": 20192020,
+            "lastSeason": 20202021
+          },
+          {
+            "name": "HKM Zvolen",
+            "league": "Slovakia",
+            "firstSeason": 20202021,
+            "lastSeason": 20222023
+          },
+          {
+            "name": "HC Kometa Brno",
+            "league": "Czechia",
+            "firstSeason": 20242025,
+            "lastSeason": 20242025
+          },
+          {
+            "name": "Colorado Eagles",
+            "league": "AHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20262027
+          },
+          {
+            "name": "Utah Grizzlies",
+            "league": "ECHL",
+            "firstSeason": 20252026,
+            "lastSeason": 20252026
+          }
+        ],
+        "journey": [
+          {
+            "id": "18a5fc0270787c89",
+            "name": "Slovakia K&B Stars",
+            "league": "QC Int PW",
+            "firstSeason": 20142015,
+            "lastSeason": 20142015,
+            "seasons": [
+              20142015
+            ],
+            "gamesPlayed": 2,
+            "goals": 1,
+            "assists": 0,
+            "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "2c53aa94ef89f8c2",
+            "name": "HC Kometa Brno U16",
+            "league": "Czechia U16",
+            "firstSeason": 20162017,
+            "lastSeason": 20162017,
+            "seasons": [
+              20162017
+            ],
+            "gamesPlayed": 38,
+            "goals": 7,
+            "assists": 20,
+            "points": 27,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "e040bfc1cf1a93e8",
+            "name": "VSK Technika Brno U16",
+            "league": "Czechia U16",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 21,
+            "goals": 6,
+            "assists": 5,
+            "points": 11,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "5e6977f19417bf90",
+            "name": "AZ Havirov U16",
+            "league": "Czechia U16",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 15,
+            "goals": 8,
+            "assists": 12,
+            "points": 20,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "cb490b0d34e38380",
+            "name": "AZ Havirov U18",
+            "league": "Czechia U18",
+            "firstSeason": 20172018,
+            "lastSeason": 20172018,
+            "seasons": [
+              20172018
+            ],
+            "gamesPlayed": 4,
+            "goals": 0,
+            "assists": 3,
+            "points": 3,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "6086e7e30fc076bf",
+            "name": "SKLH Zdar nad Sazavou U20",
+            "league": "Czechia U19",
+            "firstSeason": 20182019,
+            "lastSeason": 20182019,
+            "seasons": [
+              20182019
+            ],
+            "gamesPlayed": 30,
+            "goals": 4,
+            "assists": 3,
+            "points": 7,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": false
+          },
+          {
+            "id": "999d4f9667741932",
+            "name": "HKM Zvolen U18",
+            "league": "Slovakia U18 2",
+            "firstSeason": 20192020,
+            "lastSeason": 20192020,
+            "seasons": [
+              20192020
+            ],
+            "gamesPlayed": 11,
+            "goals": 14,
+            "assists": 10,
+            "points": 24,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "7b4a2acb7558a8ed",
+            "name": "HKM Zvolen U20",
+            "league": "Slovakia U20",
+            "firstSeason": 20192020,
+            "lastSeason": 20202021,
+            "seasons": [
+              20192020,
+              20202021
+            ],
+            "gamesPlayed": 36,
+            "goals": 10,
+            "assists": 24,
+            "points": 34,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "3ae168517b1e15f5",
+            "name": "HKM Zvolen",
+            "league": "Slovakia",
+            "firstSeason": 20202021,
+            "lastSeason": 20222023,
+            "seasons": [
+              20202021,
+              20212022,
+              20222023
+            ],
+            "gamesPlayed": 98,
+            "goals": 35,
+            "assists": 42,
+            "points": 77,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "61d0d551ea1c1276",
+            "name": "HC Kometa Brno",
+            "league": "Czechia",
+            "firstSeason": 20242025,
+            "lastSeason": 20242025,
+            "seasons": [
+              20242025
+            ],
+            "gamesPlayed": 12,
+            "goals": 0,
+            "assists": 2,
+            "points": 2,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "43bf3869ba467804",
+            "name": "Utah Grizzlies",
+            "league": "ECHL",
+            "firstSeason": 20252026,
+            "lastSeason": 20252026,
+            "seasons": [
+              20252026
+            ],
+            "gamesPlayed": 3,
+            "goals": 0,
+            "assists": 1,
+            "points": 1,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e68f30e660b9a233",
+            "name": "Colorado Eagles",
+            "league": "AHL",
+            "firstSeason": 20242025,
+            "lastSeason": 20262027,
+            "seasons": [
+              20242025,
+              20252026,
+              20262027
+            ],
+            "gamesPlayed": 86,
+            "goals": 10,
+            "assists": 15,
+            "points": 25,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          },
+          {
+            "id": "e78348b1cd893e07",
+            "name": "Colorado Avalanche",
+            "league": "NHL",
+            "firstSeason": 20262027,
+            "lastSeason": 20262027,
+            "seasons": [
+              20262027
+            ],
+            "gamesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "points": 0,
+            "wins": null,
+            "shutouts": null,
+            "savePct": null,
+            "goalsAgainstAverage": null,
+            "orderUncertain": true
+          }
+        ]
+      }
     }
   ],
   "teams": [
@@ -94701,7 +95373,7 @@
   ],
   "quality": {
     "unmappedBirthplaces": 0,
-    "unverifiedNationalities": 6,
+    "unverifiedNationalities": 7,
     "retainedPlayers": 0,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",

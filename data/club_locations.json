@@ -8714,6 +8714,17 @@
     },
     {
       "names": [
+        "Neftyanik Almetievsk"
+      ],
+      "leagues": [
+        "VHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Neuchatel"
       ],
       "leagues": [
@@ -9245,6 +9256,28 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Pardubice"
+    },
+    {
+      "names": [
+        "Partille HK"
+      ],
+      "leagues": [
+        "Division 3"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Partille HK U16"
+      ],
+      "leagues": [
+        "U16 Div.1"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -12798,6 +12831,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Amherst,_Massachusetts"
+    },
+    {
+      "names": [
+        "Univ. of Michigan"
+      ],
+      "leagues": [
+        "NCAA"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [

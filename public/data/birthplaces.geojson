@@ -2132,6 +2132,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8481707,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.96679,
+          57.70716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8481711,
         "team": "NYI"
       },
@@ -2468,6 +2482,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8482515,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.12214,
+          55.78874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8482655,
         "team": "TBL"
       },
@@ -2602,20 +2630,6 @@
         "coordinates": [
           17.32613,
           62.48654
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8482783,
-        "team": "PHI"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.56653,
-          53.90019
         ]
       }
     },
@@ -3190,20 +3204,6 @@
         "coordinates": [
           59.0066,
           53.39808
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8484497,
-        "team": "COL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.58603,
-          48.37773
         ]
       }
     },

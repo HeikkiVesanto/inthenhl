@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 846,
+  "count": 850,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -422,43 +422,6 @@
       "source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
     },
     {
-      "name": "Team Belarus U17",
-      "league": "Belarus Vysshaya",
-      "playerCount": 6,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8481656,
-          "name": "Aliaksei Protas"
-        },
-        {
-          "id": 8484783,
-          "name": "Artyom Levshunov"
-        },
-        {
-          "id": 8484999,
-          "name": "Ilya Protas"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        },
-        {
-          "id": 8485594,
-          "name": "Yegor Borikov"
-        }
-      ],
-      "coordinates": [
-        27.7375,
-        54.058889
-      ],
-      "city": "Raubichi",
-      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
-    },
-    {
       "name": "AIK",
       "league": "HockeyAllsvenskan",
       "playerCount": 5,
@@ -655,6 +618,39 @@
       ],
       "city": "Magnitogorsk",
       "source": "https://mapcarta.com/W54243091"
+    },
+    {
+      "name": "Team Belarus U17",
+      "league": "Belarus Vysshaya",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8481656,
+          "name": "Aliaksei Protas"
+        },
+        {
+          "id": 8484783,
+          "name": "Artyom Levshunov"
+        },
+        {
+          "id": 8484999,
+          "name": "Ilya Protas"
+        },
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        },
+        {
+          "id": 8485594,
+          "name": "Yegor Borikov"
+        }
+      ],
+      "coordinates": [
+        27.7375,
+        54.058889
+      ],
+      "city": "Raubichi",
+      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
     },
     {
       "name": "Wilkes-Barre/Scranton Penguins",
@@ -2028,6 +2024,24 @@
       "source": null
     },
     {
+      "name": "Bars Kazan",
+      "league": "VHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8482515,
+          "name": "Artur Akhtyamov"
+        },
+        {
+          "id": 8481716,
+          "name": "Dmitri Voronkov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Belye Medvedi Chelyabinsk",
       "league": "MHL",
       "playerCount": 2,
@@ -2193,24 +2207,6 @@
       "source": null
     },
     {
-      "name": "Dinamo-Molodechno",
-      "league": "Belarus",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Drummondville",
       "league": "QMJHL",
       "playerCount": 2,
@@ -2222,6 +2218,24 @@
         {
           "id": 8476292,
           "name": "Ondrej Palat"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Dubuque Fighting Saints",
+      "league": "USHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481707,
+          "name": "Erik Portillo"
+        },
+        {
+          "id": 8481711,
+          "name": "Matias Maccelli"
         }
       ],
       "coordinates": null,
@@ -2618,6 +2632,24 @@
         {
           "id": 8481601,
           "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Irbis Kazan",
+      "league": "MHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8482515,
+          "name": "Artur Akhtyamov"
+        },
+        {
+          "id": 8481716,
+          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -3489,24 +3521,6 @@
       "source": null
     },
     {
-      "name": "Slovakia K&B Stars",
-      "league": "QC Int PW",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8478416,
-          "name": "Erik Cernak"
-        },
-        {
-          "id": 8484497,
-          "name": "Maros Jedlicka"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Södertälje SK U16",
       "league": "U16 Div.1",
       "playerCount": 2,
@@ -3644,24 +3658,6 @@
         {
           "id": 8484230,
           "name": "Otto Stenberg"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Team Belarus U18",
-      "league": "Belarus2",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
         }
       ],
       "coordinates": null,
@@ -4648,20 +4644,6 @@
         {
           "id": 8478397,
           "name": "Rasmus Andersson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Bars Kazan",
-      "league": "VHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481716,
-          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -5677,6 +5659,20 @@
       "source": null
     },
     {
+      "name": "Dinamo-Molodechno",
+      "league": "Belarus",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Dinamo-Olimpik Minsk",
       "league": "Belarus Vysshaya",
       "playerCount": 1,
@@ -5796,20 +5792,6 @@
         {
           "id": 8476878,
           "name": "Zemgus Girgensons"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Dubuque Fighting Saints",
-      "league": "USHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481711,
-          "name": "Matias Maccelli"
         }
       ],
       "coordinates": null,
@@ -8211,20 +8193,6 @@
       "source": null
     },
     {
-      "name": "Irbis Kazan",
-      "league": "MHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481716,
-          "name": "Dmitri Voronkov"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Irbis Kazan Jr.",
       "league": "Russia-Jr.",
       "playerCount": 1,
@@ -9821,6 +9789,20 @@
       "source": null
     },
     {
+      "name": "Neftyanik Almetievsk",
+      "league": "VHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482515,
+          "name": "Artur Akhtyamov"
+        }
+      ]
+    },
+    {
       "name": "Neuchatel",
       "league": "Swiss-2",
       "playerCount": 1,
@@ -10113,6 +10095,34 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Partille HK",
+      "league": "Division 3",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481707,
+          "name": "Erik Portillo"
+        }
+      ]
+    },
+    {
+      "name": "Partille HK U16",
+      "league": "U16 Div.1",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481707,
+          "name": "Erik Portillo"
+        }
+      ]
     },
     {
       "name": "Pelicans",
@@ -11291,6 +11301,20 @@
       "source": null
     },
     {
+      "name": "Slovakia K&B Stars",
+      "league": "QC Int PW",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8478416,
+          "name": "Erik Cernak"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Södertälje SK J18",
       "league": "J18 Allsvenskan",
       "playerCount": 1,
@@ -11760,6 +11784,20 @@
         {
           "id": 8482171,
           "name": "William Wallinder"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Team Belarus U18",
+      "league": "Belarus2",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
         }
       ],
       "coordinates": null,
@@ -12325,6 +12363,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Univ. of Michigan",
+      "league": "NCAA",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481707,
+          "name": "Erik Portillo"
+        }
+      ]
     },
     {
       "name": "Usti nad Labem",
@@ -13307,5 +13359,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 41
+  "unmappedCount": 36
 }
