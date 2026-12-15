@@ -3374,5 +3374,13 @@
     ],
     "source": "https://www.geonames.org/3063447",
     "method": "geonames-city"
+  },
+  "mogilev||blr": {
+    "coordinates": [
+      30.34044,
+      53.90876
+    ],
+    "source": "https://www.geonames.org/625665",
+    "method": "geonames-city"
   }
 }

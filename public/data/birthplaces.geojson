@@ -2426,6 +2426,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8482470,
+        "team": "PIT"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.34044,
+          53.90876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8482475,
         "team": "PIT"
       },
