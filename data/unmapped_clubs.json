@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 850,
+  "count": 869,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -196,47 +196,6 @@
       "source": "https://cityska.ledokat.ru/"
     },
     {
-      "name": "Calgary Wranglers",
-      "league": "AHL",
-      "playerCount": 7,
-      "players": [
-        {
-          "id": 8483609,
-          "name": "Adam Klapka"
-        },
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8484234,
-          "name": "Aydar Suniev"
-        },
-        {
-          "id": 8482470,
-          "name": "Ilya Solovyov"
-        },
-        {
-          "id": 8481028,
-          "name": "Martin Pospisil"
-        },
-        {
-          "id": 8484860,
-          "name": "Matvei Gridin"
-        },
-        {
-          "id": 8482165,
-          "name": "Yan Kuznetsov"
-        }
-      ],
-      "coordinates": [
-        -114.051944,
-        51.0375
-      ],
-      "city": "Calgary",
-      "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
-    },
-    {
       "name": "Modo",
       "league": "Sweden",
       "playerCount": 7,
@@ -276,6 +235,84 @@
       ],
       "city": "Örnsköldsvik",
       "source": "https://en.wikipedia.org/wiki/Hägglunds_Arena"
+    },
+    {
+      "name": "Team Belarus U17",
+      "league": "Belarus Vysshaya",
+      "playerCount": 7,
+      "players": [
+        {
+          "id": 8482783,
+          "name": "Aleksei Kolosov"
+        },
+        {
+          "id": 8481656,
+          "name": "Aliaksei Protas"
+        },
+        {
+          "id": 8484783,
+          "name": "Artyom Levshunov"
+        },
+        {
+          "id": 8484999,
+          "name": "Ilya Protas"
+        },
+        {
+          "id": 8482470,
+          "name": "Ilya Solovyov"
+        },
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        },
+        {
+          "id": 8485594,
+          "name": "Yegor Borikov"
+        }
+      ],
+      "coordinates": [
+        27.7375,
+        54.058889
+      ],
+      "city": "Raubichi",
+      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
+    },
+    {
+      "name": "Calgary Wranglers",
+      "league": "AHL",
+      "playerCount": 6,
+      "players": [
+        {
+          "id": 8483609,
+          "name": "Adam Klapka"
+        },
+        {
+          "id": 8484234,
+          "name": "Aydar Suniev"
+        },
+        {
+          "id": 8482470,
+          "name": "Ilya Solovyov"
+        },
+        {
+          "id": 8481028,
+          "name": "Martin Pospisil"
+        },
+        {
+          "id": 8484860,
+          "name": "Matvei Gridin"
+        },
+        {
+          "id": 8482165,
+          "name": "Yan Kuznetsov"
+        }
+      ],
+      "coordinates": [
+        -114.051944,
+        51.0375
+      ],
+      "city": "Calgary",
+      "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
       "name": "Milwaukee",
@@ -426,80 +463,6 @@
       "source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
     },
     {
-      "name": "Team Belarus U17",
-      "league": "Belarus Vysshaya",
-      "playerCount": 6,
-      "players": [
-        {
-          "id": 8481656,
-          "name": "Aliaksei Protas"
-        },
-        {
-          "id": 8484783,
-          "name": "Artyom Levshunov"
-        },
-        {
-          "id": 8484999,
-          "name": "Ilya Protas"
-        },
-        {
-          "id": 8482470,
-          "name": "Ilya Solovyov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        },
-        {
-          "id": 8485594,
-          "name": "Yegor Borikov"
-        }
-      ],
-      "coordinates": [
-        27.7375,
-        54.058889
-      ],
-      "city": "Raubichi",
-      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
-    },
-    {
-      "name": "Wilkes-Barre/Scranton Penguins",
-      "league": "AHL",
-      "playerCount": 6,
-      "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8480842,
-          "name": "Filip Hallander"
-        },
-        {
-          "id": 8482470,
-          "name": "Ilya Solovyov"
-        },
-        {
-          "id": 8483703,
-          "name": "Sergei Murashov"
-        },
-        {
-          "id": 8476927,
-          "name": "Teddy Blueger"
-        },
-        {
-          "id": 8482758,
-          "name": "Ville Koivunen"
-        }
-      ],
-      "coordinates": [
-        -75.848504,
-        41.240471
-      ],
-      "city": "Wilkes-Barre Township",
-      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
-    },
-    {
       "name": "AIK",
       "league": "HockeyAllsvenskan",
       "playerCount": 5,
@@ -531,39 +494,6 @@
       ],
       "city": "Stockholm",
       "source": "https://en.wikipedia.org/wiki/Hovet"
-    },
-    {
-      "name": "AIK U18",
-      "league": "Swe-U18",
-      "playerCount": 5,
-      "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8479407,
-          "name": "Jesper Bratt"
-        },
-        {
-          "id": 8477406,
-          "name": "Mattias Janmark"
-        },
-        {
-          "id": 8476459,
-          "name": "Mika Zibanejad"
-        },
-        {
-          "id": 8476483,
-          "name": "Rickard Rakell"
-        }
-      ],
-      "coordinates": [
-        18.00741,
-        59.37417
-      ],
-      "city": "Solna",
-      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
       "name": "HV71",
@@ -731,6 +661,39 @@
       "source": "https://www.eurohockey.com/arena/1650-stockton-arena.html"
     },
     {
+      "name": "Wilkes-Barre/Scranton Penguins",
+      "league": "AHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8480842,
+          "name": "Filip Hallander"
+        },
+        {
+          "id": 8482470,
+          "name": "Ilya Solovyov"
+        },
+        {
+          "id": 8483703,
+          "name": "Sergei Murashov"
+        },
+        {
+          "id": 8476927,
+          "name": "Teddy Blueger"
+        },
+        {
+          "id": 8482758,
+          "name": "Ville Koivunen"
+        }
+      ],
+      "coordinates": [
+        -75.848504,
+        41.240471
+      ],
+      "city": "Wilkes-Barre Township",
+      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
+    },
+    {
       "name": "AIK J18",
       "league": "J18 Allsvenskan",
       "playerCount": 4,
@@ -760,14 +723,10 @@
       "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
-      "name": "AIK Jr.",
-      "league": "Swe-Jr.",
+      "name": "AIK U18",
+      "league": "Swe-U18",
       "playerCount": 4,
       "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
         {
           "id": 8479407,
           "name": "Jesper Bratt"
@@ -775,6 +734,10 @@
         {
           "id": 8477406,
           "name": "Mattias Janmark"
+        },
+        {
+          "id": 8476459,
+          "name": "Mika Zibanejad"
         },
         {
           "id": 8476483,
@@ -989,32 +952,6 @@
       "source": "https://fritidskartan.se/sodertalje/ishallar/scaniarinken/"
     },
     {
-      "name": "Sodertalje U18",
-      "league": "Swe-U18",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8477956,
-          "name": "David Pastrnak"
-        },
-        {
-          "id": 8474578,
-          "name": "Erik Karlsson"
-        },
-        {
-          "id": 8477939,
-          "name": "William Nylander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Syracuse",
       "league": "AHL",
       "playerCount": 4,
@@ -1207,6 +1144,31 @@
       "source": "https://fritidskartan.se/id/fkvny5x6fb/"
     },
     {
+      "name": "AIK Jr.",
+      "league": "Swe-Jr.",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8479407,
+          "name": "Jesper Bratt"
+        },
+        {
+          "id": 8477406,
+          "name": "Mattias Janmark"
+        },
+        {
+          "id": 8476483,
+          "name": "Rickard Rakell"
+        }
+      ],
+      "coordinates": [
+        18.00741,
+        59.37417
+      ],
+      "city": "Solna",
+      "source": "https://fritidskartan.se/id/fkvny5x6fb/"
+    },
+    {
       "name": "BIK Karlskoga",
       "league": "HockeyAllsvenskan",
       "playerCount": 3,
@@ -1230,6 +1192,28 @@
       ],
       "city": "Karlskoga",
       "source": "https://sport.com.info/stadiums/nobelhallen/"
+    },
+    {
+      "name": "Dinamo-Molodechno",
+      "league": "Belarus",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8482783,
+          "name": "Aleksei Kolosov"
+        },
+        {
+          "id": 8482470,
+          "name": "Ilya Solovyov"
+        },
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
     },
     {
       "name": "HK Riga",
@@ -1778,28 +1762,6 @@
       "source": null
     },
     {
-      "name": "SDE U18",
-      "league": "Swe-U18",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8477406,
-          "name": "Mattias Janmark"
-        },
-        {
-          "id": 8477939,
-          "name": "William Nylander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Sioux City Musketeers",
       "league": "USHL",
       "playerCount": 3,
@@ -1868,6 +1830,28 @@
     {
       "name": "Sodertalje Jr.",
       "league": "Swe-Jr.",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8477956,
+          "name": "David Pastrnak"
+        },
+        {
+          "id": 8474578,
+          "name": "Erik Karlsson"
+        },
+        {
+          "id": 8477939,
+          "name": "William Nylander"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Sodertalje U18",
+      "league": "Swe-U18",
       "playerCount": 3,
       "players": [
         {
@@ -1994,24 +1978,6 @@
       "source": null
     },
     {
-      "name": "AIK",
-      "league": "Sweden-2",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8479423,
-          "name": "Alex Nylander"
-        },
-        {
-          "id": 8479407,
-          "name": "Jesper Bratt"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Albany",
       "league": "AHL",
       "playerCount": 2,
@@ -2041,24 +2007,6 @@
         {
           "id": 8481668,
           "name": "Arturs Silovs"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Bars Kazan",
-      "league": "VHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482515,
-          "name": "Artur Akhtyamov"
-        },
-        {
-          "id": 8481716,
-          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -2231,24 +2179,6 @@
       "source": null
     },
     {
-      "name": "Dinamo-Molodechno",
-      "league": "Belarus",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482470,
-          "name": "Ilya Solovyov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Drummondville",
       "league": "QMJHL",
       "playerCount": 2,
@@ -2260,24 +2190,6 @@
         {
           "id": 8476292,
           "name": "Ondrej Palat"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Dubuque Fighting Saints",
-      "league": "USHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8481707,
-          "name": "Erik Portillo"
-        },
-        {
-          "id": 8481711,
-          "name": "Matias Maccelli"
         }
       ],
       "coordinates": null,
@@ -2674,24 +2586,6 @@
         {
           "id": 8481601,
           "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Irbis Kazan",
-      "league": "MHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482515,
-          "name": "Artur Akhtyamov"
-        },
-        {
-          "id": 8481716,
-          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -3509,17 +3403,17 @@
       "source": null
     },
     {
-      "name": "SDE HF U16",
-      "league": "U16 Div.1",
+      "name": "SDE U18",
+      "league": "Swe-U18",
       "playerCount": 2,
       "players": [
         {
-          "id": 8482482,
-          "name": "Adam Wilsby"
+          "id": 8477406,
+          "name": "Mattias Janmark"
         },
         {
-          "id": 8479423,
-          "name": "Alex Nylander"
+          "id": 8477939,
+          "name": "William Nylander"
         }
       ],
       "coordinates": null,
@@ -3635,24 +3529,6 @@
       "source": null
     },
     {
-      "name": "South Carolina",
-      "league": "ECHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8477573,
-          "name": "Nathan Walker"
-        },
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Springfield Falcons",
       "league": "AHL",
       "playerCount": 2,
@@ -3700,6 +3576,24 @@
         {
           "id": 8484230,
           "name": "Otto Stenberg"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Team Belarus U18",
+      "league": "Belarus2",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8482783,
+          "name": "Aleksei Kolosov"
+        },
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
         }
       ],
       "coordinates": null,
@@ -4250,6 +4144,20 @@
     },
     {
       "name": "AIK",
+      "league": "Sweden-2",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8479407,
+          "name": "Jesper Bratt"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "AIK",
       "league": "Sweden-Q",
       "playerCount": 1,
       "players": [
@@ -4704,6 +4612,20 @@
         {
           "id": 8478397,
           "name": "Rasmus Andersson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Bars Kazan",
+      "league": "VHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481716,
+          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -5327,6 +5249,20 @@
       "source": null
     },
     {
+      "name": "Brantford Bulldogs",
+      "league": "OHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
+    },
+    {
       "name": "Bratislava Jr.",
       "league": "Slovak-Jr.",
       "playerCount": 1,
@@ -5551,6 +5487,20 @@
       "source": null
     },
     {
+      "name": "Compuware 16U AAA",
+      "league": "HPHL 16U",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
+    },
+    {
       "name": "Connecticut",
       "league": "AHL",
       "playerCount": 1,
@@ -5563,6 +5513,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Connecticut Yankees",
+      "league": "QC Int PW",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "COR Zhlobin U18",
@@ -5845,6 +5809,20 @@
       "source": null
     },
     {
+      "name": "Dubuque Fighting Saints",
+      "league": "USHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481711,
+          "name": "Matias Maccelli"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Dyn'o Moscow 2",
       "league": "Russia-3",
       "playerCount": 1,
@@ -5927,6 +5905,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "East Coast Selects Q U15",
+      "league": "WSI U15",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "EC Bad Tölz U16",
@@ -6685,6 +6677,20 @@
       "source": null
     },
     {
+      "name": "Gladsaxe U20",
+      "league": "Denmark U20",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
       "name": "Green Bay Gamblers",
       "league": "USHL",
       "playerCount": 1,
@@ -6795,6 +6801,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Hamilton Bulldogs",
+      "league": "M-Cup",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "Hamilton Hammers",
@@ -8113,6 +8133,20 @@
       "source": null
     },
     {
+      "name": "IF Troja-Ljungby",
+      "league": "HockeyAllsvenskan",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
       "name": "IFK Täby HC U16",
       "league": "U16 Div.1",
       "playerCount": 1,
@@ -8232,6 +8266,20 @@
         {
           "id": 8482775,
           "name": "Oliver Kapanen"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Irbis Kazan",
+      "league": "MHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481716,
+          "name": "Dmitri Voronkov"
         }
       ],
       "coordinates": null,
@@ -9289,6 +9337,20 @@
       "source": null
     },
     {
+      "name": "Little Caesars Bantam Major AAA",
+      "league": "HPBHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
+    },
+    {
       "name": "Loko-76 Yaroslavl",
       "league": "NMHL",
       "playerCount": 1,
@@ -9875,6 +9937,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "New York Jr. Rangers",
+      "league": "QC Int PW",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "Newfoundland Growlers",
@@ -10829,6 +10905,76 @@
       "source": null
     },
     {
+      "name": "Rungsted IK",
+      "league": "Denmark2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
+      "name": "Rungsted Seier Capital",
+      "league": "Denmark",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
+      "name": "Rungsted U17",
+      "league": "Denmark U17",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
+      "name": "Rungsted U17",
+      "league": "DM U17",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
+      "name": "Rungsted U20",
+      "league": "Denmark U20",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
+    },
+    {
       "name": "Ryazan",
       "league": "Russia-2",
       "playerCount": 1,
@@ -11116,6 +11262,20 @@
         {
           "id": 8477406,
           "name": "Mattias Janmark"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "SDE HF U16",
+      "league": "U16 Div.1",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482482,
+          "name": "Adam Wilsby"
         }
       ],
       "coordinates": null,
@@ -11424,6 +11584,20 @@
         {
           "id": 8482171,
           "name": "William Wallinder"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "South Carolina",
+      "league": "ECHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
         }
       ],
       "coordinates": null,
@@ -11837,20 +12011,6 @@
       "source": null
     },
     {
-      "name": "Team Belarus U18",
-      "league": "Belarus2",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Team Belarus U20",
       "league": "Belarus2",
       "playerCount": 1,
@@ -11865,6 +12025,20 @@
       "source": null
     },
     {
+      "name": "Team Black",
+      "league": "USA-S16",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
+    },
+    {
       "name": "Team Brick Alberta",
       "league": "Brick Invitational",
       "playerCount": 1,
@@ -11877,6 +12051,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Team Grey",
+      "league": "USA-S15",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "Team Maryland Bantam Minor",
@@ -11905,6 +12093,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Team Royal",
+      "league": "USA-S17",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
     },
     {
       "name": "Team Slovakia U18",
@@ -12411,6 +12613,20 @@
       ]
     },
     {
+      "name": "USA U18",
+      "league": "Hlinka Gretzky Cup",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481560,
+          "name": "Arthur Kaliyev"
+        }
+      ]
+    },
+    {
       "name": "Usti nad Labem",
       "league": "CzRep-2",
       "playerCount": 1,
@@ -12689,6 +12905,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Växjö Lakers HC J20",
+      "league": "J20 SuperElit",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480007,
+          "name": "Jonas Rondbjerg"
+        }
+      ]
     },
     {
       "name": "VIK Västerås HK U U16 3",
@@ -13391,5 +13621,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 29
+  "unmappedCount": 39
 }

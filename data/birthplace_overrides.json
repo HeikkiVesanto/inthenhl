@@ -49,6 +49,13 @@
         59.433333
       ],
       "source": "https://en.wikipedia.org/wiki/J%C3%A4rf%C3%A4lla_Municipality"
+    },
+    "tashkent||uzb": {
+      "city": "Tashkent",
+      "region": "",
+      "country": "UZB",
+      "coordinates": null,
+      "source": ""
     }
   }
 }

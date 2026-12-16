@@ -3382,5 +3382,13 @@
     ],
     "source": "https://www.geonames.org/625665",
     "method": "geonames-city"
+  },
+  "horsholm||dnk": {
+    "coordinates": [
+      12.50111,
+      55.88098
+    ],
+    "source": "https://www.geonames.org/2619856",
+    "method": "geonames-city"
   }
 }

@@ -1624,6 +1624,17 @@
     },
     {
       "names": [
+        "Brantford Bulldogs"
+      ],
+      "leagues": [
+        "OHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Bratislava Jr."
       ],
       "leagues": [
@@ -2077,6 +2088,17 @@
     },
     {
       "names": [
+        "Compuware 16U AAA"
+      ],
+      "leagues": [
+        "HPHL 16U"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Connecticut"
       ],
       "leagues": [
@@ -2089,6 +2111,17 @@
       ],
       "source": "https://theahl.com/team-map-directory",
       "coordinateSource": "https://www.geonames.org/4835797"
+    },
+    {
+      "names": [
+        "Connecticut Yankees"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -2637,6 +2670,17 @@
       ],
       "source": null,
       "coordinateSource": "https://www.geonames.org/524901"
+    },
+    {
+      "names": [
+        "East Coast Selects Q U15"
+      ],
+      "leagues": [
+        "WSI U15"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -3657,6 +3701,17 @@
     },
     {
       "names": [
+        "Gladsaxe U20"
+      ],
+      "leagues": [
+        "Denmark U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Göteborg"
       ],
       "leagues": [
@@ -3831,6 +3886,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Halifax"
+    },
+    {
+      "names": [
+        "Hamilton Bulldogs"
+      ],
+      "leagues": [
+        "M-Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -5687,6 +5753,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/M%C3%B6lndal"
+    },
+    {
+      "names": [
+        "IF Troja-Ljungby"
+      ],
+      "leagues": [
+        "HockeyAllsvenskan"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -7555,6 +7632,17 @@
     },
     {
       "names": [
+        "Little Caesars Bantam Major AAA"
+      ],
+      "leagues": [
+        "HPBHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Loko Yaroslavl"
       ],
       "leagues": [
@@ -8776,6 +8864,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Neuch%C3%A2tel"
+    },
+    {
+      "names": [
+        "New York Jr. Rangers"
+      ],
+      "leagues": [
+        "QC Int PW"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -10274,6 +10373,61 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Rouyn-Noranda"
+    },
+    {
+      "names": [
+        "Rungsted IK"
+      ],
+      "leagues": [
+        "Denmark2"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rungsted Seier Capital"
+      ],
+      "leagues": [
+        "Denmark"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rungsted U17"
+      ],
+      "leagues": [
+        "Denmark U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rungsted U17"
+      ],
+      "leagues": [
+        "DM U17"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Rungsted U20"
+      ],
+      "leagues": [
+        "Denmark U20"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -12101,10 +12255,32 @@
     },
     {
       "names": [
+        "Team Black"
+      ],
+      "leagues": [
+        "USA-S16"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Team Brick Alberta"
       ],
       "leagues": [
         "Brick Invitational"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Grey"
+      ],
+      "leagues": [
+        "USA-S15"
       ],
       "city": null,
       "coordinates": null,
@@ -12127,6 +12303,17 @@
       ],
       "leagues": [
         "WSI U14"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
+        "Team Royal"
+      ],
+      "leagues": [
+        "USA-S17"
       ],
       "city": null,
       "coordinates": null,
@@ -12887,6 +13074,17 @@
     },
     {
       "names": [
+        "USA U18"
+      ],
+      "leagues": [
+        "Hlinka Gretzky Cup"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Ustecky kraj U15"
       ],
       "leagues": [
@@ -13477,6 +13675,17 @@
       ],
       "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_SHL_season",
       "coordinateSource": "https://www.geonames.org/2663536"
+    },
+    {
+      "names": [
+        "Växjö Lakers HC J20"
+      ],
+      "leagues": [
+        "J20 SuperElit"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [

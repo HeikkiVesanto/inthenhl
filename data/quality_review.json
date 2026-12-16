@@ -1,5 +1,11 @@
 {
-  "unmappedBirthplaces": [],
+  "unmappedBirthplaces": [
+    {
+      "playerId": 8481560,
+      "name": "Arthur Kaliyev",
+      "placeKey": "tashkent||uzb"
+    }
+  ],
   "unverifiedNationalities": [
     {
       "playerId": 8475883,
@@ -20,16 +26,16 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     {
-      "playerId": 8481707,
-      "name": "Erik Portillo",
-      "fallbackNationality": "SWE",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
+      "playerId": 8481560,
+      "name": "Arthur Kaliyev",
+      "fallbackNationality": "UZB",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/MIN/current"
     },
     {
-      "playerId": 8482515,
-      "name": "Artur Akhtyamov",
-      "fallbackNationality": "RUS",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/TOR/current"
+      "playerId": 8482783,
+      "name": "Aleksei Kolosov",
+      "fallbackNationality": "BLR",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     {
       "playerId": 8483669,

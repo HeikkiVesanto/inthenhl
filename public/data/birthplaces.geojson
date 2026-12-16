@@ -830,20 +830,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8477573,
-        "team": "STL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.18,
-          51.48
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8477934,
         "team": "EDM"
       },
@@ -1376,20 +1362,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8479423,
-        "team": "CGY"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.08529,
-          51.05011
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8479425,
         "team": "VAN"
       },
@@ -1440,6 +1412,20 @@
         "coordinates": [
           15.62597,
           60.60357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8480007,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.50111,
+          55.88098
         ]
       }
     },
@@ -2132,20 +2118,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8481707,
-        "team": "PHI"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.96679,
-          57.70716
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8481711,
         "team": "NYI"
       },
@@ -2496,20 +2468,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8482515,
-        "team": "TOR"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          49.12214,
-          55.78874
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8482655,
         "team": "TBL"
       },
@@ -2580,20 +2538,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8482759,
-        "team": "EDM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.46816,
-          65.01236
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8482762,
         "team": "DET"
       },
@@ -2644,6 +2588,20 @@
         "coordinates": [
           17.32613,
           62.48654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482783,
+        "team": "PHI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.56653,
+          53.90019
         ]
       }
     },
