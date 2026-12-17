@@ -1544,20 +1544,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8480157,
-        "team": "STL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.80906,
-          56.87767
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8480185,
         "team": "FLA"
       },

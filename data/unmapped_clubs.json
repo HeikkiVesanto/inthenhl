@@ -2665,24 +2665,6 @@
       "source": null
     },
     {
-      "name": "Karlskrona HK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8480157,
-          "name": "Calle Rosen"
-        },
-        {
-          "id": 8481024,
-          "name": "Linus Karlsson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Kelowna",
       "league": "M-Cup",
       "playerCount": 2,
@@ -3324,24 +3306,6 @@
         {
           "id": 8477939,
           "name": "William Nylander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Rögle BK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8480157,
-          "name": "Calle Rosen"
-        },
-        {
-          "id": 8476854,
-          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,
@@ -8638,6 +8602,20 @@
     },
     {
       "name": "Karlskrona HK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481024,
+          "name": "Linus Karlsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Karlskrona HK",
       "league": "SHL",
       "playerCount": 1,
       "players": [
@@ -10730,6 +10708,20 @@
         {
           "id": 8480157,
           "name": "Calle Rosen"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Rögle BK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8476854,
+          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,

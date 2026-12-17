@@ -3390,5 +3390,13 @@
     ],
     "source": "https://www.geonames.org/2619856",
     "method": "geonames-city"
+  },
+  "wexford|pa|usa": {
+    "coordinates": [
+      -80.05589,
+      40.62646
+    ],
+    "source": "https://www.geonames.org/5219062",
+    "method": "geonames-city"
   }
 }
