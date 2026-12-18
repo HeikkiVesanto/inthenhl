@@ -3104,6 +3104,17 @@
     },
     {
       "names": [
+        "Esbjerg Energy"
+      ],
+      "leagues": [
+        "Denmark"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "ESV Kaufbeuren U16"
       ],
       "leagues": [
@@ -8230,6 +8241,17 @@
     },
     {
       "names": [
+        "Medicine Hat Tigers"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Metallurg Novokuznetsk"
       ],
       "leagues": [
@@ -9696,6 +9718,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Portland,_Oregon"
+    },
+    {
+      "names": [
+        "Portland Winterhawks"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [
@@ -12177,6 +12210,17 @@
     },
     {
       "names": [
+        "Tappara U20"
+      ],
+      "leagues": [
+        "U20 SM-liiga"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
+    },
+    {
+      "names": [
         "Team Ådalen U16"
       ],
       "leagues": [
@@ -13285,6 +13329,17 @@
       ],
       "source": null,
       "coordinateSource": "https://en.wikipedia.org/wiki/Oslo"
+    },
+    {
+      "names": [
+        "Vancouver Giants"
+      ],
+      "leagues": [
+        "WHL"
+      ],
+      "city": null,
+      "coordinates": null,
+      "source": null
     },
     {
       "names": [

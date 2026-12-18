@@ -3398,5 +3398,21 @@
     ],
     "source": "https://www.geonames.org/5219062",
     "method": "geonames-city"
+  },
+  "erie|co|usa": {
+    "coordinates": [
+      -105.04998,
+      40.05026
+    ],
+    "source": "https://www.geonames.org/5576859",
+    "method": "geonames-city"
+  },
+  "prince george|bc|can": {
+    "coordinates": [
+      -122.75301,
+      53.9166
+    ],
+    "source": "https://www.geonames.org/6113365",
+    "method": "geonames-city"
   }
 }

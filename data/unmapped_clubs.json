@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 869,
+  "count": 874,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -315,6 +315,43 @@
       "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
+      "name": "Luleå HF",
+      "league": "SHL",
+      "playerCount": 6,
+      "players": [
+        {
+          "id": 8482763,
+          "name": "Fabian Lysell"
+        },
+        {
+          "id": 8479406,
+          "name": "Filip Gustavsson"
+        },
+        {
+          "id": 8480842,
+          "name": "Filip Hallander"
+        },
+        {
+          "id": 8480806,
+          "name": "Isac Lundeström"
+        },
+        {
+          "id": 8482661,
+          "name": "Jesper Wallstedt"
+        },
+        {
+          "id": 8480878,
+          "name": "Nils Lundkvist"
+        }
+      ],
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
+    },
+    {
       "name": "Milwaukee",
       "league": "AHL",
       "playerCount": 6,
@@ -494,72 +531,6 @@
       ],
       "city": "Stockholm",
       "source": "https://en.wikipedia.org/wiki/Hovet"
-    },
-    {
-      "name": "HV71",
-      "league": "SHL",
-      "playerCount": 5,
-      "players": [
-        {
-          "id": 8478831,
-          "name": "Kevin Stenlund"
-        },
-        {
-          "id": 8480796,
-          "name": "Martin Fehérváry"
-        },
-        {
-          "id": 8484168,
-          "name": "Oscar Fisker Molgaard"
-        },
-        {
-          "id": 8478115,
-          "name": "Pierre Engvall"
-        },
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": [
-        14.2325,
-        57.786944
-      ],
-      "city": "Jönköping",
-      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
-    },
-    {
-      "name": "Luleå HF",
-      "league": "SHL",
-      "playerCount": 5,
-      "players": [
-        {
-          "id": 8479406,
-          "name": "Filip Gustavsson"
-        },
-        {
-          "id": 8480842,
-          "name": "Filip Hallander"
-        },
-        {
-          "id": 8480806,
-          "name": "Isac Lundeström"
-        },
-        {
-          "id": 8482661,
-          "name": "Jesper Wallstedt"
-        },
-        {
-          "id": 8480878,
-          "name": "Nils Lundkvist"
-        }
-      ],
-      "coordinates": [
-        22.14835,
-        65.59785
-      ],
-      "city": "Luleå",
-      "source": "https://mapcarta.com/28743970"
     },
     {
       "name": "Rögle BK",
@@ -808,6 +779,35 @@
       ],
       "city": "Bridgeport",
       "source": "https://mapcarta.com/W206485501"
+    },
+    {
+      "name": "HV71",
+      "league": "SHL",
+      "playerCount": 4,
+      "players": [
+        {
+          "id": 8478831,
+          "name": "Kevin Stenlund"
+        },
+        {
+          "id": 8480796,
+          "name": "Martin Fehérváry"
+        },
+        {
+          "id": 8478115,
+          "name": "Pierre Engvall"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "name": "Luleå HF J18",
@@ -1996,6 +1996,24 @@
       "source": null
     },
     {
+      "name": "Austin Bruins",
+      "league": "NAHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481544,
+          "name": "Mads Sogaard"
+        },
+        {
+          "id": 8481477,
+          "name": "Nico Sturm"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Barrie Colts",
       "league": "OHL",
       "playerCount": 2,
@@ -2138,27 +2156,6 @@
       "coordinates": null,
       "city": null,
       "source": null
-    },
-    {
-      "name": "Coachella Valley Firebirds",
-      "league": "AHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8484168,
-          "name": "Oscar Fisker Molgaard"
-        },
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": [
-        -116.338889,
-        33.779167
-      ],
-      "city": "Thousand Palms",
-      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
     },
     {
       "name": "Corpus Christi IceRays",
@@ -2557,6 +2554,42 @@
       "source": null
     },
     {
+      "name": "Hovås HC U16",
+      "league": "U16 Div.1",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8482763,
+          "name": "Fabian Lysell"
+        },
+        {
+          "id": 8482762,
+          "name": "Simon Edvinsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Hovås HC U16 2",
+      "league": "U16 Div.2",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8482763,
+          "name": "Fabian Lysell"
+        },
+        {
+          "id": 8482762,
+          "name": "Simon Edvinsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "HV71",
       "league": "Champions HL",
       "playerCount": 2,
@@ -2658,6 +2691,24 @@
         {
           "id": 8481611,
           "name": "Pyotr Kochetkov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Karlskrona HK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8480157,
+          "name": "Calle Rosen"
+        },
+        {
+          "id": 8481024,
+          "name": "Linus Karlsson"
         }
       ],
       "coordinates": null,
@@ -3306,6 +3357,24 @@
         {
           "id": 8477939,
           "name": "William Nylander"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Rögle BK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8480157,
+          "name": "Calle Rosen"
+        },
+        {
+          "id": 8476854,
+          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,
@@ -4457,20 +4526,6 @@
       "source": null
     },
     {
-      "name": "Austin Bruins",
-      "league": "NAHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481477,
-          "name": "Nico Sturm"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "AZ Havirov",
       "league": "Czechia2",
       "playerCount": 1,
@@ -5451,6 +5506,23 @@
       "source": null
     },
     {
+      "name": "Coachella Valley Firebirds",
+      "league": "AHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
+        }
+      ],
+      "coordinates": [
+        -116.338889,
+        33.779167
+      ],
+      "city": "Thousand Palms",
+      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
+    },
+    {
       "name": "Compuware 16U AAA",
       "league": "HPHL 16U",
       "coordinates": null,
@@ -6233,6 +6305,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Esbjerg Energy",
+      "league": "Denmark",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481544,
+          "name": "Mads Sogaard"
+        }
+      ]
     },
     {
       "name": "ESV Kaufbeuren U16",
@@ -7775,34 +7861,6 @@
       "source": null
     },
     {
-      "name": "Hovås HC U16",
-      "league": "U16 Div.1",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8482762,
-          "name": "Simon Edvinsson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Hovås HC U16 2",
-      "league": "U16 Div.2",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8482762,
-          "name": "Simon Edvinsson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "HS Riga",
       "league": "Latvia",
       "playerCount": 1,
@@ -8594,20 +8652,6 @@
         {
           "id": 8480157,
           "name": "Calle Rosen"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Karlskrona HK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481024,
-          "name": "Linus Karlsson"
         }
       ],
       "coordinates": null,
@@ -9581,6 +9625,20 @@
       "source": null
     },
     {
+      "name": "Medicine Hat Tigers",
+      "league": "WHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481544,
+          "name": "Mads Sogaard"
+        }
+      ]
+    },
+    {
       "name": "Metallurg Novokuznetsk",
       "league": "Russia",
       "playerCount": 1,
@@ -10435,6 +10493,20 @@
       "source": null
     },
     {
+      "name": "Portland Winterhawks",
+      "league": "WHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480035,
+          "name": "Henri Jokiharju"
+        }
+      ]
+    },
+    {
       "name": "Prince Albert",
       "league": "WHL",
       "playerCount": 1,
@@ -10708,20 +10780,6 @@
         {
           "id": 8480157,
           "name": "Calle Rosen"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Rögle BK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8476854,
-          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,
@@ -11989,6 +12047,20 @@
       "source": null
     },
     {
+      "name": "Tappara U20",
+      "league": "U20 SM-liiga",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8480035,
+          "name": "Henri Jokiharju"
+        }
+      ]
+    },
+    {
       "name": "Team Ådalen U16",
       "league": "U16 Elit",
       "playerCount": 1,
@@ -12715,6 +12787,20 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Vancouver Giants",
+      "league": "WHL",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482763,
+          "name": "Fabian Lysell"
+        }
+      ]
     },
     {
       "name": "Varyagi im. Morozova U16",
@@ -13613,5 +13699,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 39
+  "unmappedCount": 33
 }
