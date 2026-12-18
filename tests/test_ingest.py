@@ -216,6 +216,23 @@ class PipelineTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 m.fetch_bios("goalie", 20262027)
 
+    def test_regular_season_report_queries(self):
+        from urllib.parse import parse_qs, urlsplit
+
+        for fetch, report in [(m.fetch_bios, "bios"), (m.fetch_stats, "summary")]:
+            for kind in ("goalie", "skater"):
+                with self.subTest(kind=kind, report=report), patch.object(m.subprocess, "run") as run:
+                    run.return_value.stdout = b'{"data":[],"total":0}'
+                    fetch(kind, 20252026)
+                    url = urlsplit(run.call_args.args[0][-1])
+                    self.assertTrue(url.path.endswith(f"/{kind}/{report}"))
+                    query = parse_qs(url.query)
+                    self.assertEqual(query["isGame"], ["false"])
+                    self.assertEqual(query["isAggregate"], ["false"])
+                    self.assertEqual(query["cayenneExp"], [
+                        "gameTypeId=2 and seasonId<=20252026 and seasonId>=20252026"
+                    ])
+
     def test_statistics_current_and_retained_players(self):
         feeds, arenas = fixture()
         old = m.build(feeds, arenas, {}, {}, {}, stats={14: {"season": 20252026, "gamesPlayed": 3, "goals": 1, "assists": 0, "points": 1}})

@@ -1,5 +1,7 @@
 """Build the NHL dataset from complete NHL feeds. Python 3.12 stdlib only."""
 
+from urllib.parse import quote, urlencode
+
 import argparse, concurrent.futures, datetime, hashlib, json, math, os, pathlib, re, subprocess, tempfile, unicodedata, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -562,37 +564,30 @@ def atomic(path, content):
             os.unlink(name)
 
 
+def fetch_report_page(kind, report, season, start):
+    # NHL rejects seasonId equality. Equal range bounds select exactly one season.
+    query = urlencode({
+        "limit": 100,
+        "sort": '[{"property":"playerId","direction":"ASC"}]',
+        "isAggregate": "false",
+        "isGame": "false",
+        "cayenneExp": f"gameTypeId=2 and seasonId<={season} and seasonId>={season}",
+        "start": start,
+    }, quote_via=quote)
+    url = f"https://api.nhle.com/stats/rest/en/{kind}/{report}?{query}"
+    return json.loads(subprocess.run(
+        ["curl", "-fsSL", "--retry", "3", "--retry-all-errors", "--max-time", "60", url],
+        capture_output=True, check=True,
+    ).stdout)
+
+
 def fetch_bios(kind, season):
     # Explicit stable order and strict pagination prevent missing/duplicated IDs.
-    base = (
-        "https://api.nhle.com/stats/rest/en/"
-        + kind
-        + "/bios?limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D"
-        + "&cayenneExp=seasonId%3D"
-        + str(season)
-        + "%20and%20gameTypeId%3D2"
-    )
     rows = {}
     total = None
     last_id = -1
     while total is None or len(rows) < total:
-        url = base + "&start=" + str(len(rows))
-        result = json.loads(
-            subprocess.run(
-                [
-                    "curl",
-                    "-fsSL",
-                    "--retry",
-                    "3",
-                    "--retry-all-errors",
-                    "--max-time",
-                    "60",
-                    url,
-                ],
-                capture_output=True,
-                check=True,
-            ).stdout
-        )
+        result = fetch_report_page(kind, "bios", season, len(rows))
         batch, count = result.get("data"), result.get("total")
         if (
             not isinstance(batch, list)
@@ -627,17 +622,9 @@ COUNT_FIELDS = set(STAT_FIELDS) - {"savePct", "goalsAgainstAverage", "shootingPc
 
 def fetch_stats(kind, season):
     """Fetch one complete, regular-season summary, rejecting unstable pages."""
-    base = (
-        "https://api.nhle.com/stats/rest/en/" + kind
-        + "/summary?limit=100&sort=%5B%7B%22property%22%3A%22playerId%22%2C%22direction%22%3A%22ASC%22%7D%5D"
-        + "&cayenneExp=seasonId%3D" + str(season) + "%20and%20gameTypeId%3D2"
-    )
     rows, total, last_id = {}, None, -1
     while total is None or len(rows) < total:
-        result = json.loads(subprocess.run(
-            ["curl", "-fsSL", "--retry", "3", "--retry-all-errors", "--max-time", "60", base + "&start=" + str(len(rows))],
-            capture_output=True, check=True,
-        ).stdout)
+        result = fetch_report_page(kind, "summary", season, len(rows))
         batch, count = result.get("data"), result.get("total")
         if (not isinstance(batch, list) or type(count) is not int or count < 0
                 or (total is not None and count != total)
