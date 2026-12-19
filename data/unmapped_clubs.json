@@ -3562,6 +3562,24 @@
       "source": null
     },
     {
+      "name": "South Carolina",
+      "league": "ECHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8477573,
+          "name": "Nathan Walker"
+        },
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Springfield Falcons",
       "league": "AHL",
       "playerCount": 2,
@@ -11641,20 +11659,6 @@
       "source": null
     },
     {
-      "name": "South Carolina",
-      "league": "ECHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Spanga",
       "league": "Sweden-4",
       "playerCount": 1,
@@ -13699,5 +13703,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 33
+  "unmappedCount": 39
 }
