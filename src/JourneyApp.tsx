@@ -2,7 +2,8 @@ import {useEffect, useMemo, useState} from "react";
 import type {Dataset} from "./model";
 import JourneyMap from "./JourneyMap";
 import {journeyStep, journeyStops} from "./journey";
-import {seasonRange} from "./profile";
+import {seasonLabel, seasonRange} from "./profile";
+import {PlayerPhoto, SeasonStats} from "./PlayerDetails";
 import {flagColors} from "./branding";
 
 export default function JourneyApp() {
@@ -51,7 +52,16 @@ export default function JourneyApp() {
       {error ? <div role="alert"><h1>The journey couldn’t be loaded.</h1><p>Please reload this page to try again.</p></div> : !data ? <p role="status">Loading the player’s journey…</p> : !player ? <>
         <h1>Choose a player</h1><label htmlFor="journey-player">Player</label><select id="journey-player" value="" onChange={event => {setPlayerId(Number(event.target.value)); setRequestedStep(null); history.replaceState(null, "", `/journey/?player=${event.target.value}`);}}><option value="" disabled>Select a player</option>{[...data.players].sort((a,b) => a.name.localeCompare(b.name)).map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select>
       </> : <>
-        <h1>{player.name}</h1>
+        <div className="journey-profile">
+          <div className="journey-identity">
+            <PlayerPhoto player={player} />
+            <h1>{player.name}</h1>
+          </div>
+          <div className="journey-season">
+            <span className="kicker">{player.stats && seasonLabel(player.stats.season)} NHL REGULAR SEASON</span>
+            <SeasonStats player={player} />
+          </div>
+        </div>
         {archived && <p>Archived journey · Last seen {archived.lastSeen.slice(0, 10)}</p>}
         <p className="journey-intro">From {player.birthCity || "their birthplace"} through their recorded clubs. Follow each stop with the arrows.</p>
 

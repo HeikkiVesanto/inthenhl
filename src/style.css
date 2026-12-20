@@ -398,6 +398,11 @@ a:focus-visible {
 .journey-content h1 { font-size: clamp(30px, 4vw, 46px); margin: 12px 0; font-weight: 600; }
 .journey-content select { display: block; max-width: 100%; margin-top: 12px; padding: 12px; }
 .journey-intro { color: #536460; line-height: 1.6; }
+.journey-profile, .journey-identity { display: flex; align-items: center; gap: 16px; }
+.journey-profile { flex-wrap: wrap; justify-content: space-between; }
+.journey-identity { min-width: 0; overflow-wrap: anywhere; }
+.journey-season { width: min(100%, 360px); }
+.journey-season .profile-stats { margin: 6px 0 0; padding: 8px 0; }
 .journey-navigation { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0 16px; }
 .journey-navigation button { border: 1px solid #b5c3b4; background: #e2edca; color: #263d28; padding: 12px 18px; min-height: 46px; border-radius: 3px; }
 .journey-navigation button:disabled { opacity: .45; cursor: default; }
@@ -445,6 +450,30 @@ a:focus-visible {
   font-size: 27px;
   font-weight: 400;
   margin: 8px 0 18px;
+}
+@media (min-width: 651px) {
+  .profile-header {
+    position: sticky;
+    top: -24px;
+    z-index: 1;
+    margin: -24px -24px 0;
+    padding: 18px 62px 10px 24px;
+    background: inherit;
+  }
+  .profile-header .close {
+    top: 4px;
+    right: 6px;
+    width: 44px;
+    border-radius: 50%;
+    background: #e4ece4;
+    color: #172d26;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .profile-header .close:is(:hover, :focus-visible) {
+    background: #172d26;
+    color: white;
+  }
 }
 .close {
   position: absolute;
