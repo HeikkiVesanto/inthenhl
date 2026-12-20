@@ -648,20 +648,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8477320,
-        "team": "NYR"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.11792,
-          57.65893
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8477402,
         "team": "STL"
       },
@@ -2588,20 +2574,6 @@
         "coordinates": [
           12.07612,
           57.48719
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8482763,
-        "team": "COL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          11.96679,
-          57.70716
         ]
       }
     },

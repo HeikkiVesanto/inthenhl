@@ -315,43 +315,6 @@
       "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
-      "name": "Luleå HF",
-      "league": "SHL",
-      "playerCount": 6,
-      "players": [
-        {
-          "id": 8482763,
-          "name": "Fabian Lysell"
-        },
-        {
-          "id": 8479406,
-          "name": "Filip Gustavsson"
-        },
-        {
-          "id": 8480842,
-          "name": "Filip Hallander"
-        },
-        {
-          "id": 8480806,
-          "name": "Isac Lundeström"
-        },
-        {
-          "id": 8482661,
-          "name": "Jesper Wallstedt"
-        },
-        {
-          "id": 8480878,
-          "name": "Nils Lundkvist"
-        }
-      ],
-      "coordinates": [
-        22.14835,
-        65.59785
-      ],
-      "city": "Luleå",
-      "source": "https://mapcarta.com/28743970"
-    },
-    {
       "name": "Milwaukee",
       "league": "AHL",
       "playerCount": 6,
@@ -531,6 +494,39 @@
       ],
       "city": "Stockholm",
       "source": "https://en.wikipedia.org/wiki/Hovet"
+    },
+    {
+      "name": "Luleå HF",
+      "league": "SHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8479406,
+          "name": "Filip Gustavsson"
+        },
+        {
+          "id": 8480842,
+          "name": "Filip Hallander"
+        },
+        {
+          "id": 8480806,
+          "name": "Isac Lundeström"
+        },
+        {
+          "id": 8482661,
+          "name": "Jesper Wallstedt"
+        },
+        {
+          "id": 8480878,
+          "name": "Nils Lundkvist"
+        }
+      ],
+      "coordinates": [
+        22.14835,
+        65.59785
+      ],
+      "city": "Luleå",
+      "source": "https://mapcarta.com/28743970"
     },
     {
       "name": "Rögle BK",
@@ -2554,42 +2550,6 @@
       "source": null
     },
     {
-      "name": "Hovås HC U16",
-      "league": "U16 Div.1",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482763,
-          "name": "Fabian Lysell"
-        },
-        {
-          "id": 8482762,
-          "name": "Simon Edvinsson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Hovås HC U16 2",
-      "league": "U16 Div.2",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482763,
-          "name": "Fabian Lysell"
-        },
-        {
-          "id": 8482762,
-          "name": "Simon Edvinsson"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "HV71",
       "league": "Champions HL",
       "playerCount": 2,
@@ -3303,24 +3263,6 @@
         {
           "id": 8477416,
           "name": "Oliver Bjorkstrand"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Providence",
-      "league": "AHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8477320,
-          "name": "Anton Blidh"
-        },
-        {
-          "id": 8477956,
-          "name": "David Pastrnak"
         }
       ],
       "coordinates": null,
@@ -7879,6 +7821,34 @@
       "source": null
     },
     {
+      "name": "Hovås HC U16",
+      "league": "U16 Div.1",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482762,
+          "name": "Simon Edvinsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Hovås HC U16 2",
+      "league": "U16 Div.2",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482762,
+          "name": "Simon Edvinsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "HS Riga",
       "league": "Latvia",
       "playerCount": 1,
@@ -10588,6 +10558,20 @@
         {
           "id": 8484984,
           "name": "Ivan Demidov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Providence",
+      "league": "AHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8477956,
+          "name": "David Pastrnak"
         }
       ],
       "coordinates": null,
@@ -13703,5 +13687,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 39
+  "unmappedCount": 38
 }
