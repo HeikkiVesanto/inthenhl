@@ -26,12 +26,6 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current"
     },
     {
-      "playerId": 8482783,
-      "name": "Aleksei Kolosov",
-      "fallbackNationality": "BLR",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
-    },
-    {
       "playerId": 8483669,
       "name": "Adam Sykora",
       "fallbackNationality": "SVK",

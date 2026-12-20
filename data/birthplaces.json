@@ -3414,5 +3414,29 @@
     ],
     "source": "https://www.geonames.org/6113365",
     "method": "geonames-city"
+  },
+  "leesburg|va|usa": {
+    "coordinates": [
+      -77.5636,
+      39.11566
+    ],
+    "source": "https://www.geonames.org/4769125",
+    "method": "geonames-city"
+  },
+  "holt|mi|usa": {
+    "coordinates": [
+      -84.51525,
+      42.64059
+    ],
+    "source": "https://www.geonames.org/4996306",
+    "method": "geonames-city"
+  },
+  "verona|nj|usa": {
+    "coordinates": [
+      -74.24015,
+      40.82982
+    ],
+    "source": "https://www.geonames.org/5105809",
+    "method": "geonames-city"
   }
 }
