@@ -401,6 +401,8 @@ a:focus-visible {
 .journey-profile, .journey-identity { display: flex; align-items: center; gap: 16px; }
 .journey-profile { flex-wrap: wrap; justify-content: space-between; }
 .journey-identity { min-width: 0; overflow-wrap: anywhere; }
+.journey-identity h1 { margin: 0 0 5px; }
+.journey-team { margin: 0; color: #536460; font-weight: 500; }
 .journey-season { width: min(100%, 360px); }
 .journey-season .profile-stats { margin: 6px 0 0; padding: 8px 0; }
 .journey-navigation { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0 16px; }

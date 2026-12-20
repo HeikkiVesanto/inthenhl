@@ -27,6 +27,7 @@ export default function JourneyApp() {
   }, []);
   const archived = data?.archivedPlayers?.find(p => p.id === playerId);
   const player = data?.players.find(p => p.id === playerId) ?? archived;
+  const teamName = data?.teams.find(team => team.id === player?.team)?.name ?? player?.team;
   const country = data?.countries.find(c => c.code === player?.nationality);
   const brand = country?.label || "Internationals";
   const home = country ? `https://${country.slug}.inthenhl.com/` : "/";
@@ -55,7 +56,10 @@ export default function JourneyApp() {
         <div className="journey-profile">
           <div className="journey-identity">
             <PlayerPhoto player={player} />
-            <h1>{player.name}</h1>
+            <div>
+              <h1>{player.name}</h1>
+              <p className="journey-team">{(archived || player.rosterSource === "retained") && "Last known team · "}{teamName}</p>
+            </div>
           </div>
           <div className="journey-season">
             <span className="kicker">{player.stats && seasonLabel(player.stats.season)} NHL REGULAR SEASON</span>
