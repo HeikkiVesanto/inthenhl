@@ -20,12 +20,6 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/STL/current"
     },
     {
-      "playerId": 8481544,
-      "name": "Mads Sogaard",
-      "fallbackNationality": "DNK",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/TBL/current"
-    },
-    {
       "playerId": 8483669,
       "name": "Adam Sykora",
       "fallbackNationality": "SVK",
