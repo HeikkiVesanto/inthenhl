@@ -42,6 +42,30 @@ def fixture():
 
 
 class PipelineTests(unittest.TestCase):
+    def test_missing_city_keeps_player_without_country_wide_pin(self):
+        feeds, arenas = fixture()
+        roster = feeds["T00"]["forwards"]
+        del roster[0]["birthCity"]
+        roster[1]["birthCity"] = {"default": None}
+        cache = {"||fin": {"coordinates": [25, 60]}}
+        state = m.build(feeds, arenas, {}, {}, cache)
+        players = state["players"][:2]
+        self.assertEqual([p["id"] for p in players], [0, 1])
+        for player in players:
+            self.assertEqual(player["birthCity"], "")
+            self.assertIsNone(player["birthplace"])
+        manual, report = m.quality_review({"players": players}, {})
+        self.assertEqual(manual["places"], {})
+        self.assertEqual([p["placeKey"] for p in report["unmappedBirthplaces"]], [None, None])
+
+    def test_required_roster_fields_still_rejected_when_missing(self):
+        for field in ("id", "positionCode", "birthCountry"):
+            with self.subTest(field=field):
+                feeds, arenas = fixture()
+                del feeds["T00"]["forwards"][0][field]
+                with self.assertRaisesRegex(ValueError, "Malformed player .* in T00"):
+                    m.build(feeds, arenas, {}, {}, {})
+
     def test_partial_and_collapse_rejected(self):
         f, a = fixture()
         del f["T00"]["goalies"]

@@ -5,7 +5,7 @@
 The live public endpoints responded without an API key:
 
 - [Standings / active teams](https://api-web.nhle.com/v1/standings/now): 32 records, `standings[].teamAbbrev.default`, `teamName.default`, `placeName.default`, `seasonId`. The `now` URL redirects to a dated snapshot.
-- [Dallas roster](https://api-web.nhle.com/v1/roster/DAL/current): `forwards`, `defensemen`, `goalies`; player IDs, localized names, sweater number, position, birth city/country and optional province, plus `headshot`, `heightInCentimeters`, and `weightInKilograms`. `current` redirects to the season URL.
+- [Dallas roster](https://api-web.nhle.com/v1/roster/DAL/current): `forwards`, `defensemen`, `goalies`; player IDs, localized names, sweater number, position, birth city/country and optional province, plus `headshot`, `heightInCentimeters`, and `weightInKilograms`. `current` redirects to the season URL. A missing birth city leaves the player on the roster without a birthplace marker. International players missing a city appear in the quality report with a null placeKey so no shared country-wide override is created.
 - [Player landing](https://api-web.nhle.com/v1/player/8478420/landing): `playerId`, `isActive`, `currentTeamAbbrev`, localized names and birth details. This is supplementary evidence, not proof of IR/LTIR or roster eligibility.
 - [Skater bios](https://api.nhle.com/stats/rest/en/skater/bios?limit=100&isAggregate=false&isGame=false&cayenneExp=gameTypeId%3D2%20and%20seasonId%3C%3D20262027%20and%20seasonId%3E%3D20262027) and corresponding `/goalie/bios`: `data[]`, `total`, `playerId`, `nationalityCode`, `birthCountryCode`. Results are paginated; `limit=-1` did not reliably remove the 100-record cap in the live test.
 

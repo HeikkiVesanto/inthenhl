@@ -238,6 +238,8 @@ def apply_birthplace_overrides(players, overrides):
         if coords is not None and (not isinstance(entry.get("source"), str) or not entry["source"].startswith(("https://", "http://"))):
             raise ValueError("Birthplace override requires a source URL: " + place)
     for player in players:
+        if not player["birthCity"]:
+            continue
         entry = places.get(key(player["birthCity"], player.get("birthStateProvince", ""), player["birthCountry"]))
         if entry and entry.get("coordinates") is not None:
             player["birthplace"] = list(entry["coordinates"])
@@ -251,6 +253,9 @@ def quality_review(dataset, overrides):
     unmapped = []
     for player in dataset["players"]:
         if player["birthplace"] is not None:
+            continue
+        if not player["birthCity"]:
+            unmapped.append({"playerId": player["id"], "name": player["name"], "placeKey": None})
             continue
         place = key(player["birthCity"], player.get("birthStateProvince", ""), player["birthCountry"])
         places.setdefault(place, {"city": player["birthCity"], "region": player.get("birthStateProvince", ""), "country": player["birthCountry"], "coordinates": None, "source": ""})
@@ -325,16 +330,17 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
         for p in entries:
             pid = p.get("id")
             pos = p.get("positionCode")
-            city = text(p.get("birthCity"))
+            city = text(p.get("birthCity")) or ""
             country = p.get("birthCountry", "")
             region = text(p.get("birthStateProvince"))
             if (
                 not isinstance(pid, int)
                 or pos not in ["C", "L", "R", "D", "G"]
-                or not city
+                or not isinstance(city, str)
                 or not country
             ):
-                raise ValueError("Malformed player in " + code)
+                raise ValueError(f"Malformed player {pid} in {code}")
+            city = city.strip()
             if pid in players:
                 raise ValueError("Duplicate player across rosters: " + str(pid))
             ov = manual.get(str(pid), {})
@@ -342,7 +348,7 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
             status = ov.get("rosterStatus") if str(pid) not in expired else None
             if ov.get("player") and ov["player"].get("team") != code:
                 status = None
-            if birthkey not in cache and index:
+            if city and birthkey not in cache and index:
                 candidates = index.get((ISO2.get(country, ""), norm(city)), [])
                 # Ambiguous cities without an exact region code are deliberately left unmapped.
                 same = [x for x in candidates if region and norm(x[2]) == norm(region)]
@@ -360,7 +366,7 @@ def build(feeds, arenas, overrides, old, cache, index=None, bios=None, place_ove
                         "source": "https://www.geonames.org/" + c[3],
                         "method": "geonames-city",
                     }
-            coords = cache.get(birthkey, {}).get("coordinates")
+            coords = cache.get(birthkey, {}).get("coordinates") if city else None
             bio = bios.get(pid, {})
             nationality = ov.get("nationality") or (bio.get("nationalityCode") if isinstance(bio, dict) else bio) or country
             player = {
