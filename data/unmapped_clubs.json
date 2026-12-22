@@ -1894,24 +1894,6 @@
       "source": null
     },
     {
-      "name": "Austin Bruins",
-      "league": "NAHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8481544,
-          "name": "Mads Sogaard"
-        },
-        {
-          "id": 8481477,
-          "name": "Nico Sturm"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Barrie Colts",
       "league": "OHL",
       "playerCount": 2,
@@ -2054,6 +2036,27 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Coachella Valley Firebirds",
+      "league": "AHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
+        },
+        {
+          "id": 8482866,
+          "name": "Ville Ottavainen"
+        }
+      ],
+      "coordinates": [
+        -116.338889,
+        33.779167
+      ],
+      "city": "Thousand Palms",
+      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
     },
     {
       "name": "Corpus Christi IceRays",
@@ -2571,24 +2574,6 @@
         {
           "id": 8481611,
           "name": "Pyotr Kochetkov"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Karlskrona HK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8480157,
-          "name": "Calle Rosen"
-        },
-        {
-          "id": 8481024,
-          "name": "Linus Karlsson"
         }
       ],
       "coordinates": null,
@@ -3219,24 +3204,6 @@
         {
           "id": 8477939,
           "name": "William Nylander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Rögle BK",
-      "league": "HockeyAllsvenskan",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8480157,
-          "name": "Calle Rosen"
-        },
-        {
-          "id": 8476854,
-          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,
@@ -4424,6 +4391,20 @@
       "source": null
     },
     {
+      "name": "Austin Bruins",
+      "league": "NAHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481477,
+          "name": "Nico Sturm"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "AZ Havirov",
       "league": "Czechia2",
       "playerCount": 1,
@@ -5402,23 +5383,6 @@
       "coordinates": null,
       "city": null,
       "source": null
-    },
-    {
-      "name": "Coachella Valley Firebirds",
-      "league": "AHL",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": [
-        -116.338889,
-        33.779167
-      ],
-      "city": "Thousand Palms",
-      "source": "https://en.wikipedia.org/wiki/Acrisure_Arena"
     },
     {
       "name": "Compuware 16U AAA",
@@ -8586,6 +8550,20 @@
     },
     {
       "name": "Karlskrona HK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481024,
+          "name": "Linus Karlsson"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Karlskrona HK",
       "league": "SHL",
       "playerCount": 1,
       "players": [
@@ -10720,6 +10698,20 @@
         {
           "id": 8480157,
           "name": "Calle Rosen"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Rögle BK",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8476854,
+          "name": "Hampus Lindholm"
         }
       ],
       "coordinates": null,
@@ -13639,5 +13631,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 38
+  "unmappedCount": 36
 }

@@ -1558,20 +1558,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8480157,
-        "team": "STL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          14.80906,
-          56.87767
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8480185,
         "team": "FLA"
       },
@@ -1972,20 +1958,6 @@
         "coordinates": [
           7.181389,
           50.0275
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "playerId": 8481544,
-        "team": "TBL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.9187,
-          57.048
         ]
       }
     },
@@ -2616,6 +2588,20 @@
         "coordinates": [
           27.56653,
           53.90019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482866,
+        "team": "SEA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
         ]
       }
     },
