@@ -3438,5 +3438,13 @@
     ],
     "source": "https://www.geonames.org/5105809",
     "method": "geonames-city"
+  },
+  "howell|mi|usa": {
+    "coordinates": [
+      -83.9294,
+      42.60726
+    ],
+    "source": "https://www.geonames.org/4996655",
+    "method": "geonames-city"
   }
 }
