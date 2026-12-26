@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T10:04:01Z",
+  "updatedAt": "2026-12-26T10:03:42Z",
   "season": 20262027,
   "players": [
     {
@@ -49598,6 +49598,34 @@
       }
     },
     {
+      "id": 8479393,
+      "name": "Noah Gregor",
+      "position": "L",
+      "number": 73,
+      "nationality": "CAN",
+      "nationalityBasis": "birth-country",
+      "birthCity": "Beaumont",
+      "birthCountry": "CAN",
+      "birthStateProvince": "AB",
+      "birthplace": null,
+      "team": "WPG",
+      "league": "NHL",
+      "nhlAffiliate": null,
+      "rosterStatus": "UNKNOWN",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-26T10:03:42Z",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/WPG/current",
+      "profile": {
+        "birthDate": "1998-07-28",
+        "shootsCatches": "L",
+        "draft": null,
+        "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8479393.png",
+        "heightCm": 183,
+        "weightKg": 91
+      },
+      "stats": null
+    },
+    {
       "id": 8479394,
       "name": "Carter Hart",
       "position": "G",
@@ -88900,8 +88928,8 @@
       "league": "NHL",
       "nhlAffiliate": null,
       "rosterStatus": "UNKNOWN",
-      "rosterSource": "retained",
-      "lastSeen": "2026-12-13T10:05:00Z",
+      "rosterSource": "current-roster",
+      "lastSeen": "2026-12-26T10:03:42Z",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/WPG/current",
       "profile": {
         "birthDate": "2002-03-23",
@@ -131231,9 +131259,9 @@
     }
   ],
   "quality": {
-    "unmappedBirthplaces": 77,
-    "unverifiedNationalities": 27,
-    "retainedPlayers": 34,
+    "unmappedBirthplaces": 78,
+    "unverifiedNationalities": 28,
+    "retainedPlayers": 33,
     "warnings": [
       "Nationality uses NHL statistics or a sourced override; otherwise birth country is a fallback and may not reflect sporting nationality.",
       "Roster membership does not establish injury status or availability.",
@@ -131241,7 +131269,7 @@
       "Expired player status override requires review: 8476874"
     ]
   },
-  "observedAt": "2026-12-25T10:04:12Z",
+  "observedAt": "2026-12-26T10:03:48Z",
   "observedPlayerIds": [
     8470613,
     8470621,
@@ -131587,6 +131615,7 @@
     8479378,
     8479385,
     8479390,
+    8479393,
     8479394,
     8479398,
     8479400,
@@ -131835,6 +131864,7 @@
     8482445,
     8482447,
     8482451,
+    8482459,
     8482460,
     8482475,
     8482476,
