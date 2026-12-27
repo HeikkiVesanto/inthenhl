@@ -56,6 +56,13 @@
       "country": "UZB",
       "coordinates": null,
       "source": ""
+    },
+    "frydlant||cze": {
+      "city": "Frydlant",
+      "region": "",
+      "country": "CZE",
+      "coordinates": null,
+      "source": ""
     }
   }
 }

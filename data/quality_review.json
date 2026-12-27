@@ -1,5 +1,11 @@
 {
-  "unmappedBirthplaces": [],
+  "unmappedBirthplaces": [
+    {
+      "playerId": 8485538,
+      "name": "Simon Zajicek",
+      "placeKey": "frydlant||cze"
+    }
+  ],
   "unverifiedNationalities": [
     {
       "playerId": 8475883,
@@ -14,6 +20,12 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     {
+      "playerId": 8481019,
+      "name": "David Gustafsson",
+      "fallbackNationality": "SWE",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/PIT/current"
+    },
+    {
       "playerId": 8483669,
       "name": "Adam Sykora",
       "fallbackNationality": "SVK",
@@ -24,6 +36,18 @@
       "name": "Nikita Grebenkin",
       "fallbackNationality": "RUS",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
+    },
+    {
+      "playerId": 8485138,
+      "name": "Viliam Kmec",
+      "fallbackNationality": "SVK",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/VGK/current"
+    },
+    {
+      "playerId": 8485538,
+      "name": "Simon Zajicek",
+      "fallbackNationality": "CZE",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current"
     }
   ],
   "retainedPlayers": []

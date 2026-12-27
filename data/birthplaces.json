@@ -3446,5 +3446,13 @@
     ],
     "source": "https://www.geonames.org/4996655",
     "method": "geonames-city"
+  },
+  "tingsryd||swe": {
+    "coordinates": [
+      14.97902,
+      56.5247
+    ],
+    "source": "https://www.geonames.org/2669019",
+    "method": "geonames-city"
   }
 }

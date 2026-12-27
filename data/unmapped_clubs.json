@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 874,
+  "count": 877,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -484,6 +484,39 @@
       "source": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome"
     },
     {
+      "name": "HV71",
+      "league": "SHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8478831,
+          "name": "Kevin Stenlund"
+        },
+        {
+          "id": 8480796,
+          "name": "Martin Fehérváry"
+        },
+        {
+          "id": 8478115,
+          "name": "Pierre Engvall"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": [
+        14.2325,
+        57.786944
+      ],
+      "city": "Jönköping",
+      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+    },
+    {
       "name": "Luleå HF",
       "league": "SHL",
       "playerCount": 5,
@@ -548,6 +581,39 @@
       ],
       "city": "Magnitogorsk",
       "source": "https://mapcarta.com/W54243091"
+    },
+    {
+      "name": "Wilkes-Barre/Scranton Penguins",
+      "league": "AHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8480842,
+          "name": "Filip Hallander"
+        },
+        {
+          "id": 8483703,
+          "name": "Sergei Murashov"
+        },
+        {
+          "id": 8476927,
+          "name": "Teddy Blueger"
+        },
+        {
+          "id": 8482758,
+          "name": "Ville Koivunen"
+        }
+      ],
+      "coordinates": [
+        -75.848504,
+        41.240471
+      ],
+      "city": "Wilkes-Barre Township",
+      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
     },
     {
       "name": "AIK J18",
@@ -664,35 +730,6 @@
       ],
       "city": "Bridgeport",
       "source": "https://mapcarta.com/W206485501"
-    },
-    {
-      "name": "HV71",
-      "league": "SHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8478831,
-          "name": "Kevin Stenlund"
-        },
-        {
-          "id": 8480796,
-          "name": "Martin Fehérváry"
-        },
-        {
-          "id": 8478115,
-          "name": "Pierre Engvall"
-        },
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": [
-        14.2325,
-        57.786944
-      ],
-      "city": "Jönköping",
-      "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
     },
     {
       "name": "Luleå HF J18",
@@ -985,35 +1022,6 @@
       "source": "https://superfan.ru/stadiums/europa/Russia/ledovyy-dvorets-vityaz/"
     },
     {
-      "name": "Wilkes-Barre/Scranton Penguins",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8480842,
-          "name": "Filip Hallander"
-        },
-        {
-          "id": 8483703,
-          "name": "Sergei Murashov"
-        },
-        {
-          "id": 8476927,
-          "name": "Teddy Blueger"
-        },
-        {
-          "id": 8482758,
-          "name": "Ville Koivunen"
-        }
-      ],
-      "coordinates": [
-        -75.848504,
-        41.240471
-      ],
-      "city": "Wilkes-Barre Township",
-      "source": "https://en.wikipedia.org/wiki/Mohegan_Arena_at_Casey_Plaza"
-    },
-    {
       "name": "AIK J18",
       "league": "J18 Elit",
       "playerCount": 3,
@@ -1237,6 +1245,50 @@
       ],
       "city": "Jönköping",
       "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+    },
+    {
+      "name": "HV71",
+      "league": "Champions HL",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8478831,
+          "name": "Kevin Stenlund"
+        },
+        {
+          "id": 8478115,
+          "name": "Pierre Engvall"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "HV71 J20",
+      "league": "J20 SuperElit",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8478831,
+          "name": "Kevin Stenlund"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
     },
     {
       "name": "Khimik Voskresensk",
@@ -2473,17 +2525,17 @@
       "source": null
     },
     {
-      "name": "HV71",
-      "league": "Champions HL",
+      "name": "HV71 J18",
+      "league": "J18 Allsvenskan",
       "playerCount": 2,
       "players": [
         {
-          "id": 8478831,
-          "name": "Kevin Stenlund"
+          "id": 8481019,
+          "name": "David Gustafsson"
         },
         {
-          "id": 8478115,
-          "name": "Pierre Engvall"
+          "id": 8481601,
+          "name": "Simon Holmstrom"
         }
       ],
       "coordinates": null,
@@ -2491,13 +2543,49 @@
       "source": null
     },
     {
-      "name": "HV71 J20",
-      "league": "J20 SuperElit",
+      "name": "HV71 J18",
+      "league": "J18 Elit",
       "playerCount": 2,
       "players": [
         {
-          "id": 8478831,
-          "name": "Kevin Stenlund"
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "HV71 U16",
+      "league": "U16 Elit",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "HV71 U16",
+      "league": "U16 SM",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
         },
         {
           "id": 8481601,
@@ -3528,6 +3616,24 @@
         {
           "id": 8483495,
           "name": "Simon Nemec"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Tingsryds AIF",
+      "league": "HockeyAllsvenskan",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        },
+        {
+          "id": 8481725,
+          "name": "Elmer Soderblom"
         }
       ],
       "coordinates": null,
@@ -7906,34 +8012,6 @@
     },
     {
       "name": "HV71 J18",
-      "league": "J18 Allsvenskan",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HV71 J18",
-      "league": "J18 Elit",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HV71 J18",
       "league": "J18 Nationell",
       "playerCount": 1,
       "players": [
@@ -7968,34 +8046,6 @@
         {
           "id": 8484168,
           "name": "Oscar Fisker Molgaard"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HV71 U16",
-      "league": "U16 Elit",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HV71 U16",
-      "league": "U16 SM",
-      "playerCount": 1,
-      "players": [
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
         }
       ],
       "coordinates": null,
@@ -12217,18 +12267,46 @@
       "source": null
     },
     {
-      "name": "Tingsryds AIF",
-      "league": "HockeyAllsvenskan",
+      "name": "Tingsryds AIF J18 2",
+      "league": "J18 Div.2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
       "playerCount": 1,
       "players": [
         {
-          "id": 8481725,
-          "name": "Elmer Soderblom"
+          "id": 8481019,
+          "name": "David Gustafsson"
         }
-      ],
+      ]
+    },
+    {
+      "name": "Tingsryds AIF U16",
+      "league": "U16 Div.1",
       "coordinates": null,
       "city": null,
-      "source": null
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        }
+      ]
+    },
+    {
+      "name": "Tingsryds AIF U16",
+      "league": "U16 Div.2",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8481019,
+          "name": "David Gustafsson"
+        }
+      ]
     },
     {
       "name": "Topeka Pilots",
@@ -13631,5 +13709,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 36
+  "unmappedCount": 39
 }
