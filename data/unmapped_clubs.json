@@ -381,43 +381,6 @@
       "source": "https://www.eurohockey.com/arena/1568-norfolk-scope.html"
     },
     {
-      "name": "Team Belarus U17",
-      "league": "Belarus Vysshaya",
-      "playerCount": 6,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8481656,
-          "name": "Aliaksei Protas"
-        },
-        {
-          "id": 8484783,
-          "name": "Artyom Levshunov"
-        },
-        {
-          "id": 8484999,
-          "name": "Ilya Protas"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        },
-        {
-          "id": 8485594,
-          "name": "Yegor Borikov"
-        }
-      ],
-      "coordinates": [
-        27.7375,
-        54.058889
-      ],
-      "city": "Raubichi",
-      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
-    },
-    {
       "name": "AIK",
       "league": "HockeyAllsvenskan",
       "playerCount": 5,
@@ -581,6 +544,39 @@
       ],
       "city": "Magnitogorsk",
       "source": "https://mapcarta.com/W54243091"
+    },
+    {
+      "name": "Team Belarus U17",
+      "league": "Belarus Vysshaya",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8481656,
+          "name": "Aliaksei Protas"
+        },
+        {
+          "id": 8484783,
+          "name": "Artyom Levshunov"
+        },
+        {
+          "id": 8484999,
+          "name": "Ilya Protas"
+        },
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        },
+        {
+          "id": 8485594,
+          "name": "Yegor Borikov"
+        }
+      ],
+      "coordinates": [
+        27.7375,
+        54.058889
+      ],
+      "city": "Raubichi",
+      "source": "https://www.eliteprospects.com/team/23013/team-belarus-u17"
     },
     {
       "name": "Wilkes-Barre/Scranton Penguins",
@@ -2129,24 +2125,6 @@
       "source": null
     },
     {
-      "name": "Dinamo-Molodechno",
-      "league": "Belarus",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Drummondville",
       "league": "QMJHL",
       "playerCount": 2,
@@ -3580,24 +3558,6 @@
         {
           "id": 8484230,
           "name": "Otto Stenberg"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Team Belarus U18",
-      "league": "Belarus2",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8482783,
-          "name": "Aleksei Kolosov"
-        },
-        {
-          "id": 8486189,
-          "name": "Vitali Pinchuk"
         }
       ],
       "coordinates": null,
@@ -5680,6 +5640,20 @@
         {
           "id": 8484304,
           "name": "Uvis Balinskis"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Dinamo-Molodechno",
+      "league": "Belarus",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
         }
       ],
       "coordinates": null,
@@ -12043,6 +12017,20 @@
       "source": null
     },
     {
+      "name": "Team Belarus U18",
+      "league": "Belarus2",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8486189,
+          "name": "Vitali Pinchuk"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Team Belarus U20",
       "league": "Belarus",
       "playerCount": 1,
@@ -13709,5 +13697,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 39
+  "unmappedCount": 38
 }

@@ -2594,20 +2594,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8482783,
-        "team": "PHI"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.56653,
-          53.90019
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8482866,
         "team": "SEA"
       },

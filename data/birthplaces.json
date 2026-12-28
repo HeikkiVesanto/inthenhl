@@ -3454,5 +3454,21 @@
     ],
     "source": "https://www.geonames.org/2669019",
     "method": "geonames-city"
+  },
+  "providence|ri|usa": {
+    "coordinates": [
+      -71.41283,
+      41.82399
+    ],
+    "source": "https://www.geonames.org/5224151",
+    "method": "geonames-city"
+  },
+  "traverse city|mi|usa": {
+    "coordinates": [
+      -85.62063,
+      44.76306
+    ],
+    "source": "https://www.geonames.org/5012495",
+    "method": "geonames-city"
   }
 }
