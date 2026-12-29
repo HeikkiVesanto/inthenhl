@@ -1510,28 +1510,6 @@
       "source": null
     },
     {
-      "name": "MHK Dynamo Moskva",
-      "league": "MHL",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8480281,
-          "name": "Alexey Toropchenko"
-        },
-        {
-          "id": 8484994,
-          "name": "Igor Chernyshov"
-        },
-        {
-          "id": 8483490,
-          "name": "Pavel Mintyukov"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "MHK Spartak Moskva",
       "league": "MHL",
       "playerCount": 3,
@@ -1657,28 +1635,6 @@
         {
           "id": 8480043,
           "name": "Timothy Liljegren"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Saginaw Spirit",
-      "league": "OHL",
-      "playerCount": 3,
-      "players": [
-        {
-          "id": 8479425,
-          "name": "Filip Hronek"
-        },
-        {
-          "id": 8484994,
-          "name": "Igor Chernyshov"
-        },
-        {
-          "id": 8483490,
-          "name": "Pavel Mintyukov"
         }
       ],
       "coordinates": null,
@@ -2449,60 +2405,6 @@
       "source": null
     },
     {
-      "name": "HK Levice",
-      "league": "Slovakia2",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483669,
-          "name": "Adam Sykora"
-        },
-        {
-          "id": 8483495,
-          "name": "Simon Nemec"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HK Nitra",
-      "league": "Slovakia",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483669,
-          "name": "Adam Sykora"
-        },
-        {
-          "id": 8483495,
-          "name": "Simon Nemec"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "HK Nitra U20",
-      "league": "Slovakia U20",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483669,
-          "name": "Adam Sykora"
-        },
-        {
-          "id": 8483495,
-          "name": "Simon Nemec"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "HV71 J18",
       "league": "J18 Allsvenskan",
       "playerCount": 2,
@@ -2928,6 +2830,24 @@
         {
           "id": 8485594,
           "name": "Yegor Borikov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "MHK Dynamo Moskva",
+      "league": "MHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8480281,
+          "name": "Alexey Toropchenko"
+        },
+        {
+          "id": 8483490,
+          "name": "Pavel Mintyukov"
         }
       ],
       "coordinates": null,
@@ -3367,6 +3287,24 @@
       "source": null
     },
     {
+      "name": "Saginaw Spirit",
+      "league": "OHL",
+      "playerCount": 2,
+      "players": [
+        {
+          "id": 8479425,
+          "name": "Filip Hronek"
+        },
+        {
+          "id": 8483490,
+          "name": "Pavel Mintyukov"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "SDE U18",
       "league": "Swe-U18",
       "playerCount": 2,
@@ -3396,24 +3334,6 @@
         {
           "id": 8482165,
           "name": "Yan Kuznetsov"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Slovakia HMS Select",
-      "league": "QC Int PW",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483669,
-          "name": "Adam Sykora"
-        },
-        {
-          "id": 8483495,
-          "name": "Simon Nemec"
         }
       ],
       "coordinates": null,
@@ -3493,24 +3413,6 @@
       "source": null
     },
     {
-      "name": "South Carolina",
-      "league": "ECHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8477573,
-          "name": "Nathan Walker"
-        },
-        {
-          "id": 8475831,
-          "name": "Philipp Grubauer"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
       "name": "Springfield Falcons",
       "league": "AHL",
       "playerCount": 2,
@@ -3558,24 +3460,6 @@
         {
           "id": 8484230,
           "name": "Otto Stenberg"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Team Slovakia U18",
-      "league": "Slovakia U20",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8483669,
-          "name": "Adam Sykora"
-        },
-        {
-          "id": 8483495,
-          "name": "Simon Nemec"
         }
       ],
       "coordinates": null,
@@ -7635,6 +7519,20 @@
       "source": null
     },
     {
+      "name": "HK Levice",
+      "league": "Slovakia2",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8483495,
+          "name": "Simon Nemec"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "HK Mogo",
       "league": "Latvia",
       "playerCount": 1,
@@ -7663,6 +7561,20 @@
       "source": null
     },
     {
+      "name": "HK Nitra",
+      "league": "Slovakia",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8483495,
+          "name": "Simon Nemec"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "HK Nitra U16",
       "league": "Slovakia U16",
       "playerCount": 1,
@@ -7684,6 +7596,20 @@
         {
           "id": 8483669,
           "name": "Adam Sykora"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "HK Nitra U20",
+      "league": "Slovakia U20",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8483495,
+          "name": "Simon Nemec"
         }
       ],
       "coordinates": null,
@@ -11513,6 +11439,20 @@
       "source": null
     },
     {
+      "name": "Slovakia HMS Select",
+      "league": "QC Int PW",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8483495,
+          "name": "Simon Nemec"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
       "name": "Slovakia K&B Stars",
       "league": "QC Int PW",
       "playerCount": 1,
@@ -11590,6 +11530,20 @@
         {
           "id": 8482171,
           "name": "William Wallinder"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "South Carolina",
+      "league": "ECHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8475831,
+          "name": "Philipp Grubauer"
         }
       ],
       "coordinates": null,
@@ -12141,6 +12095,20 @@
           "name": "Arthur Kaliyev"
         }
       ]
+    },
+    {
+      "name": "Team Slovakia U18",
+      "league": "Slovakia U20",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8483495,
+          "name": "Simon Nemec"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
     },
     {
       "name": "Team Slovakia U18",
@@ -13697,5 +13665,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 38
+  "unmappedCount": 31
 }

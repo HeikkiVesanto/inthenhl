@@ -1,11 +1,5 @@
 {
-  "unmappedBirthplaces": [
-    {
-      "playerId": 8485538,
-      "name": "Simon Zajicek",
-      "placeKey": "frydlant||cze"
-    }
-  ],
+  "unmappedBirthplaces": [],
   "unverifiedNationalities": [
     {
       "playerId": 8475883,
@@ -26,10 +20,10 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PIT/current"
     },
     {
-      "playerId": 8483669,
-      "name": "Adam Sykora",
-      "fallbackNationality": "SVK",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/NYR/current"
+      "playerId": 8482922,
+      "name": "Kirill Kirsanov",
+      "fallbackNationality": "RUS",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/LAK/current"
     },
     {
       "playerId": 8483733,
@@ -42,12 +36,6 @@
       "name": "Viliam Kmec",
       "fallbackNationality": "SVK",
       "sourceUrl": "https://api-web.nhle.com/v1/roster/VGK/current"
-    },
-    {
-      "playerId": 8485538,
-      "name": "Simon Zajicek",
-      "fallbackNationality": "CZE",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/BOS/current"
     }
   ],
   "retainedPlayers": []

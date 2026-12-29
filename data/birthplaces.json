@@ -3470,5 +3470,29 @@
     ],
     "source": "https://www.geonames.org/5012495",
     "method": "geonames-city"
+  },
+  "chevy chase|md|usa": {
+    "coordinates": [
+      -77.07115,
+      39.00287
+    ],
+    "source": "https://www.geonames.org/4351335",
+    "method": "geonames-city"
+  },
+  "port alberni|bc|can": {
+    "coordinates": [
+      -124.8028,
+      49.24133
+    ],
+    "source": "https://www.geonames.org/6111632",
+    "method": "geonames-city"
+  },
+  "tver||rus": {
+    "coordinates": [
+      35.90057,
+      56.85836
+    ],
+    "source": "https://www.geonames.org/480060",
+    "method": "geonames-city"
   }
 }
