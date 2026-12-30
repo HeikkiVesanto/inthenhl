@@ -14,12 +14,6 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/EDM/current"
     },
     {
-      "playerId": 8481019,
-      "name": "David Gustafsson",
-      "fallbackNationality": "SWE",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/PIT/current"
-    },
-    {
       "playerId": 8482922,
       "name": "Kirill Kirsanov",
       "fallbackNationality": "RUS",
