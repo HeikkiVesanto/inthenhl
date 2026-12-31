@@ -873,35 +873,6 @@
       "source": "https://www.eurohockey.com/arena/1650-stockton-arena.html"
     },
     {
-      "name": "Syracuse",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8476453,
-          "name": "Nikita Kucherov"
-        },
-        {
-          "id": 8476292,
-          "name": "Ondrej Palat"
-        },
-        {
-          "id": 8475462,
-          "name": "Radko Gudas"
-        },
-        {
-          "id": 8476480,
-          "name": "Vladislav Namestnikov"
-        }
-      ],
-      "coordinates": [
-        -76.14818,
-        43.04487
-      ],
-      "city": "Syracuse",
-      "source": "https://mapcarta.com/W200830231"
-    },
-    {
       "name": "Texas",
       "league": "AHL",
       "playerCount": 4,
@@ -1794,6 +1765,31 @@
       "coordinates": null,
       "city": null,
       "source": null
+    },
+    {
+      "name": "Syracuse",
+      "league": "AHL",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8476292,
+          "name": "Ondrej Palat"
+        },
+        {
+          "id": 8475462,
+          "name": "Radko Gudas"
+        },
+        {
+          "id": 8476480,
+          "name": "Vladislav Namestnikov"
+        }
+      ],
+      "coordinates": [
+        -76.14818,
+        43.04487
+      ],
+      "city": "Syracuse",
+      "source": "https://mapcarta.com/W200830231"
     },
     {
       "name": "Team Belarus U18",
@@ -3172,24 +3168,6 @@
         {
           "id": 8484240,
           "name": "Tom Willander"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Rouyn-Noranda",
-      "league": "QMJHL",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8476453,
-          "name": "Nikita Kucherov"
-        },
-        {
-          "id": 8478414,
-          "name": "Timo Meier"
         }
       ],
       "coordinates": null,
@@ -10782,6 +10760,20 @@
         {
           "id": 8475831,
           "name": "Philipp Grubauer"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
+    },
+    {
+      "name": "Rouyn-Noranda",
+      "league": "QMJHL",
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8478414,
+          "name": "Timo Meier"
         }
       ],
       "coordinates": null,

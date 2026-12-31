@@ -354,20 +354,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8476453,
-        "team": "TBL"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          40.10242,
-          44.60789
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8476455,
         "team": "COL"
       },
