@@ -26,10 +26,10 @@
       "sourceUrl": "https://api-web.nhle.com/v1/roster/PHI/current"
     },
     {
-      "playerId": 8485138,
-      "name": "Viliam Kmec",
-      "fallbackNationality": "SVK",
-      "sourceUrl": "https://api-web.nhle.com/v1/roster/VGK/current"
+      "playerId": 8485012,
+      "name": "Kirill Zarubin",
+      "fallbackNationality": "RUS",
+      "sourceUrl": "https://api-web.nhle.com/v1/roster/CGY/current"
     }
   ],
   "retainedPlayers": []

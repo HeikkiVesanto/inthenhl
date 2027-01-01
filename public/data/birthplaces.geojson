@@ -1390,20 +1390,6 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8480007,
-        "team": "VGK"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.50111,
-          55.88098
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "playerId": 8480009,
         "team": "NYR"
       },
@@ -2238,6 +2224,20 @@
         "coordinates": [
           6.39441,
           51.25435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "playerId": 8482125,
+        "team": "VGK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.06871,
+          59.32938
         ]
       }
     },
@@ -3266,14 +3266,14 @@
     {
       "type": "Feature",
       "properties": {
-        "playerId": 8485138,
-        "team": "VGK"
+        "playerId": 8485012,
+        "team": "CGY"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.25802,
-          48.71441
+          45.01075,
+          53.19568
         ]
       }
     },

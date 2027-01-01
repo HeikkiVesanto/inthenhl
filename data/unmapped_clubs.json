@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "instructions": "Edit data/club_locations.json to update journey maps. Earlier edits in this report, including coordinates and notes, are preserved and resolved entries remain saved. New missing clubs are added automatically. count includes saved entries; unmappedCount is the current unresolved total.",
-  "count": 877,
+  "count": 882,
   "clubs": [
     {
       "name": "Rögle BK",
@@ -418,6 +418,39 @@
       "source": "https://en.wikipedia.org/wiki/Hovet"
     },
     {
+      "name": "Binghamton Devils",
+      "league": "AHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        },
+        {
+          "id": 8480188,
+          "name": "Fabian Zetterlund"
+        },
+        {
+          "id": 8480003,
+          "name": "Jesper Boqvist"
+        },
+        {
+          "id": 8478401,
+          "name": "Pavel Zacha"
+        },
+        {
+          "id": 8481068,
+          "name": "Yegor Sharangovich"
+        }
+      ],
+      "coordinates": [
+        -75.91325,
+        42.09566
+      ],
+      "city": "Binghamton",
+      "source": "https://mapcarta.com/W120750326"
+    },
+    {
       "name": "Calgary Wranglers",
       "league": "AHL",
       "playerCount": 5,
@@ -639,35 +672,6 @@
       ],
       "city": "Solna",
       "source": "https://fritidskartan.se/id/fkvny5x6fb/"
-    },
-    {
-      "name": "Binghamton Devils",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8480188,
-          "name": "Fabian Zetterlund"
-        },
-        {
-          "id": 8480003,
-          "name": "Jesper Boqvist"
-        },
-        {
-          "id": 8478401,
-          "name": "Pavel Zacha"
-        },
-        {
-          "id": 8481068,
-          "name": "Yegor Sharangovich"
-        }
-      ],
-      "coordinates": [
-        -75.91325,
-        42.09566
-      ],
-      "city": "Binghamton",
-      "source": "https://mapcarta.com/W120750326"
     },
     {
       "name": "Bridgeport Islanders",
@@ -9731,6 +9735,76 @@
       "source": null
     },
     {
+      "name": "Nacka HK J18",
+      "league": "J18 Allsvenskan",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        }
+      ]
+    },
+    {
+      "name": "Nacka HK J18",
+      "league": "J18 Elit",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        }
+      ]
+    },
+    {
+      "name": "Nacka HK U16",
+      "league": "U16 Div.1",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        }
+      ]
+    },
+    {
+      "name": "Nacka HK U16",
+      "league": "U16 SM",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        }
+      ]
+    },
+    {
+      "name": "Nacka/FoC Farsta U16",
+      "league": "U16 Div.1",
+      "coordinates": null,
+      "city": null,
+      "source": null,
+      "playerCount": 1,
+      "players": [
+        {
+          "id": 8482125,
+          "name": "Alexander Holtz"
+        }
+      ]
+    },
+    {
       "name": "Neftyanik Almetievsk",
       "league": "VHL",
       "coordinates": null,
@@ -13637,5 +13711,5 @@
       "source": null
     }
   ],
-  "unmappedCount": 28
+  "unmappedCount": 25
 }
