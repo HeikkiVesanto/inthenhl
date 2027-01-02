@@ -2468,6 +2468,20 @@
     {
       "type": "Feature",
       "properties": {
+        "playerId": 8482691,
+        "team": "TOR"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46816,
+          65.01236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "playerId": 8482726,
         "team": "LAK"
       },

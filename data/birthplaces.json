@@ -3494,5 +3494,13 @@
     ],
     "source": "https://www.geonames.org/480060",
     "method": "geonames-city"
+  },
+  "waterloo|ia|usa": {
+    "coordinates": [
+      -92.34296,
+      42.49276
+    ],
+    "source": "https://www.geonames.org/4880889",
+    "method": "geonames-city"
   }
 }

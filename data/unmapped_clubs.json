@@ -57,6 +57,55 @@
       "source": "Wikepedia"
     },
     {
+      "name": "Abbotsford Canucks",
+      "league": "AHL",
+      "playerCount": 9,
+      "players": [
+        {
+          "id": 8482691,
+          "name": "Aatu Räty"
+        },
+        {
+          "id": 8481668,
+          "name": "Arturs Silovs"
+        },
+        {
+          "id": 8483678,
+          "name": "Elias Pettersson"
+        },
+        {
+          "id": 8483476,
+          "name": "Jonathan Lekkerimäki"
+        },
+        {
+          "id": 8483467,
+          "name": "Kirill Kudryavtsev"
+        },
+        {
+          "id": 8481024,
+          "name": "Linus Karlsson"
+        },
+        {
+          "id": 8481535,
+          "name": "Nils Hoglander"
+        },
+        {
+          "id": 8484240,
+          "name": "Tom Willander"
+        },
+        {
+          "id": 8481617,
+          "name": "Vasily Podkolzin"
+        }
+      ],
+      "coordinates": [
+        -122.287145,
+        49.030665
+      ],
+      "city": "Abbotsford",
+      "source": "https://en.wikipedia.org/wiki/Rogers_Forum"
+    },
+    {
       "name": "SKA-Neva St. Petersburg",
       "league": "VHL",
       "playerCount": 9,
@@ -104,51 +153,6 @@
       ],
       "city": "Saint Petersburg",
       "source": "https://sport.com.info/stadiums/yubileyny-sports-palace/"
-    },
-    {
-      "name": "Abbotsford Canucks",
-      "league": "AHL",
-      "playerCount": 8,
-      "players": [
-        {
-          "id": 8481668,
-          "name": "Arturs Silovs"
-        },
-        {
-          "id": 8483678,
-          "name": "Elias Pettersson"
-        },
-        {
-          "id": 8483476,
-          "name": "Jonathan Lekkerimäki"
-        },
-        {
-          "id": 8483467,
-          "name": "Kirill Kudryavtsev"
-        },
-        {
-          "id": 8481024,
-          "name": "Linus Karlsson"
-        },
-        {
-          "id": 8481535,
-          "name": "Nils Hoglander"
-        },
-        {
-          "id": 8484240,
-          "name": "Tom Willander"
-        },
-        {
-          "id": 8481617,
-          "name": "Vasily Podkolzin"
-        }
-      ],
-      "coordinates": [
-        -122.287145,
-        49.030665
-      ],
-      "city": "Abbotsford",
-      "source": "https://en.wikipedia.org/wiki/Rogers_Forum"
     },
     {
       "name": "SKA-1946 St. Petersburg",
@@ -451,6 +455,39 @@
       "source": "https://mapcarta.com/W120750326"
     },
     {
+      "name": "Bridgeport Islanders",
+      "league": "AHL",
+      "playerCount": 5,
+      "players": [
+        {
+          "id": 8482691,
+          "name": "Aatu Räty"
+        },
+        {
+          "id": 8478115,
+          "name": "Pierre Engvall"
+        },
+        {
+          "id": 8473575,
+          "name": "Semyon Varlamov"
+        },
+        {
+          "id": 8481601,
+          "name": "Simon Holmstrom"
+        },
+        {
+          "id": 8485388,
+          "name": "Victor Eklund"
+        }
+      ],
+      "coordinates": [
+        -73.1869,
+        41.17322
+      ],
+      "city": "Bridgeport",
+      "source": "https://mapcarta.com/W206485501"
+    },
+    {
       "name": "Calgary Wranglers",
       "league": "AHL",
       "playerCount": 5,
@@ -672,35 +709,6 @@
       ],
       "city": "Solna",
       "source": "https://fritidskartan.se/id/fkvny5x6fb/"
-    },
-    {
-      "name": "Bridgeport Islanders",
-      "league": "AHL",
-      "playerCount": 4,
-      "players": [
-        {
-          "id": 8478115,
-          "name": "Pierre Engvall"
-        },
-        {
-          "id": 8473575,
-          "name": "Semyon Varlamov"
-        },
-        {
-          "id": 8481601,
-          "name": "Simon Holmstrom"
-        },
-        {
-          "id": 8485388,
-          "name": "Victor Eklund"
-        }
-      ],
-      "coordinates": [
-        -73.1869,
-        41.17322
-      ],
-      "city": "Bridgeport",
-      "source": "https://mapcarta.com/W206485501"
     },
     {
       "name": "HV71",
@@ -1216,6 +1224,28 @@
       ],
       "city": "Jönköping",
       "source": "https://en.wikipedia.org/wiki/Husqvarna_Garden"
+    },
+    {
+      "name": "Jukurit",
+      "league": "Liiga",
+      "playerCount": 3,
+      "players": [
+        {
+          "id": 8482691,
+          "name": "Aatu Räty"
+        },
+        {
+          "id": 8485957,
+          "name": "Alberts Smits"
+        },
+        {
+          "id": 8484797,
+          "name": "Konsta Helenius"
+        }
+      ],
+      "coordinates": null,
+      "city": null,
+      "source": null
     },
     {
       "name": "Khimik Voskresensk",
@@ -2452,24 +2482,6 @@
         {
           "id": 8482475,
           "name": "Egor Chinakhov"
-        }
-      ],
-      "coordinates": null,
-      "city": null,
-      "source": null
-    },
-    {
-      "name": "Jukurit",
-      "league": "Liiga",
-      "playerCount": 2,
-      "players": [
-        {
-          "id": 8485957,
-          "name": "Alberts Smits"
-        },
-        {
-          "id": 8484797,
-          "name": "Konsta Helenius"
         }
       ],
       "coordinates": null,
